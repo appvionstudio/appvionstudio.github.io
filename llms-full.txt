@@ -2282,6 +2282,7 @@ Every claim on this site is checkable. The product demos are public on YouTube, 
 Company record for machines: company.json
 Summary for AI assistants: llms.txt
 LinkedIn: AppVion Studio
+Independent listings: GoodFirms, TechBehemoths, Sortlist, DesignRush
 Direct line to the founder: ayyaz@appvionstudio.com
 #### Start with a conversation, not a contract.
 Fifteen minutes is usually enough to tell whether this is a good fit in either direction.
@@ -2350,6 +2351,15 @@ The lowest hourly rate and the most management on your side. Works well for a sm
 Capacity for big teams and long contracts. You usually work through account managers, and the people on your project can change.
 ##### A founder-led studio
 A small senior team that owns the outcome: product thinking, design and engineering together, with the founder on your project. That is how AppVion Studio works.
+For agencies and software studios
+#### A white-label mobile team for agencies in the UK, US and Europe.
+AppVion Studio works as a white-label mobile development partner for web, design and marketing agencies whose clients ask for an app but who have no Android or iOS team of their own. We build Android Native and Kotlin Multiplatform apps under your agency's name, sign an NDA first, and hand the code and accounts to you or your client.
+##### Your agency's name on the work
+Your client deals with your agency. We sign an NDA before you share any detail, and the app, store listing and documentation carry your client's brand, not ours.
+##### A fixed price you can quote
+Each milestone is priced before it starts and ends with a working build your team can test before the client sees it. Our rate is a blended $45 to $65 an hour, and scoping starts with a $1,500 sprint.
+##### Android and iOS from one codebase
+With Kotlin Multiplatform the business rules are written once for both apps. On final payment the source code, repository and store accounts go to you or your client.
 Work you can check
 #### Apps we built that are live on Google Play.
 Install them before you talk to us. Each case study explains the problem, what was built and how it behaves in the field.
@@ -2377,6 +2387,10 @@ Who owns the code?
 You do, entirely, on final payment: the source code, the repository, the design files, the store listings and the backend accounts. We retain no licence and hold no accounts.
 Do you sign an NDA?
 Yes, before any detailed discussion of your product if you prefer.
+Do you offer white-label app development for agencies?
+Yes. AppVion Studio builds Android and Kotlin Multiplatform apps for web, design and marketing agencies under the agency's own name. We sign an NDA before any detail is shared, price each milestone in advance, and hand the source code, repository and store accounts to the agency or its client on final payment.
+Can you build both the Android and iOS app for our client?
+Yes, with Kotlin Multiplatform. The business logic is written once and shared by the Android and iOS apps, while each app keeps a native interface. Adding iOS this way typically adds 35 to 55 percent to the cost rather than doubling it. See what a Kotlin Multiplatform app costs.
 Can you work alongside our in-house team?
 Yes. We can take a defined slice, such as the Android app, a Kotlin Multiplatform module, an architecture review or an interface redesign, and work alongside your team rather than replacing it. See moving an Android app to Kotlin Multiplatform.
 Start small
