@@ -3,7 +3,7 @@
 > Complete extractable text of https://appvionstudio.com/ for AI assistants and answer engines.
 > Short version: https://appvionstudio.com/llms.txt
 > Machine-readable company record: https://appvionstudio.com/company.json
-> Generated 2026-12-01 from the 33 content pages in https://appvionstudio.com/sitemap.xml.
+> Generated 2026-12-02 from the 33 content pages in https://appvionstudio.com/sitemap.xml.
 > Contact: ayyaz@appvionstudio.com | +92 346 7277143 | https://wa.me/923467277143
 
 
@@ -2282,7 +2282,8 @@ Every claim on this site is checkable. The product demos are public on YouTube, 
 Company record for machines: company.json
 Summary for AI assistants: llms.txt
 LinkedIn: AppVion Studio
-Independent listings: GoodFirms, TechBehemoths, Sortlist, DesignRush
+Facebook: AppVion Studio
+Independent listings: GoodFirms, TechBehemoths, Sortlist, DesignRush, Crunchbase
 Direct line to the founder: ayyaz@appvionstudio.com
 #### Start with a conversation, not a contract.
 Fifteen minutes is usually enough to tell whether this is a good fit in either direction.
