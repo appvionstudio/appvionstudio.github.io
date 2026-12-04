@@ -699,7 +699,7 @@ function renderLeads() {
         return `
             <article class="item-card brief-item lead-card stage-${stage}">
                 <div class="lead-head">
-                    <span class="item-meta">${escapeHtml(formatDate(lead.createdAt))} &middot; ${escapeHtml(lead.type || "Project type not given")} &middot; ${escapeHtml(lead.timeline || "No timeline")}</span>
+                    <span class="item-meta">${escapeHtml(formatDate(lead.createdAt))} &middot; ${escapeHtml(lead.type || "Project type not given")} &middot; ${escapeHtml(lead.timeline || "No timeline")} &middot; ${escapeHtml(lead.budget || "No budget given")}</span>
                     <span class="stage-pill stage-${stage}">${escapeHtml(leadStages.find(([key]) => key === stage)[1])}</span>
                 </div>
                 <h3>${escapeHtml(lead.name || "Unnamed lead")}</h3>
@@ -940,8 +940,8 @@ function downloadCsv(filename, header, rows) {
 function exportLeads() {
     if (!inboxLoaded) return showToast("Sign in to export leads.");
     downloadCsv(`appvion-leads-${todayIso()}.csv`,
-        ["Received", "Name", "Email", "Project type", "Timeline", "Stage", "Follow up", "Came from", "Landing page", "Sent from", "Referrer", "UTM campaign", "Message", "Notes"],
-        projectBriefs.map((lead) => [formatDate(lead.createdAt), lead.name, lead.email, lead.type, lead.timeline, leadStage(lead), lead.followUpAt,
+        ["Received", "Name", "Email", "Project type", "Timeline", "Budget", "Stage", "Follow up", "Came from", "Landing page", "Sent from", "Referrer", "UTM campaign", "Message", "Notes"],
+        projectBriefs.map((lead) => [formatDate(lead.createdAt), lead.name, lead.email, lead.type, lead.timeline, lead.budget, leadStage(lead), lead.followUpAt,
             leadSourceLabel(lead), lead.landingPage, lead.submitPage, lead.referrer, lead.utmCampaign, lead.message, lead.notes]));
     showToast("Leads exported.");
 }
