@@ -32,6 +32,7 @@
         if (href.includes("wa.me")) return "whatsapp";
         if (href.includes("calendly.com")) return "strategy-call";
         if (href.startsWith("mailto:")) return "email";
+        if (href.startsWith("tel:")) return "phone";
         return "";
     }
 

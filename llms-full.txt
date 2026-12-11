@@ -3,7 +3,7 @@
 > Complete extractable text of https://appvionstudio.com/ for AI assistants and answer engines.
 > Short version: https://appvionstudio.com/llms.txt
 > Machine-readable company record: https://appvionstudio.com/company.json
-> Generated 2026-12-03 from the 36 content pages in https://appvionstudio.com/sitemap.xml.
+> Generated 2026-12-11 from the 41 content pages in https://appvionstudio.com/sitemap.xml.
 > Contact: ayyaz@appvionstudio.com | +92 346 7277143 | https://wa.me/923467277143
 
 
@@ -132,6 +132,7 @@ Rao Tasleem Khan Senior Sub-Engineer (Field), Construction Read the PropFix case
 Engagements
 #### Choose the build path that matches your product stage.
 From fast strategy clarity to full product delivery, every engagement is designed around visible outcomes and practical next steps.
+The prices below are in US dollars for clients outside Pakistan. Clients in Pakistan get prices in Pakistani rupees on our Multan app development and Pakistan app development pages.
 01
 ##### Product Clarity Sprint
 Best for founders or teams who need scope, user flows, feature priority, and a realistic launch roadmap before hiring build work. From $1,500.
@@ -215,8 +216,8 @@ Project brief
 ##### Share the essentials. We will shape the next move.
 Keep it practical: product goal, target users, platform, timeline, and the business outcome you want.
 Name Email
-Project type Select one Android app Kotlin Multiplatform app Business tool App redesign Product strategy Timeline Select one ASAP 2-4 weeks 1-3 months Planning stage
-Project brief
+Project type Select one Android app Kotlin Multiplatform app Delivery or courier app Field service app Staff attendance system Housing society app Business tool App redesign Product strategy Timeline Select one ASAP 2-4 weeks 1-3 months Planning stage
+Budget range (optional) Select one Not sure yet Under $5,000 $5,000 - $12,000 $12,000 - $35,000 $35,000 or more Project brief
 Your brief goes straight to Ayyaz. We reply within 24 hours.
 
 ======================================================================
@@ -2801,6 +2802,21 @@ Email automation platform
 ##### GMassPulse
 A mobile-first outreach platform with Google OAuth, Drive lead import, personalised campaign composition, automated follow-ups, and real-time open tracking.
 Read the Case Study
+Cities
+#### Working with businesses across Pakistan.
+The studio is in Multan and works remotely with clients in every city. Each city page shows the work that fits the businesses there.
+##### Multan
+Our home city: meet us on LMQ Road. The staff attendance app at The Women University Multan.
+##### Lahore
+The courier platform we built for D. Delivery in Hafeez Centre, and apps for markets, schools and housing schemes.
+##### Islamabad & Rawalpindi
+Attendance, campus and society apps for organisations that want their data in their own accounts.
+##### Karachi
+Delivery, dispatch and field sales apps with video proof, live GPS and cash-on-delivery reconciliation.
+##### Faisalabad
+Attendance, machine breakdown work orders and order booking for mills, factories and distributors.
+##### Business automation
+Lead follow-ups, daily reports, approvals and WhatsApp alerts that run on their own, anywhere in Pakistan.
 FAQ
 #### Common questions before the first call.
 How much does mobile app development cost in Pakistan?
@@ -2907,7 +2923,7 @@ Comparing software houses? Use our checklist for choosing a software house in Mu
 Where is AppVion Studio located in Multan?
 We are on LMQ Road at Katchery Chowk, Multan, Punjab. Most project work runs remotely through scheduled calls, WhatsApp, and email, and in-person meetings in Multan can be arranged for local clients.
 Do you only work with clients in Multan?
-No. The studio is based in Multan but works remote-first with clients across Lahore, Karachi, Islamabad, the rest of Pakistan, and internationally. Delivered projects include a logistics platform, a fleet dispatch system, and an email automation product across different markets.
+No. The studio is based in Multan but works remote-first with clients across Lahore, Karachi, Islamabad and Rawalpindi, Faisalabad, the rest of Pakistan, and internationally. Delivered projects include a logistics platform, a fleet dispatch system, and an email automation product across different markets.
 How much does an app cost in Multan?
 Most business apps we build for companies in Pakistan cost PKR 3 to 7 lakh, as one fixed price agreed after a free 15-minute call. Larger systems are quoted after scoping. Payment is by milestone, and on final payment you own the source code.
 Is AppVion Studio a software house?
@@ -2919,6 +2935,462 @@ A short brief covering the product idea, who uses it, which platforms you need, 
 Start the conversation
 #### Building something in Multan? Let's scope it properly.
 Tell us what you want to build, what workflow is breaking, or what existing app needs a premium upgrade.
+Book a free 15-min call WhatsApp us
+
+======================================================================
+## Mobile App Development in Lahore | AppVion Studio
+URL: https://appvionstudio.com/mobile-app-development-lahore/
+======================================================================
+
+Mobile app development company for Lahore
+### Mobile apps for Lahore businesses, from the studio behind a Hafeez Centre courier platform.
+AppVion Studio is a software house in Multan that builds Android and Kotlin Multiplatform apps for businesses in Lahore. Our Lahore client D. Delivery, a courier company in Hafeez Centre, runs on a platform we built: a customer app live on Google Play, a rider app and a web control tower, with a video at every pickup and drop-off. Most business apps cost PKR 3 to 7 lakh, as one fixed price.
+Lahore client: D. Delivery, Hafeez Centre Most apps PKR 3–7 lakh Calls in Urdu or English Studio based in Multan
+Book a free 15-min call WhatsApp us
+Built for a Lahore business
+#### D. Delivery, Hafeez Centre: parcels worth more than the delivery fee.
+Hafeez Centre is where Lahore buys phones, laptops and parts. A courier carrying those parcels has one recurring problem: when a customer says the phone arrived damaged or the box arrived empty, nobody can prove what happened. We built D. Delivery's platform around that problem.
+##### A video at pickup and at drop-off
+The rider app requires two videos for every parcel, one when it is collected and one when it is handed over. Those videos are the evidence behind D. Delivery's parcel insurance.
+##### Riders found by distance
+A new order goes to the nearest available riders first, and the search radius widens step by step until a rider accepts it.
+##### Cash on delivery that adds up
+Cash collected by each rider is reconciled on the server, so the office sees what every rider owes instead of counting it from notebooks at night.
+##### Customers can track their parcel
+Live GPS tracking in the customer app, which is live on Google Play. The office runs everything from a web control tower. Read the D. Delivery case study.
+“We are very happy with AppVion Studio. Their work is amazing, the team is very cooperative, and they delivered more than we expected by thinking outside the box. I will 100% recommend them to more people.”
+Muhammad Ahmad D. Delivery, Hafeez Centre, Lahore
+What Lahore businesses ask for
+#### Apps that fit how Lahore does business.
+01
+##### Market couriers and same-day delivery
+For shops and couriers in Lahore's trade markets: order intake, rider dispatch, proof of delivery and cash settlement, from the D. Delivery build. Delivery app development.
+02
+##### Housing schemes and property offices
+Residents raise a complaint with a photo, the office assigns a contractor, the contractor adds before and after photos, and the office approves. That is PropFix, live on Google Play.
+03
+##### Schools, colleges and offices
+Staff mark attendance on their own phones over your Wi-Fi instead of a biometric machine. Used by more than 300 employees at The Women University Multan. Staff attendance app.
+04
+##### Distributors and field sales
+Order booking for sales reps who visit shops, so the day's orders reach the warehouse before the van leaves. Built offline-first, because shop interiors and basements lose signal. Field apps.
+05
+##### Startups launching a first version
+A focused first release in 8 to 12 weeks, Android first, or Android and iPhone together with Kotlin Multiplatform so a second platform does not mean a second codebase.
+06
+##### Office work that should run on its own
+Form-to-WhatsApp alerts, daily reports and follow-up reminders, when a full app would be too much. Business automation.
+Cost and process
+#### Working with a Multan studio from Lahore.
+A clear number in rupees before any work starts, and no need to visit an office.
+##### PKR 3 to 7 lakh for most business apps
+Most apps we build for companies in Pakistan land in this range, as one fixed price agreed after a free 15-minute call. Larger systems are quoted after scoping. What moves the price, and the running costs.
+##### No office visit needed
+Lahore clients work with us on video calls, WhatsApp and email, in Urdu or English. D. Delivery in Hafeez Centre was built this way, from scoping to launch.
+##### Pay by milestone, own the code
+A deposit to start, then a payment as each milestone is delivered and checked. On final payment the source code, the app listing and the accounts are yours.
+##### Your accounts from day one
+The Google Play listing, the server and the database sit in your company's own accounts, so the app stays yours even if you change developers later.
+Before you hire anyone
+#### Five questions to ask any Lahore software house before you pay.
+Use them with us too. For the long version, see our checklist for choosing a software house.
+01
+##### Can I install an app you built, today?
+Ask for a live Google Play link, not screenshots. Ours: SnowGrid, PropFix and the D. Delivery customer app.
+02
+##### Who writes the code, and will I talk to them?
+At many companies the salesperson is not the developer. Here the founder scopes the project and reviews the code.
+03
+##### Is the price fixed in rupees, and what is not included?
+Server hosting, SMS or map usage and the one-time Google Play developer registration are running costs. Ask for them in writing.
+04
+##### Whose name is on the Play listing and the server?
+If the developer owns the accounts, you do not fully own the app. Ask for both in your company's name.
+05
+##### What happens after launch?
+Ask how bugs found after launch are handled and what monthly support costs, before you sign.
+Reach us
+#### Talk to the founder directly.
+Studio
+AppVion Studio
+LMQ Road, Katchery Chowk
+Multan, Punjab, Pakistan
+Contact
++92 346 7277143
+WhatsApp
+ayyaz@appvionstudio.com
+How we work
+Remote-first: video calls and WhatsApp, and you check each milestone on your own phone before paying for the next. We are based in Multan and work with Lahore clients without an office visit.
+FAQ
+#### Questions from Lahore businesses.
+Do you have an office in Lahore?
+No. AppVion Studio is based on LMQ Road, Katchery Chowk, Multan. Lahore clients work with us through video calls, WhatsApp and email. Our Lahore client D. Delivery in Hafeez Centre was built this way.
+How much does it cost to build an app in Lahore?
+Most business apps we build for companies in Pakistan cost PKR 3 to 7 lakh, as one fixed price agreed after a free 15-minute call. Larger systems are quoted after scoping. Payment is by milestone, and on final payment you own the source code.
+Which apps have you built for Lahore businesses?
+A courier and delivery platform for D. Delivery in Hafeez Centre: a customer app live on Google Play, a rider app with video proof at pickup and drop-off, and a web control tower with cash-on-delivery reconciliation.
+How long does it take to build the app?
+A focused first release typically takes 8 to 12 weeks. Multi-role platforms with dispatch, approvals, live tracking or payments take 12 to 16 weeks and ship in focused releases, so you can check progress throughout.
+Can you take over an app another company started?
+Yes, if the source code is handed over to you. We review it first and tell you whether to continue it or rebuild the weak parts, before giving a fixed price.
+Do you build iPhone apps too?
+Yes. Android is our deepest specialism, and when a product needs Android and iPhone we use Kotlin Multiplatform: the business rules are written once and shared, while each phone keeps a native interface.
+Start the conversation
+#### Building an app for your Lahore business? Get one fixed price in PKR.
+Tell us what you want to build. After a free 15-minute call you get one fixed price in rupees.
+Book a free 15-min call WhatsApp us
+
+======================================================================
+## App Development in Islamabad & Rawalpindi | AppVion Studio
+URL: https://appvionstudio.com/mobile-app-development-islamabad/
+======================================================================
+
+Mobile app development for Islamabad & Rawalpindi
+### Mobile apps for Islamabad and Rawalpindi organisations that want control of their data.
+AppVion Studio is a Multan software house that builds Android and Kotlin Multiplatform apps for offices, universities, housing societies and startups in Islamabad and Rawalpindi, working remotely across the twin cities. The app, the server and the data sit in your organisation's own accounts, with roles and an audit trail. Most business apps cost PKR 3 to 7 lakh, as one fixed price.
+Islamabad & Rawalpindi, remotely Your data in your accounts Most apps PKR 3–7 lakh Studio based in Multan
+Book a free 15-min call WhatsApp us
+Where we stand
+#### No twin-city client yet. Here is the closest proof.
+We have not yet delivered a project for a client in Islamabad or Rawalpindi, and we would rather say so than imply it. The work below is what twin-city offices, universities and societies usually ask about, and each item can be checked.
+University
+##### Staff attendance app
+More than 300 employees at The Women University Multan mark attendance on their own phones over the university Wi-Fi, instead of biometric machines.
+See the attendance app
+University communication
+##### WUM Connect
+A role-based university app: real-time announcements, faculty and student management, results and push notifications, built offline-first.
+Read the case study
+Housing societies
+##### PropFix
+Maintenance complaints for housing societies and property offices, with photo proof from the contractor and approval by the office. Live on Google Play.
+See PropFix
+Data and access
+#### Built for organisations that answer for their data.
+Offices, universities and NGOs in the twin cities ask the same first question: who controls the data? Our answer is built into how we work.
+##### Your accounts, not ours
+The Google Play listing, the database project and the domain are created in your organisation's name. We work inside them and hand everything over.
+##### Roles instead of shared passwords
+Every user gets a role, such as staff, head of department or admin. The attendance platform we built has four roles and an audit log of who changed what. Attendance case study.
+##### Rules checked on the server
+Anything about money, access or approvals is enforced on the server as well as in the app. In SnowGrid, admin access across companies needs a one-time code.
+##### NDA on request, no lock-in
+We sign an NDA before you share details if you ask, and on final payment you own the source code.
+What twin-city organisations build
+#### From offices and campuses to Rawalpindi's traders.
+01
+##### Staff attendance without biometric machines
+Offices, colleges and universities: staff mark attendance on their phones over your own Wi-Fi, with reports for HR. Biometric or mobile attendance?
+02
+##### University and school communication
+Announcements, results and push notifications by role, built to keep working on weak campus signal.
+03
+##### Housing society complaints
+Residents of the twin cities' private housing schemes report a fault with a photo; the office assigns, the contractor proves the fix. Housing society app guide.
+04
+##### Field teams and site visits
+Inspectors, technicians and survey teams check in with GPS and photos, even when signal drops. Field service apps.
+05
+##### Wholesale and distribution in Rawalpindi
+Order booking and delivery tracking for wholesalers and distributors, with cash on delivery settled per rider. Delivery apps.
+06
+##### Startup first versions
+A focused first release for Android, or Android and iPhone with Kotlin Multiplatform, in 8 to 12 weeks.
+Cost
+#### What an app costs, in rupees.
+##### PKR 3 to 7 lakh for most business apps
+Most apps we build for companies in Pakistan land in this range, as one fixed price agreed after a free 15-minute call. Larger systems are quoted after scoping. What moves the price, and the running costs.
+##### Remote, in Urdu or English
+Video calls, WhatsApp and email from Multan. You check each milestone on your own phone before the next payment.
+##### Pay by milestone, own the code
+A deposit to start, then a payment as each milestone is delivered and checked. On final payment the source code, the app listing and the accounts are yours.
+Reach us
+#### Talk to the founder directly.
+Studio
+AppVion Studio
+LMQ Road, Katchery Chowk
+Multan, Punjab, Pakistan
+Contact
++92 346 7277143
+WhatsApp
+ayyaz@appvionstudio.com
+How we work
+Remote-first: video calls and WhatsApp, and you check each milestone on your own phone before paying for the next. We are based in Multan and work the same way with clients in Islamabad and in Rawalpindi.
+FAQ
+#### Questions from the twin cities.
+Do you have an office in Islamabad or Rawalpindi?
+No. AppVion Studio is based on LMQ Road, Katchery Chowk, Multan, and works with twin-city clients remotely, through video calls, WhatsApp and email.
+Do you work with clients in Rawalpindi as well as Islamabad?
+Yes. This page covers both cities, and we work the same way with clients in either.
+Can the app's data stay in our organisation's own accounts?
+Yes. The database project, the Google Play listing and the domain are created in your organisation's name, and on final payment you own the source code.
+Can our staff mark attendance without biometric machines?
+Yes. Staff mark attendance on their own phones over your office Wi-Fi. Our staff attendance app is used this way by more than 300 employees at The Women University Multan.
+How much does an app cost for an Islamabad or Rawalpindi business?
+Most business apps we build for companies in Pakistan cost PKR 3 to 7 lakh, as one fixed price agreed after a free 15-minute call. Larger systems are quoted after scoping.
+How long does it take to build the app?
+A focused first release typically takes 8 to 12 weeks. Multi-role platforms with dispatch, approvals, live tracking or payments take 12 to 16 weeks and ship in focused releases, so you can check progress throughout.
+Start the conversation
+#### Planning an app in Islamabad or Rawalpindi? Get one fixed price in PKR.
+Tell us what you want to build. After a free 15-minute call you get one fixed price in rupees.
+Book a free 15-min call WhatsApp us
+
+======================================================================
+## Mobile App Development in Karachi | AppVion Studio
+URL: https://appvionstudio.com/mobile-app-development-karachi/
+======================================================================
+
+Mobile app development for Karachi
+### Delivery, dispatch and field sales apps for Karachi businesses that move goods.
+AppVion Studio is a Multan software house that builds Android and Kotlin Multiplatform apps for Karachi businesses: courier and delivery apps, fleet dispatch and order booking for field sales. Our delivery platform for D. Delivery records a video at every pickup and drop-off and reconciles cash on delivery per rider; our SnowGrid fleet app tracks crews live on a map. Most business apps cost PKR 3 to 7 lakh.
+Delivery & dispatch apps Cash-on-delivery reconciliation Most apps PKR 3–7 lakh Studio based in Multan
+Book a free 15-min call WhatsApp us
+Where the money leaks
+#### Where goods-moving businesses lose money, and what an app changes.
+Karachi runs on moving goods: couriers, e-commerce sellers, distributors and transport fleets. These are the leaks we have already built fixes for.
+##### Disputed deliveries
+A video at pickup and at drop-off for every parcel, so a damage or missing-item claim is settled by evidence. Built for D. Delivery.
+##### Cash that does not add up
+Cash on delivery is reconciled per rider on the server. The totals are calculated by the system, not typed in by the rider at the end of the day.
+##### Not knowing where the vehicles are
+A live dispatch map with GPS tracking of every crew or vehicle, from our SnowGrid fleet platform.
+##### Work done, no proof
+Photo proof attached to each job before it can be closed, so payment follows proof, not phone calls.
+##### Payouts people argue over
+A payment ledger where each job's money split is calculated by the database, so the driver, contractor and office see the same number.
+What Karachi businesses build with us
+#### Apps for teams that move goods and people.
+01
+##### Courier and last-mile delivery
+Customer, rider and admin apps for couriers and for e-commerce sellers running their own riders. Delivery app development.
+02
+##### Goods transport and fleets
+Trip dispatch, a driver app, live GPS and proof photos at loading and unloading. Field and fleet apps.
+03
+##### FMCG distribution and field sales
+Order booking for sales reps on their shop routes, working offline and syncing when signal returns.
+04
+##### Maintenance and facility teams
+Work orders for buildings and plazas: complaint with photo, technician assigned, repair proven, manager signs off. PropFix.
+05
+##### Staff attendance for offices and branches
+Attendance on staff phones over each branch's Wi-Fi, with no biometric machine. Attendance app.
+06
+##### Order and cash alerts
+New-order alerts, end-of-day cash summaries and follow-ups that run on their own. Business automation.
+Weak signal
+#### Built to keep working when the signal drops.
+Riders in basements, warehouses and dense markets lose signal all day. Our apps save each action on the phone first and sync it when the connection returns, so nothing is lost and nothing is entered twice. On our university app that approach measured about 99% sync success on low connectivity. How offline-first apps work.
+Cost
+#### What an app costs, in rupees.
+##### PKR 3 to 7 lakh for most business apps
+Most apps we build for companies in Pakistan land in this range, as one fixed price agreed after a free 15-minute call. Larger systems are quoted after scoping. What moves the price, and the running costs.
+##### Remote, in Urdu or English
+Video calls, WhatsApp and email from Multan, in your working hours. You check each milestone on your own phone before the next payment.
+##### Pay by milestone, own the code
+A deposit to start, then a payment as each milestone is delivered and checked. On final payment the source code, the app listing and the accounts are yours.
+Reach us
+#### Talk to the founder directly.
+Studio
+AppVion Studio
+LMQ Road, Katchery Chowk
+Multan, Punjab, Pakistan
+Contact
++92 346 7277143
+WhatsApp
+ayyaz@appvionstudio.com
+How we work
+Remote-first: video calls and WhatsApp, and you check each milestone on your own phone before paying for the next. We are based in Multan and work with Karachi clients without an office visit.
+FAQ
+#### Questions from Karachi businesses.
+Do you have an office in Karachi?
+No. AppVion Studio is based on LMQ Road, Katchery Chowk, Multan, and works with Karachi clients remotely through video calls, WhatsApp and email.
+Can the app track cash on delivery for each rider?
+Yes. In the delivery platform we built for D. Delivery, cash collected by each rider is reconciled on the server, so the office sees what every rider owes.
+Can customers track their order live?
+Yes. Live GPS tracking for customers is part of the D. Delivery customer app, which is live on Google Play.
+We sell online in Karachi. Do we need a full app or an automation?
+If riders or staff work outside the office and need photos, GPS or offline use, you need an app. If orders only move between a website, a sheet and WhatsApp, an automation is usually enough and costs less. How we decide.
+How much does an app cost for a Karachi business?
+Most business apps we build for companies in Pakistan cost PKR 3 to 7 lakh, as one fixed price agreed after a free 15-minute call. Larger systems are quoted after scoping.
+How long does it take to build the app?
+A focused first release typically takes 8 to 12 weeks. Multi-role platforms with dispatch, approvals, live tracking or payments take 12 to 16 weeks and ship in focused releases, so you can check progress throughout.
+Start the conversation
+#### Moving goods in Karachi? Get one fixed price in PKR for your app.
+Tell us how your deliveries or field team work today. After a free 15-minute call you get one fixed price in rupees.
+Book a free 15-min call WhatsApp us
+
+======================================================================
+## Mobile App Development in Faisalabad | AppVion Studio
+URL: https://appvionstudio.com/mobile-app-development-faisalabad/
+======================================================================
+
+Mobile app development for Faisalabad
+### Apps for Faisalabad mills, factories and distributors: attendance, breakdowns and orders.
+AppVion Studio is a Multan software house that builds Android and Kotlin Multiplatform apps for industrial and trading businesses in Faisalabad: staff attendance on phones, machine breakdown work orders with photo proof, and order booking for distributors' sales reps. Most business apps cost PKR 3 to 7 lakh, as one fixed price agreed after a free 15-minute call.
+Mills, factories & distributors Most apps PKR 3–7 lakh Calls in Urdu or English Studio based in Multan
+Book a free 15-min call WhatsApp us
+Paper on the mill floor
+#### Four things that still run on paper in many mills, and what an app changes.
+Faisalabad's textile mills, factories and traders do not need a showcase app. They need the registers, breakdown slips and order books that already exist to stop getting lost.
+##### Attendance and shift registers
+Office and supervisory staff mark attendance on their phones over the mill's Wi-Fi, so there is no biometric machine to license or repair. Where most workers do not carry smartphones, we scope a supervisor-marked shift roster instead.
+##### Machine breakdowns
+An operator reports a fault with a photo, maintenance is assigned, the technician closes it with a photo of the repair, and the manager signs off. It is the same work-order flow as PropFix, pointed at machines instead of apartments.
+##### Orders from the market
+Sales reps book orders on their phones while visiting shops and dealers, offline if needed, and the warehouse sees them the same day.
+##### Daily numbers without phone calls
+Attendance, orders and breakdowns summarised and sent to the owner each evening, automatically. Business automation.
+Proof you can check
+#### Work behind each of those flows.
+Attendance
+##### Staff attendance app
+More than 300 employees at The Women University Multan mark attendance on their phones over Wi-Fi.
+See the attendance app
+Work orders
+##### PropFix
+Work orders from report to sign-off, with before and after photos. Live on Google Play.
+Read the case study
+Reports
+##### Attendance Suite
+Institutional attendance with offline capture, analytics for heads of department, CSV export and an audit log.
+Read the case study
+An honest note
+#### When an app is not the answer.
+If most of your staff do not use smartphones, if the process changes every week, or if one well-kept Excel sheet already does the job, an app will not fix it. We will say so on the first call. Often a small automation around the sheet you already use is the right first step, and an app can follow once the process is settled.
+Cost
+#### What an app costs, in rupees.
+##### PKR 3 to 7 lakh for most business apps
+Most apps we build for companies in Pakistan land in this range, as one fixed price agreed after a free 15-minute call. Larger systems are quoted after scoping. What moves the price, and the running costs.
+##### Remote, in Urdu or English
+Video calls, WhatsApp and email from Multan. You check each milestone on your own phone before the next payment.
+##### Pay by milestone, own the code
+A deposit to start, then a payment as each milestone is delivered and checked. On final payment the source code, the app listing and the accounts are yours.
+Reach us
+#### Talk to the founder directly.
+Studio
+AppVion Studio
+LMQ Road, Katchery Chowk
+Multan, Punjab, Pakistan
+Contact
++92 346 7277143
+WhatsApp
+ayyaz@appvionstudio.com
+How we work
+Remote-first: video calls and WhatsApp, and you check each milestone on your own phone before paying for the next. We are based in Multan and work with Faisalabad clients without an office visit.
+FAQ
+#### Questions from Faisalabad businesses.
+Do you have an office in Faisalabad?
+No. AppVion Studio is based on LMQ Road, Katchery Chowk, Multan, and works with Faisalabad clients remotely through video calls, WhatsApp and email.
+Our workers do not all have smartphones. Can attendance still work?
+Yes, with a different setup. Staff with phones mark their own attendance over the mill's Wi-Fi; for workers without phones, a supervisor marks the shift roster on one phone. We scope which fits on the first call.
+Can attendance data go to payroll?
+The attendance platform we built exports CSV files that payroll or HR can use. A direct link to your payroll software is scoped per project.
+Can maintenance requests have photo proof?
+Yes. A fault is reported with a photo, and the technician cannot close the job without a photo of the repair, the same flow as PropFix.
+How much does an app cost for a Faisalabad business?
+Most business apps we build for companies in Pakistan cost PKR 3 to 7 lakh, as one fixed price agreed after a free 15-minute call. Larger systems are quoted after scoping.
+How long does it take to build the app?
+A focused first release typically takes 8 to 12 weeks. Multi-role platforms with dispatch, approvals, live tracking or payments take 12 to 16 weeks and ship in focused releases, so you can check progress throughout.
+Start the conversation
+#### Running a mill, factory or distribution business in Faisalabad? Let's scope it.
+Tell us which register or slip gets lost most often. After a free 15-minute call you get one fixed price in rupees.
+Book a free 15-min call WhatsApp us
+
+======================================================================
+## Business & WhatsApp Automation in Pakistan | AppVion Studio
+URL: https://appvionstudio.com/business-automation-pakistan/
+======================================================================
+
+Business automation in Pakistan
+### Business automation for Pakistani companies: the follow-ups, reports and alerts that should run on their own.
+AppVion Studio builds business automations for companies in Pakistan: new leads saved and followed up automatically, daily attendance or sales reports sent at a fixed time, approvals routed to the right person, and alerts by WhatsApp or email. We are an app studio in Multan, so when a workflow needs a phone app for staff in the field, we build that too.
+Leads, reports, approvals, alerts WhatsApp via the official platform Fixed price in PKR Studio based in Multan
+Book a free 15-min call WhatsApp us
+What we automate
+#### Six jobs your team should stop doing by hand.
+01
+##### Leads and follow-ups
+Every enquiry from your website, form or ad is saved in one place, the right person is alerted at once, and follow-up reminders go out on schedule. Our GMassPulse app sends automated follow-ups and tracks opens.
+02
+##### Daily and weekly reports
+Attendance, sales, deliveries or complaints summarised and sent to the owner at a fixed time, instead of someone compiling them each evening.
+03
+##### Cash and reconciliation
+Cash on delivery, payouts and money splits calculated by the system. In D. Delivery cash is reconciled per rider on the server; in SnowGrid each job's split is calculated by the database.
+04
+##### Approvals
+A request goes to the right person, is approved or sent back, and everyone sees its status. PropFix routes every work order from report to sign-off this way.
+05
+##### Google Sheets that became a system
+When five people edit one sheet, mistakes follow. We keep the sheet as a report and move the entry into a simple form or app with checks.
+06
+##### Connecting the tools you already pay for
+Website forms, Google Workspace, email, WhatsApp and your database talking to each other through workflows and webhooks, so data is typed once.
+App or automation
+#### Do you need an app, or an automation?
+This is the first thing we answer on a call, because the wrong choice wastes money.
+##### An automation is enough when
+the work happens at a desk; the data already lives in Google Sheets, email, a website form or WhatsApp; and you want something to happen at a set time or when a new entry arrives.
+##### You need an app when
+staff work away from a desk; you need photos, GPS or offline use; customers or riders must use it; or money and access must be checked by a server. App development in Pakistan.
+##### Often it is both
+The app collects the data in the field, and an automation turns it into the report or the alert. We build both, so the two fit together.
+Proof
+#### Automation we have already built.
+Follow-ups
+##### GMassPulse
+Email outreach from a phone: leads imported from Google Drive, personalised campaigns, automated follow-ups and real-time open tracking.
+Read the case study
+Dispatch & cash
+##### D. Delivery
+Rider dispatch by distance and cash-on-delivery reconciliation per rider, enforced on the server.
+Read the case study
+Payouts
+##### SnowGrid
+Job prices recomputed on the server and money splits calculated by a database trigger, live on Google Play.
+Read the case study
+We also run our own studio on automations we built: our social media publishing runs on a scheduled pipeline, and our lead research runs every day on our own engine. We sell what we use.
+WhatsApp
+#### WhatsApp messages, done properly.
+We send WhatsApp messages only through Meta's official WhatsApp Business Platform. Bulk-sender tools and modified WhatsApp apps get numbers banned, and a banned number takes your customer chats with it. The official platform needs a verified business, and Meta charges for some message types; we explain those costs before you decide.
+Cost
+#### One fixed price, in rupees.
+##### Fixed price after a free call
+Each automation gets one fixed price in PKR after a free 15-minute call, and a small automation usually costs far less than an app.
+##### Low running costs
+We prefer tools with free tiers or that run on your own server, and we tell you the monthly running cost before you agree.
+##### You own it
+Workflows, accounts and code are set up in your company's name and handed over, with a short guide.
+Reach us
+#### Talk to the founder directly.
+Studio
+AppVion Studio
+LMQ Road, Katchery Chowk
+Multan, Punjab, Pakistan
+Contact
++92 346 7277143
+WhatsApp
+ayyaz@appvionstudio.com
+How we work
+Remote-first, from Multan, for businesses across Pakistan. We work with businesses across Pakistan from Multan: see our pages for Multan, Lahore, Islamabad & Rawalpindi, Karachi and Faisalabad.
+FAQ
+#### Questions about automation.
+What business processes can be automated?
+Anything that follows the same steps every time: saving and following up leads, sending daily reports, routing approvals, reconciling cash, sending reminders and moving data between forms, sheets, email and your database.
+Can you automate WhatsApp messages?
+Yes, through Meta's official WhatsApp Business Platform only. It needs a verified business and Meta charges for some message types. We do not use bulk-sender tools, because they get numbers banned.
+Do we need to buy new software?
+Usually not. We start from the tools you already use, such as Google Sheets, Gmail, website forms and WhatsApp, and add only what is missing. You see the monthly running cost before you agree.
+Can you connect Google Sheets to an app?
+Yes. A common setup keeps Google Sheets as the report everyone reads, while entries come from a form or app with checks, so nobody overwrites anyone else's work.
+How much does business automation cost in Pakistan?
+Each automation gets one fixed price in PKR after a free 15-minute call. A small automation usually costs far less than a full app; larger systems are quoted after scoping.
+Do you work with businesses outside Multan?
+We work with businesses across Pakistan from Multan: see our pages for Multan, Lahore, Islamabad & Rawalpindi, Karachi and Faisalabad.
+Start the conversation
+#### Tell us which job your team does by hand every day.
+After a free 15-minute call you get an honest answer, automation or app, and one fixed price in rupees.
 Book a free 15-min call WhatsApp us
 
 ======================================================================
