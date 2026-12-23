@@ -1,470 +1,129 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-G75C44N2Y4"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag("consent", "default", { analytics_storage: "denied", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
-        try { if (localStorage.getItem("appvion-consent") === "granted") gtag("consent", "update", { analytics_storage: "granted" }); } catch (e) {}
-        gtag("js", new Date());
-        gtag("config", "G-G75C44N2Y4");
-    </script>
-    <script src="/analytics-events.js" defer></script>
-    <script src="/consent.js" defer></script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SnowGrid Case Study: Fleet Dispatch App | AppVion Studio</title>
-    <meta name="description" content="How we built SnowGrid: a three-role snow removal platform with live dispatch maps, GPS fleet tracking, area measurement, photo proof and a payment ledger.">
-    <meta name="keywords" content="fleet management app development, dispatch app development, field service app development, snow removal software, GPS tracking app, payment ledger app, multi-role platform, mobile app development case study">
-    <meta name="robots" content="index, follow, max-image-preview:large">
-    <link rel="canonical" href="https://appvionstudio.com/work/snowgrid/">
-    <meta property="og:type" content="article">
-    <meta property="og:site_name" content="AppVion Studio">
-    <meta property="og:title" content="SnowGrid — Fleet Dispatch &amp; Field Service Platform | AppVion Studio">
-    <meta property="og:description" content="Three roles, one platform: live dispatch mapping, GPS fleet tracking, map-based area measurement, photo verification, and a payment ledger.">
-    <meta property="og:image" content="https://appvionstudio.com/assets/og/case-snowgrid.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="SnowGrid case study with map measurement and contractor payout screens">
-    <meta property="og:url" content="https://appvionstudio.com/work/snowgrid/">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="SnowGrid — Fleet Dispatch &amp; Field Service Platform">
-    <meta name="twitter:description" content="Live dispatch, GPS fleet tracking, area measurement, photo proof, and a payment ledger in one multi-role platform.">
-    <meta name="twitter:image" content="https://appvionstudio.com/assets/og/case-snowgrid.jpg">
-    <meta name="twitter:image:alt" content="SnowGrid case study with map measurement and contractor payout screens">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"></noscript>
-    <link rel="icon" href="/appvion-logo-icon.png">
-    <link rel="apple-touch-icon" href="/appvion-logo-icon.png">
-    <link rel="stylesheet" href="/styles.css?v=20261021-perf">
-    <link rel="stylesheet" href="/ui-fixes.css?v=20261026-aeo1">
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Article",
-      "headline": "SnowGrid: a three-role dispatch and field service platform for snow removal operations",
-      "description": "Case study of a multi-role fleet dispatch platform engineered by AppVion Studio, covering live dispatch mapping, GPS tracking, map-based area measurement, photo verification, and a payment ledger.",
-      "image": "https://appvionstudio.com/assets/screens/snowgrid-measure-property.webp",
-      "datePublished": "2026-08-16",
-      "dateModified": "2026-11-25",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://appvionstudio.com/work/snowgrid/"
-      },
-      "author": {
-        "@type": "Organization",
-        "@id": "https://appvionstudio.com/#organization",
-        "name": "AppVion Studio",
-        "url": "https://appvionstudio.com/"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://appvionstudio.com/#organization",
-        "name": "AppVion Studio",
-        "url": "https://appvionstudio.com/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://appvionstudio.com/appvion-logo-icon.png"
-        }
-      },
-      "about": [
-        {
-          "@id": "https://appvionstudio.com/work/snowgrid/#app"
-        },
-        "Fleet management app development",
-        "Dispatch software",
-        "Field service app development",
-        "Mobile app development"
-      ]
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://appvionstudio.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Work", "item": "https://appvionstudio.com/work/" },
-        { "@type": "ListItem", "position": 3, "name": "SnowGrid", "item": "https://appvionstudio.com/work/snowgrid/" }
-      ]
-    }
-    </script>
-</head>
-<body class="home-page case-study-page">
-    <a class="skip-link" href="#main">Skip to content</a>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SnowGrid: Snow Removal Dispatch &amp; Proof-of-Service Software | AppVion Studio, Multan</title>
+<meta name="description" content="SnowGrid is live snow removal software by AppVion Studio, Multan: route dispatch, map-measured quotes, before/after proof of service and contractor payouts. See what your own system would cost, in your currency.">
+<link rel="canonical" href="https://appvionstudio.com/work/snowgrid/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AppVion Studio">
+<meta property="og:title" content="SnowGrid: Snow Removal Dispatch &amp; Proof-of-Service Software | AppVion Studio, Multan"><meta property="og:description" content="SnowGrid is live snow removal software by AppVion Studio, Multan: route dispatch, map-measured quotes, before/after proof of service and contractor payouts. See what your own system would cost, in your currency.">
+<meta property="og:url" content="https://appvionstudio.com/work/snowgrid/"><meta property="og:image" content="https://appvionstudio.com/work/snowgrid/img/snowgrid-measure-property.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="img/snowgrid-measure-property.webp" fetchpriority="high">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://appvionstudio.com/work/snowgrid/#webpage", "url": "https://appvionstudio.com/work/snowgrid/", "name": "SnowGrid: snow removal dispatch and proof-of-service software", "inLanguage": "en", "datePublished": "2026-08-16", "dateModified": "2026-12-23", "isPartOf": {"@type": "WebSite", "name": "AppVion Studio", "url": "https://appvionstudio.com/"}, "about": {"@id": "https://appvionstudio.com/work/snowgrid/#service"}, "breadcrumb": {"@id": "https://appvionstudio.com/work/snowgrid/#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://appvionstudio.com/work/snowgrid/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://appvionstudio.com/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://appvionstudio.com/work/"}, {"@type": "ListItem", "position": 3, "name": "SnowGrid", "item": "https://appvionstudio.com/work/snowgrid/"}]}, {"@type": "Service", "@id": "https://appvionstudio.com/work/snowgrid/#service", "name": "Custom snow and lawn service software development", "serviceType": "Snow removal, lawn care dispatch and proof-of-service software development", "provider": {"@type": "Organization", "name": "AppVion Studio", "url": "https://appvionstudio.com/", "address": {"@type": "PostalAddress", "addressLocality": "Multan", "addressCountry": "PK"}}, "areaServed": [{"@type": "Place", "name": "Worldwide"}], "description": "Custom snow removal and lawn care software: route dispatch, map-based property measurement, pricing engine, proof of service, invoicing and contractor payout records.", "offers": {"@type": "Offer", "priceCurrency": "USD", "price": "12000", "description": "Starting build price for a custom system like this; the page calculator converts the estimate into the visitor's currency. Final quote depends on scope."}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does snow removal software like SnowGrid cost to build?", "acceptedAnswer": {"@type": "Answer", "text": "A custom dispatch and proof-of-service system for one snow or lawn company starts at $12,000. The full SnowGrid pattern \u2014 customer booking, map-based property measurement, pricing engine, contractor payouts and invoice records \u2014 sits in our $20,000\u2013$35,000 international range. The calculator on this page converts the estimate into your own currency."}}, {"@type": "Question", "name": "We already rent snow software. Why build our own?", "acceptedAnswer": {"@type": "Answer", "text": "Only if the rent has started to hurt: per-user or per-property fees every season, pricing rules the tool cannot express, or proof of service you cannot show a customer who disputes an invoice. If your current tool is cheap and your crews use it, keep it \u2014 the calculator will say so."}}, {"@type": "Question", "name": "Does it work for lawn care as well as snow?", "acceptedAnswer": {"@type": "Answer", "text": "SnowGrid itself is built for snow removal. The same dispatch, route, photo proof and invoicing pattern is what we build for lawn care companies, with seasonal contracts instead of storm events \u2014 one system for both seasons if you run both."}}, {"@type": "Question", "name": "How does proof of service work?", "acceptedAnswer": {"@type": "Answer", "text": "The contractor submits before and after photos against the job itself, next to its payment record. When a customer says the lot was never cleared, the evidence is on the job, not in someone\u2019s camera roll."}}, {"@type": "Question", "name": "Does SnowGrid take the customer\u2019s payment?", "acceptedAnswer": {"@type": "Answer", "text": "No. Companies collect payment directly and SnowGrid records it in the job ledger, including what each contractor is owed. An escrow flow was built and is switched off in the live app; we state that plainly rather than imply in-app checkout."}}, {"@type": "Question", "name": "Is SnowGrid live, and who built it?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 SnowGrid is live on Google Play. It was built by AppVion Studio, Multan, Pakistan, for snow companies outside Pakistan; founder calls run across UK, Gulf and eastern US working hours."}}, {"@type": "Question", "name": "Who owns the code and data if you build ours?", "acceptedAnswer": {"@type": "Answer", "text": "You do. On final payment the source code, repositories, store listings and backend accounts are yours, and payment is made against milestones."}}]}]}</script>
+</head><body><div class="wrap">
+<header><div class="pill"><span class="brand"><img src="img/appvion-logo-icon.webp" width="256" height="256" alt="" aria-hidden="true">AppVion Studio</span>
+<nav><a href="/work/">Work</a> <a href="/pricing.html">Pricing</a> <a class="btn" href="#calculator">Calculate my cost</a></nav></div></header>
 
-    <div class="site-shell">
-        <header class="topbar" data-header>
-            <a class="brand" href="/" aria-label="AppVion Studio Home">
-                <span class="brand-mark">
-                    <img class="brand-mark-image" src="/appvion-logo-icon-128.webp" alt="AppVion Studio logo">
-                </span>
-                <span class="brand-text">
-                    <strong>AppVion Studio</strong>
-                    <small>Case study</small>
-                </span>
-            </a>
-            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
-                <span></span>
-                <span></span>
-            </button>
+<nav aria-label="Breadcrumb" class="small"><a href="/">Home</a> › <a href="/work/">Work</a> › <span aria-current="page">SnowGrid</span></nav>
+<main><div class="hero"><div>
+<div class="eyebrow">Snow removal · Lawn care · Dispatch software</div>
+<h1>Snow removal software that proves every job was done.</h1>
+<p class="lede">SnowGrid is a live dispatch and proof-of-service platform for snow companies: customers measure their property on a satellite map and book, the office dispatches crews by route, and contractors send before and after photos against every job — so a disputed invoice ends with evidence, not an argument. December is storm season: this is the system you wish you had before the first big snowfall, and the same pattern runs lawn routes in summer. <a href="#calculator">See what your own system would cost</a>, or read how the same approach powers our <a href="/field-service-app-development/">field service app development for technician teams</a>.</p>
+<div class="price"><span>Your own system, build cost from</span><br><b id="heroPrice">$12,000</b>
+<div class="curbar" role="group" aria-label="Show prices in"><button data-cur="USD" aria-pressed="true">USD $</button><button data-cur="GBP" aria-pressed="false">GBP £</button><button data-cur="EUR" aria-pressed="false">EUR €</button><button data-cur="CAD" aria-pressed="false">CAD $</button><button data-cur="AED" aria-pressed="false">AED</button><button data-cur="PKR" aria-pressed="false">PKR ₨</button></div>
+<p class="small">One price, converted into your currency. Final quote depends on scope — the calculator below shows your estimate.</p></div>
+<div class="cta"><a class="btn wa-btn" href="https://wa.me/923467277143" aria-label="Chat on WhatsApp" title="Chat on WhatsApp"><svg viewBox="0 0 24 24" role="img" aria-label="WhatsApp" focusable="false"><title>WhatsApp</title><path fill="#25D366" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Chat on WhatsApp</span></a><a class="btn ghost" href="https://calendly.com/ayyaz-appvionstudio/30min" target="_blank" rel="noopener noreferrer">Book a founder call</a></div>
+<p class="small">AppVion Studio, Multan · SnowGrid is live on Google Play · Published 16 Aug 2026 · Updated 23 Dec 2026</p>
+</div>
+<div class="phones">
+<figure><img src="img/snowgrid-measure-property.webp" width="600" height="1300" fetchpriority="high" decoding="async" alt="Customer marking property corners on a satellite map in the SnowGrid snow removal app to measure the area to clear"><figcaption>Measure the property on the map — quotes from area, not guesswork.</figcaption></figure>
+<figure class="card"><img src="img/snowgrid-customer-request.webp" width="600" height="1300" loading="lazy" decoding="async" style="width:100%;border-radius:14px" alt="Customer requesting snow removal for a saved property in the SnowGrid app"><figcaption>Book in a few taps — no phone tag during a storm.</figcaption></figure>
+</div></div>
 
-            <nav id="site-nav" class="nav-links" aria-label="Case study navigation">
-                <a href="/work/">Work</a>
-                <a href="/#services">Services</a>
-                <a href="/pricing.html">Pricing</a>
-                <a href="/#process">Process</a>
-                <a href="/faq.html">FAQ</a>
-                <a href="/about.html">About</a>
-                <a class="button nav-button" href="/#contact">Book a Call</a>
-            </nav>
-        </header>
+<section><div class="eyebrow">The problem</div><h2>Snow work is priced by guesswork and paid on trust.</h2>
+<p>Demand arrives in storm bursts, crews must be dispatched within hours, and the size of a job depends on an area nobody measured. Quotes get eyeballed, so margin swings job to job. Dispatch happens by phone with no view of who is nearest or already busy. And once the snow melts, there is no proof a property was cleared — every disputed invoice becomes a stalemate.</p>
+<div class="grid">
+<div class="card"><div class="tag">Dispatch</div><h3>Routes, not phone calls</h3><p>Every job, crew and property on one dispatch board and map, so assignment goes to who is genuinely nearest and available.</p></div>
+<div class="card"><div class="tag">Quoting</div><h3>Measured, then priced</h3><p>Customers draw their property on a satellite map; area, snow depth and priority feed a pricing engine your office tunes without a code change.</p></div>
+<div class="card"><div class="tag">Proof of service</div><h3>Before / after photos</h3><p>Photo proof attached to the job itself, next to its invoice and payout record — the customer’s protection and the contractor’s pay rest on the same evidence.</p></div>
+<div class="card"><div class="tag">Money</div><h3>Invoices &amp; payouts</h3><p>A payment ledger per job: what was charged, what was collected, what each contractor is owed. Companies collect payment directly; SnowGrid records it.</p></div>
+</div>
+<div class="grid3" style="margin-top:16px">
+<figure class="card"><img src="img/snowgrid-pricing-rates.webp" width="600" height="1300" loading="lazy" decoding="async" style="width:100%;border-radius:14px" alt="SnowGrid pricing engine screen with the company base rate and square-foot rate"><figcaption>Your rates, your matrix — pricing you control, not the vendor’s.</figcaption></figure>
+<figure class="card"><img src="img/snowgrid-contractor-payouts.webp" width="600" height="1300" loading="lazy" decoding="async" style="width:100%;border-radius:14px" alt="SnowGrid contractor screen showing jobs in review, amounts owed and payouts"><figcaption>Contractor payouts — every job and what is owed, no spreadsheet.</figcaption></figure>
+<figure class="card"><img src="img/snowgrid-role-selection.webp" width="600" height="1300" loading="lazy" decoding="async" style="width:100%;border-radius:14px" alt="SnowGrid sign-up choosing property owner, snow company or contractor"><figcaption>Three roles, one app — office, crews and customers.</figcaption></figure>
+</div>
+<p style="margin-top:24px">Real screenshots from the shipped build, test data shown as-is. The same dispatch-and-proof approach runs courier fleets in the <a href="/work/d-delivery/">D. Delivery courier platform case study</a> and technician teams in our <a href="/delivery-app-development/">custom delivery and courier app development</a>; the shared Android logic is built with <a href="/services/kotlin-multiplatform-development/">Kotlin Multiplatform development</a> and <a href="/services/android-to-kotlin-multiplatform/">Kotlin Multiplatform app development</a>.</p>
+</section>
 
-        <main id="main">
-            <section class="section study-hero-section">
-                <div class="container">
-                    <nav class="eyebrow" aria-label="Breadcrumb">
-                        <a href="/">Home</a> / <a href="/work/">Work</a> / SnowGrid
-                    </nav>
-                </div>
-                <div class="container study-hero">
-                    <div>
-                        <p class="eyebrow">Fleet dispatch &amp; field service</p>
-                        <h1>SnowGrid: a three-role dispatch platform for snow removal operations.</h1>
-                        <p class="lead">
-                            One platform serving three completely different jobs &mdash; an operator running the fleet, a property
-                            owner buying a service, and a contractor working in the field in bad weather. Live dispatch mapping,
-                            map-based area measurement, photo verification, and a payment ledger.
-                        </p>
-                        <div class="case-tags">
-                            <span>Fleet management</span>
-                            <span>Real-time dispatch</span>
-                            <span>GPS tracking</span>
-                            <span>Payment ledger</span>
-                            <span>Multi-role platform</span>
-                        </div>
-                        <div class="hero-proof">
-                            <span>3 user roles</span>
-                            <span>14 screens</span>
-                            <span>Live GPS dispatch</span>
-                        </div>
-                        <p class="article-byline">Published <time datetime="2026-08-16">16 Aug 2026</time> &middot; Updated <time datetime="2026-11-25">25 Nov 2026</time></p>
-                        <div class="case-actions">
-                            <a class="button primary" href="https://play.google.com/store/apps/details?id=com.snowgrid.app" target="_blank" rel="noopener noreferrer" data-contact-action="google-play" data-contact-label="SnowGrid case study Google Play">Get it on Google Play</a>
-                            <a href="/#work" data-av-demo-replaced="true">Explore the Interactive Demo</a>
-                            <a class="button secondary" href="/#contact">Build something like this</a>
-                        </div>
-                    </div>
+<section id="calculator"><div class="calc"><div>
+<div class="eyebrow">Snow software cost calculator</div><h2>What would your own system cost?</h2><p>Enter your crews and what you pay now. We estimate the build, the running cost, and how long until it pays for itself against renting — including the honest answer when renting wins.</p>
+<label for="currency">Show money in</label><select id="currency"><option value="USD">US dollar (USD)</option><option value="GBP">British pound (GBP)</option><option value="EUR">Euro (EUR)</option><option value="CAD">Canadian dollar (CAD)</option><option value="AED">UAE dirham (AED)</option><option value="PKR">Pakistani rupee (PKR)</option></select>
+<label for="rate">Exchange rate — USD per 1 unit (editable, estimate only)</label>
+<input id="rate" type="number" min="0.0001" step="any" value="1">
+<div class="row"><div><label for="units">Crews / contractors</label><input id="units" type="number" min="1" value="8"></div>
+<div><label for="months">Months a year you pay for software</label><input id="months" type="number" min="1" max="12" value="7"></div></div>
+<label for="monthly">Current software cost / month</label>
+<input id="monthly" type="number" min="0" value="650">
+<p class="small" style="color:#c9d4e8">Current-cost figures are read in the currency you selected above. Conversion is an estimate, not a live bank rate — change the rate to today’s and every figure updates. Prices below are readable with JavaScript off.</p>
+</div>
+<div class="results" aria-live="polite"><h3>Your estimate</h3>
+<div class="line"><span>Estimated build cost</span><b id="rBuild">—</b></div>
+<div class="line"><span>Running cost / month (hosting etc., at actuals)</span><b id="rRun">—</b></div>
+<div class="line"><span>You pay now / year</span><b id="rNow">—</b></div>
+<div class="line"><span>Saving per year after build</span><b id="rSave">—</b></div>
+<div class="line"><span>Break-even</span><b id="rBreak">—</b></div>
+<div class="line"><span>3-year cost: own system</span><b id="rOwn36">—</b></div>
+<div class="line"><span>3-year cost: keep paying rent</span><b id="rRent36">—</b></div>
+<div class="verdict" id="rVerdict"></div>
+</div></div></section>
 
-                    <div class="case-visual">
-                        <div class="shot-phone"><img src="/assets/screens/snowgrid-measure-property.webp" alt="SnowGrid customer marking a property on a satellite map to measure the area to clear" fetchpriority="high" decoding="async"></div>
-                    </div>
-                </div>
-            </section>
+<section><div class="eyebrow">Scope &amp; price</div><h2>What each level includes.</h2>
+<p>International builds are priced in US dollars and converted above into your currency; the full range for production builds is $12,000–$35,000 (see our <a href="/pricing.html">app development pricing</a>). Your final quote follows a founder call, because scope and support hours differ.</p>
+<table><tr><th>Level</th><th>Build</th><th>Included</th><th>Not included</th><th>Running cost</th></tr>
+<tr><td><b>Core dispatch</b><br>one company, up to ~5 crews</td><td class="conv" data-base="12000">$12,000</td><td>Dispatch board, crew app, routes, before/after photo proof, job ledger</td><td>Customer booking app, map measurement, integrations</td><td>Hosting &amp; maps at actuals, est. $50/mo</td></tr>
+<tr><td><b>Full platform</b><br>the SnowGrid pattern</td><td class="conv" data-base="20000" data-suffix="–35,000">$20,000–$35,000</td><td>Everything in Core + customer booking, map-measured quotes, pricing engine, invoicing, contractor payouts</td><td>Payment processing fees, hardware</td><td>Hosting &amp; maps at actuals, est. $50–$120/mo</td></tr>
+<tr><td><b>Snow + lawn, multi-company</b></td><td class="conv" data-base="35000" data-suffix="+">$35,000+</td><td>Everything above + seasonal lawn contracts, multiple companies/branches, custom integrations</td><td>Third-party licences, hardware</td><td>At actuals, quoted</td></tr></table>
+<p class="small">Mid-storm is the wrong week to rip out your system. If it is December and you are buried, rent what works now and build in the off-season — we would rather start in March than sell you a migration during a blizzard.</p>
+</section>
 
-            <section class="section">
-                <div class="container section-heading">
-                    <p class="eyebrow">The problem</p>
-                    <h2>Snow work is priced by guesswork and paid on trust.</h2>
-                </div>
-                <div class="container study-grid">
-                    <section class="study-panel reveal in-view">
-                        <p class="eyebrow">Context</p>
-                        <p>
-                            Snow removal is a weather-driven business. Demand arrives in unpredictable bursts, the work has to be
-                            dispatched within hours, and the size of a job depends on a physical area nobody has actually measured.
-                        </p>
-                    </section>
-                    <section class="study-panel reveal in-view">
-                        <p class="eyebrow">What kept breaking</p>
-                        <p>
-                            Quotes were eyeballed, so margin varied wildly between jobs. Dispatch happened over the phone with no
-                            view of who was closest or already busy. And once the snow melted, there was no way to prove a
-                            property had actually been cleared &mdash; which made every disputed invoice a stalemate.
-                        </p>
-                    </section>
-                    <section class="study-panel reveal in-view">
-                        <p class="eyebrow">The real requirement</p>
-                        <p>
-                            Three separate products that stay in sync: an operator command centre, a self-serve customer app, and
-                            a field-first contractor app &mdash; all reading and writing the same job state in real time.
-                        </p>
-                    </section>
-                </div>
-            </section>
+<section><div class="eyebrow">Honest comparison</div><h2>Ready-made snow software or your own?</h2>
+<div class="grid2">
+<div class="card"><h3>When ready-made wins</h3><p>If you run a handful of properties and a rented tool already routes your crews and sends invoices, keep renting. It is live today, someone else maintains it, and per-user pricing is small at your size. The calculator above will tell you the same.</p></div>
+<div class="card"><h3>When your own system wins</h3><p>When per-user and per-property fees grow every season, your pricing rules do not fit the vendor’s matrix, customers dispute invoices you cannot prove, or you want booking under your own brand. Then a fixed build cost that stops growing — with the code and data yours — beats rent that never ends.</p></div>
+</div></section>
 
-            <section class="section">
-                <div class="container section-heading">
-                    <p class="eyebrow">The approach</p>
-                    <h2>One platform, three deliberately different products.</h2>
-                    <p>
-                        Each role got an interface designed around its actual working conditions, not a shared screen with
-                        features hidden by permission flags. The contractor app in particular is built for gloved hands, cold
-                        weather, and one-handed use in a vehicle.
-                    </p>
-                </div>
-                <div class="container process-grid">
-                    <article class="process-step reveal in-view">
-                        <span>01</span>
-                        <h3>Admin command centre</h3>
-                        <p>Seven screens for fleet management, live dispatch, revenue and payment tracking, pricing configuration, and oversight of every job in the system.</p>
-                    </article>
-                    <article class="process-step reveal in-view">
-                        <span>02</span>
-                        <h3>Customer app</h3>
-                        <p>Four screens: register a property, pin and measure its area on a live satellite map, choose snow depth and priority, get an instant quote, authorise payment.</p>
-                    </article>
-                    <article class="process-step reveal in-view">
-                        <span>03</span>
-                        <h3>Contractor app</h3>
-                        <p>Three screens: receive real-time assignments, toggle availability, submit before and after photo verification, handle disputes, and track earnings and payouts.</p>
-                    </article>
-                    <article class="process-step reveal in-view">
-                        <span>04</span>
-                        <h3>Shared services</h3>
-                        <p>Role-based authentication, a dynamic pricing engine, live GPS streaming, and a payment ledger tied to each job.</p>
-                    </article>
-                </div>
-            </section>
+<section class="faq"><div class="eyebrow">Questions</div><h2>Asked by snow and lawn company owners.</h2><details><summary>What does snow removal software like SnowGrid cost to build?</summary><p>A custom dispatch and proof-of-service system for one snow or lawn company starts at $12,000. The full SnowGrid pattern — customer booking, map-based property measurement, pricing engine, contractor payouts and invoice records — sits in our $20,000–$35,000 international range. The calculator on this page converts the estimate into your own currency.</p></details><details><summary>We already rent snow software. Why build our own?</summary><p>Only if the rent has started to hurt: per-user or per-property fees every season, pricing rules the tool cannot express, or proof of service you cannot show a customer who disputes an invoice. If your current tool is cheap and your crews use it, keep it — the calculator will say so.</p></details><details><summary>Does it work for lawn care as well as snow?</summary><p>SnowGrid itself is built for snow removal. The same dispatch, route, photo proof and invoicing pattern is what we build for lawn care companies, with seasonal contracts instead of storm events — one system for both seasons if you run both.</p></details><details><summary>How does proof of service work?</summary><p>The contractor submits before and after photos against the job itself, next to its payment record. When a customer says the lot was never cleared, the evidence is on the job, not in someone’s camera roll.</p></details><details><summary>Does SnowGrid take the customer’s payment?</summary><p>No. Companies collect payment directly and SnowGrid records it in the job ledger, including what each contractor is owed. An escrow flow was built and is switched off in the live app; we state that plainly rather than imply in-app checkout.</p></details><details><summary>Is SnowGrid live, and who built it?</summary><p>Yes — SnowGrid is live on Google Play. It was built by AppVion Studio, Multan, Pakistan, for snow companies outside Pakistan; founder calls run across UK, Gulf and eastern US working hours.</p></details><details><summary>Who owns the code and data if you build ours?</summary><p>You do. On final payment the source code, repositories, store listings and backend accounts are yours, and payment is made against milestones.</p></details></section>
 
-            <section class="section">
-                <div class="container section-heading">
-                    <p class="eyebrow">Inside the apps</p>
-                    <h2>Screens from the shipped build.</h2>
-                    <p>
-                        Real screenshots from the three role-specific apps &mdash; the operator command centre, the customer
-                        booking flow, and the field contractor portal.
-                    </p>
-                </div>
-                <div class="container screens-grid">
-                    <figure>
-                        <div class="shot-phone"><img src="/assets/screens/snowgrid-measure-property.webp" alt="SnowGrid map tool where the customer marks the property to measure" width="600" height="1300" loading="lazy" decoding="async"></div>
-                        <figcaption><strong>Measure the property</strong><span>Customer &middot; Map polygon tool</span></figcaption>
-                    </figure>
-                    <figure>
-                        <div class="shot-phone"><img src="/assets/screens/snowgrid-customer-request.webp" alt="SnowGrid customer portal requesting snow removal for a saved property" width="600" height="1300" loading="lazy" decoding="async"></div>
-                        <figcaption><strong>Request snow removal</strong><span>Customer &middot; A few taps</span></figcaption>
-                    </figure>
-                    <figure>
-                        <div class="shot-phone"><img src="/assets/screens/snowgrid-pricing-rates.webp" alt="SnowGrid pricing engine with the company's base fare and square-foot rate" width="600" height="1300" loading="lazy" decoding="async"></div>
-                        <figcaption><strong>Pricing engine</strong><span>Snow company &middot; Its own rates</span></figcaption>
-                    </figure>
-                    <figure>
-                        <div class="shot-phone"><img src="/assets/screens/snowgrid-contractor-payouts.webp" alt="SnowGrid contractor screen with jobs in review, amounts owed and the payout stream" width="600" height="1300" loading="lazy" decoding="async"></div>
-                        <figcaption><strong>Contractor payouts</strong><span>Contractor &middot; Every job and what is owed</span></figcaption>
-                    </figure>
-                    <figure>
-                        <div class="shot-phone"><img src="/assets/screens/snowgrid-role-selection.webp" alt="SnowGrid sign-up choosing property owner, snow company or contractor" width="600" height="1300" loading="lazy" decoding="async"></div>
-                        <figcaption><strong>Three roles</strong><span>One app for office, crews and customers</span></figcaption>
-                    </figure>
-                    <figure>
-                        <div class="shot-phone"><img src="/assets/screens/snowgrid-billing-plan.webp" alt="SnowGrid billing screen showing the free plan and its usage limits" width="600" height="1300" loading="lazy" decoding="async"></div>
-                        <figcaption><strong>Plans and billing</strong><span>Snow company &middot; Usage against the plan</span></figcaption>
-                    </figure>
-                </div>
-            </section>
-
-            <section class="section">
-                <div class="container section-heading">
-                    <p class="eyebrow">Engineering highlights</p>
-                    <h2>The parts that were harder than they look.</h2>
-                </div>
-                <div class="container study-grid">
-                    <section class="study-panel reveal in-view">
-                        <p class="eyebrow">Map-based area measurement</p>
-                        <p>
-                            Customers draw a polygon over their property on a satellite map and the system computes exact square
-                            footage from it. This is what turns a guessed quote into a calculated one &mdash; the single change
-                            with the largest effect on margin consistency across jobs.
-                        </p>
-                    </section>
-                    <section class="study-panel reveal in-view">
-                        <p class="eyebrow">Dynamic pricing engine</p>
-                        <p>
-                            Price is a matrix, not a number: measured area combined with snow depth, priority tier, and
-                            environmental multipliers. Operators tune the matrix from the admin panel without a code change,
-                            so pricing can react to a season rather than waiting on a release.
-                        </p>
-                    </section>
-                    <section class="study-panel reveal in-view">
-                        <p class="eyebrow">Live dispatch map</p>
-                        <p>
-                            Every active contractor streams position to a single operator map. Assignment decisions are made
-                            against who is genuinely nearest and available, rather than whoever picks up the phone first.
-                        </p>
-                    </section>
-                    <section class="study-panel reveal in-view">
-                        <p class="eyebrow">Payment tied to proof</p>
-                        <p>
-                            Every job carries its own payment record next to its before and after photos, so the customer's
-                            protection and the contractor's payout rest on the same piece of evidence instead of on a phone call.
-                            We also built a Stripe escrow flow that holds payment until the photos are approved. The live app
-                            keeps it switched off: companies collect payment directly, and SnowGrid records it.
-                        </p>
-                    </section>
-                </div>
-            </section>
-
-            <section class="section metrics-section">
-                <div class="container section-heading">
-                    <p class="eyebrow">Scope at a glance</p>
-                    <h2>What the build actually covers.</h2>
-                </div>
-                <div class="container metric-grid">
-                    <article>
-                        <strong>03</strong>
-                        <span>Distinct user roles, each with a purpose-built interface rather than a shared screen.</span>
-                    </article>
-                    <article>
-                        <strong>14</strong>
-                        <span>Designed and built screens across the admin, customer, and contractor apps.</span>
-                    </article>
-                    <article>
-                        <strong>08</strong>
-                        <span>Core platform capabilities, from area measurement to the payment ledger.</span>
-                    </article>
-                    <article>
-                        <strong>Live</strong>
-                        <span>GPS fleet positions streamed to the operator dispatch map in real time.</span>
-                    </article>
-                </div>
-            </section>
-
-            <section class="section stack-section">
-                <div class="container section-heading">
-                    <p class="eyebrow">Technology</p>
-                    <h2>The stack behind SnowGrid.</h2>
-                </div>
-                <div class="container stack-cloud">
-                    <span>Mobile App</span>
-                    <span>Real-Time Dispatch</span>
-                    <span>GPS Tracking</span>
-                    <span>Satellite Mapping</span>
-                    <span>Polygon Area Tool</span>
-                    <span>Payment Ledger</span>
-                    <span>Stripe Escrow Flow (off in live app)</span>
-                    <span>Role-Based Auth</span>
-                    <span>Photo Verification</span>
-                    <span>Dynamic Pricing Engine</span>
-                    <span>Revenue Dashboard</span>
-                </div>
-            </section>
-
-            <section class="section">
-                <div class="container section-heading">
-                    <p class="eyebrow">More case studies</p>
-                    <h2>Other operational systems we have built.</h2>
-                </div>
-                <div class="container case-grid">
-                    <article class="case-card reveal in-view">
-                        <div>
-                            <span class="case-kicker">Logistics platform</span>
-                            <h3>D. Delivery</h3>
-                            <p>Three-app Kotlin Multiplatform delivery platform with dual video proof of delivery, expanding-radius dispatch, and server-enforced cash reconciliation.</p>
-                        </div>
-                        <a href="/work/d-delivery/">Read the Case Study</a>
-                    </article>
-                    <article class="case-card reveal in-view">
-                        <div>
-                            <span class="case-kicker">Email automation platform</span>
-                            <h3>GMassPulse</h3>
-                            <p>Mobile-first outreach platform with Google OAuth, Drive lead import, automated follow-ups, and real-time open tracking.</p>
-                        </div>
-                        <a href="/work/gmasspulse/">Read the Case Study</a>
-                    </article>
-                    <article class="case-card reveal in-view">
-                        <div>
-                            <span class="case-kicker">All work</span>
-                            <h3>Full portfolio</h3>
-                            <p>Every case study and product demo in one place, across logistics, field service, education, events, and SaaS.</p>
-                        </div>
-                        <a href="/work/">Browse all case studies</a>
-                    </article>
-                    <article class="case-card reveal in-view">
-                        <div>
-                            <span class="case-kicker">Industry</span>
-                            <h3>Field service apps</h3>
-                            <p>Dispatch, work orders, proof of work and offline sync: what a field service app needs, from the products we have shipped.</p>
-                        </div>
-                        <a href="/field-service-app-development/">See field service apps</a>
-                    </article>
-                </div>
-            </section>
-
-            <section id="contact" class="section cta-section">
-                <div class="container cta-copy">
-                    <p class="eyebrow">Start the conversation</p>
-                    <h2>Running a fleet, a crew, or a dispatch operation?</h2>
-                    <p>
-                        Scheduling, job assignment, proof of work, and getting paid for it &mdash; if that currently runs on phone
-                        calls and a spreadsheet, it is usually a strong candidate for the same treatment.
-                    </p>
-                    <div class="case-actions">
-                        <a class="button primary" href="https://calendly.com/ayyaz-appvionstudio/30min" target="_blank" rel="noopener noreferrer" data-contact-action="strategy-call" data-contact-label="SnowGrid case study strategy call">Book a free 15-min call</a>
-                        <a class="button secondary" href="https://wa.me/923467277143" target="_blank" rel="noreferrer" data-contact-action="whatsapp" data-contact-label="SnowGrid case study WhatsApp">WhatsApp us</a>
-                    </div>
-                </div>
-            </section>
-        </main>
-
-        <footer class="footer">
-            <div class="container footer-grid">
-                <div>
-                    <a class="brand footer-brand" href="/" aria-label="AppVion Studio Home">
-                        <span class="brand-mark">
-                            <img class="brand-mark-image" src="/appvion-logo-icon-128.webp" alt="AppVion Studio logo">
-                        </span>
-                        <span class="brand-text">
-                            <strong>AppVion Studio</strong>
-                            <small>Mobile app development studio</small>
-                        </span>
-                    </a>
-                    <p>Android Native and Kotlin Multiplatform products, built in Multan and delivered worldwide.</p>
-                </div>
-                <nav class="footer-links" aria-label="Footer navigation">
-                    <a href="/work/">Work</a>
-                    <a href="/pricing.html">Pricing</a>
-                    <a href="/android-app-development.html">Android Development</a>
-                    <a href="/services/kotlin-multiplatform-development/">Kotlin Multiplatform</a>
-                    <a href="/field-service-app-development/">Field Service Apps</a>
-                    <a href="/delivery-app-development/">Delivery Apps</a>
-                    <a href="/insights/">Insights</a>
-                    <a href="/faq.html">FAQ</a>
-                    <a href="/about.html">About</a>
-                    <a href="/outsource-app-development-pakistan/">Outsourcing to Pakistan</a>
-                    <a href="/staff-attendance-app/">Staff attendance app</a>
-                    <a href="/housing-society-complaint-app/">Housing society app</a>
-                    <a href="/mobile-app-development-pakistan/">App Development in Pakistan</a>
-                    <a href="/mobile-app-development-multan/">App Development in Multan</a>
-                    <a href="/mobile-app-development-lahore/">App Development in Lahore</a>
-                    <a href="/mobile-app-development-islamabad/">App Development in Islamabad &amp; Rawalpindi</a>
-                    <a href="/mobile-app-development-karachi/">App Development in Karachi</a>
-                    <a href="/mobile-app-development-faisalabad/">App Development in Faisalabad</a>
-                    <a href="/business-automation-pakistan/">Business Automation</a>
-                    <a href="/#contact">Contact</a>
-                    <a href="https://www.linkedin.com/company/112235810/" target="_blank" rel="noreferrer">LinkedIn</a>
-                    <a href="https://www.facebook.com/appvionstudio" target="_blank" rel="noreferrer">Facebook</a>
-                    <a href="/privacy.html">Privacy</a>
-                    <a href="/terms.html">Terms</a>
-                </nav>
-            </div>
-            <div class="container footer-bottom">
-                <span>AppVion Studio &copy; <span id="year"></span></span>
-                <span>Multan, Pakistan &middot; Working worldwide</span>
-            </div>
-        </footer>
-    </div>
-
-    <a class="sticky-mobile-cta" href="https://wa.me/923467277143" target="_blank" rel="noreferrer" aria-label="Start a project on WhatsApp" data-contact-action="whatsapp" data-contact-label="Sticky WhatsApp">
-        <span>WhatsApp</span>
-        <strong>Start Project</strong>
-    </a>
-
-    <script>
-        document.getElementById("year").textContent = new Date().getFullYear();
-    </script>
-    <script src="/nav.js" defer></script>
-</body>
-</html>
+<section id="contact"><div class="switch"><div><h2 style="color:#fff">Talk to the founder.</h2>
+<p>Chat on WhatsApp for a quick answer, or book a founder call from anywhere in the world. AppVion Studio, Multan builds for clients worldwide.</p></div>
+<div class="cta"><a class="btn wa-btn" href="https://wa.me/923467277143" aria-label="Chat on WhatsApp" title="Chat on WhatsApp"><svg viewBox="0 0 24 24" role="img" aria-label="WhatsApp" focusable="false"><title>WhatsApp</title><path fill="#25D366" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Chat on WhatsApp</span></a><a class="btn" href="https://calendly.com/ayyaz-appvionstudio/30min" target="_blank" rel="noopener noreferrer">Book a founder call</a></div></div></section>
+</main>
+<footer>AppVion Studio, Multan, Pakistan · Snow removal software · Lawn care dispatch · Proof of service<br>
+Case study: /work/snowgrid/ · Related: <a href="/field-service-app-development/">field service apps</a> · <a href="/work/profix/">PropFix maintenance platform</a> · <a href="/work/d-delivery/">D. Delivery</a></footer>
+</div>
+<script>
+const CFG={"base": "USD", "rates": {"USD": 1, "GBP": 1.27, "EUR": 1.08, "CAD": 0.72, "AED": 0.27, "PKR": 0.00357}, "sym": {"USD": "$", "GBP": "\u00a3", "EUR": "\u20ac", "CAD": "CA$", "AED": "AED ", "PKR": "PKR "}, "t1": 5, "t2": 15, "p1": 12000, "p2": 20000, "p3": 35000, "r1": 50, "r2": 120, "noWin": "Honest answer: at this cost, ready-made snow software wins on cash. Build your own only if your pricing rules, your brand or proof of service matter more than the saving."};
+let cur=CFG.base;
+const $=id=>document.getElementById(id);
+function fmt(base){const v=base/parseFloat($('rate').value||1);return CFG.sym[cur]+Math.round(v).toLocaleString('en-US');}
+function calc(){
+  const units=+$('units').value||0, months=+$('months').value||12;
+  const rate=parseFloat($('rate').value||1);
+  const monthlyNow=(+$('monthly').value||0)*rate; // to base currency
+  const build=units<=CFG.t1?CFG.p1:units<=CFG.t2?CFG.p2:CFG.p3;
+  const run=units<=CFG.t2?CFG.r1:CFG.r2;
+  const yearlyNow=monthlyNow*months, yearlySave=yearlyNow-run*12;
+  $('heroPrice').textContent=fmt(CFG.p1);
+  document.querySelectorAll('.conv').forEach(el=>{el.textContent=fmt(+el.dataset.base)+(el.dataset.suffix||'');});
+  $('rBuild').textContent=fmt(build)+(units>CFG.t2?' +':'');
+  $('rRun').textContent=fmt(run);
+  $('rNow').textContent=fmt(yearlyNow);
+  $('rSave').textContent=yearlySave>0?fmt(yearlySave):'—';
+  $('rBreak').textContent=yearlySave>0?Math.ceil(build/yearlySave*12)+' months':'never on cash alone';
+  $('rOwn36').textContent=fmt(build+run*36);
+  $('rRent36').textContent=fmt(yearlyNow*3);
+  $('rVerdict').textContent=yearlySave<=0
+    ? CFG.noWin
+    : 'Your own system pays for itself in about '+Math.ceil(build/yearlySave*12)+' months, then saves about '+fmt(yearlySave)+' a year — and the code and data are yours.';
+}
+function setCur(c){const oldRate=parseFloat($('rate').value||1),newRate=CFG.rates[c];
+  if(c!==cur&&oldRate>0){const v=parseFloat($('monthly').value||0);$('monthly').value=Math.round(v*oldRate/newRate);}
+  cur=c;$('currency').value=c;$('rate').value=newRate;
+  document.querySelectorAll('.curbar button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cur===c));calc();}
+document.querySelectorAll('.curbar button').forEach(b=>b.onclick=()=>setCur(b.dataset.cur));
+$('currency').onchange=e=>setCur(e.target.value);
+['rate','units','months','monthly'].forEach(id=>$(id).addEventListener('input',calc));
+calc();
+</script></body></html>
