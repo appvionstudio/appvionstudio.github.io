@@ -110,7 +110,53 @@
 <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can a system like this run our own riders, not a marketplace?","acceptedAnswer":{"@type":"Answer","text":"Yes \u2014 that is exactly what D. Delivery is. Your riders, your rates, your cash rules, in apps carrying your name. It is not a marketplace taking commission on your orders. See delivery and courier app development for what each level includes."}},{"@type":"Question","name":"We move cargo between cities, not food. Does it fit?","acceptedAnswer":{"@type":"Answer","text":"The workflow was built for parcels and cargo: CN numbers, digital bilty and runsheets, branch-to-branch movement, video proof at pickup and delivery, and cash settlement per rider. Food delivery is a different, simpler problem."}},{"@type":"Question","name":"What would our version cost?","acceptedAnswer":{"@type":"Answer","text":"For a courier or cargo business in Pakistan, builds start from PKR 300,000 and most land between PKR 3 and 7 lakh depending on roles and integrations, as one fixed price. The calculator on the delivery page prices your own scope in your currency before any call."}}]}
     </script>
-</head>
+<style>
+/* Professional real-screen presentation — 2026-12-23 image correction.
+   Whole screens, natural aspect ratio, no crop, no overlay. */
+.phones{align-items:start}
+.phones figure,.av-shot{margin:0;text-align:center}
+.phones img,.av-shot img{
+  width:min(230px,100%);height:auto;aspect-ratio:auto;object-fit:contain;object-position:center;
+  display:block;margin-inline:auto;border:7px solid #16233a;border-radius:30px;background:#fff;
+  box-shadow:0 22px 48px rgba(22,35,58,.18)
+}
+.phones figcaption,.av-shot figcaption{
+  max-width:230px;margin:14px auto 0;color:#44546c;font-size:14px;line-height:1.5;text-align:center
+}
+.av-shot-grid{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 22px;align-items:start;margin-top:32px
+}
+.av-shot{
+  padding:28px 18px 22px;background:linear-gradient(180deg,#fff,#f4f1e7);
+  border:1px solid #eceade;border-radius:22px;box-shadow:0 12px 34px rgba(22,35,58,.07)
+}
+.av-shot img{width:min(220px,100%)}
+.av-shot figcaption strong{display:block;color:#16233a;font-size:15px;margin-bottom:3px}
+.av-shot figcaption span{display:block}
+.av-shot-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
+.av-shot-single{max-width:560px;margin-inline:auto}
+.screens-grid .av-shot{padding:24px 14px 20px}
+.screens-grid .shot-phone{width:min(220px,100%);aspect-ratio:auto;border:0;border-radius:0;box-shadow:none;background:transparent;overflow:visible}
+.screens-grid .shot-phone::before{display:none}
+.screens-grid .shot-phone img{width:100%}
+.case-visual .shot-phone{width:min(250px,80%);aspect-ratio:auto;border:0;box-shadow:none;background:transparent;overflow:visible}
+.case-visual .shot-phone::before{display:none}
+.case-visual .shot-phone img{width:min(250px,100%);height:auto;object-fit:contain;border:7px solid #16233a;border-radius:30px;box-shadow:0 22px 48px rgba(22,35,58,.18)}
+@media(max-width:900px){.av-shot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){
+  .phones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+  .phones img{width:min(190px,100%)}
+  .phones figcaption{max-width:190px;font-size:13px}
+}
+@media(max-width:620px){
+  .av-shot-grid,.av-shot-pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+  .av-shot{padding:18px 8px 16px;border-radius:18px}
+  .av-shot img{width:min(170px,100%);border-width:5px;border-radius:24px}
+  .av-shot figcaption{font-size:13px}
+  .screens-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:380px){.av-shot-grid,.av-shot-pair{grid-template-columns:1fr}.av-shot img{width:min(220px,82vw)}}
+</style></head>
 <body class="home-page case-study-page">
     <a class="skip-link" href="#main">Skip to content</a>
 
@@ -178,7 +224,7 @@
                     </div>
 
                     <div class="case-visual">
-                        <div class="shot-phone"><img src="/assets/screens/ddelivery-video-proof.webp" alt="D. Delivery rider app recording the mandatory pickup proof video of a parcel" fetchpriority="high" decoding="async"></div>
+                        <div class="shot-phone"><img src="/assets/screens/ddelivery-video-proof.webp" width="540" height="1224" alt="D. Delivery rider app recording the mandatory pickup proof video of a parcel" fetchpriority="high" decoding="async"></div>
                     </div>
                 </div>
             </section>
@@ -260,37 +306,37 @@
                         The customer booking flow, IMEI capture, live tracking, and the rider's proof-of-delivery sequence.
                     </p>
                 </div>
-                <div class="container screens-grid">
-                    <figure>
-                        <div class="shot-phone"><img src="/assets/screens/ddelivery-imei-scanner.webp" alt="D. Delivery IMEI barcode scanner with a manual entry fallback" loading="lazy" decoding="async"></div>
+                <div class="container screens-grid av-shot-grid">
+                    <figure class="av-shot">
+                        <div class="shot-phone"><img src="/assets/screens/ddelivery-imei-scanner.webp" width="540" height="1116" alt="D. Delivery IMEI barcode scanner with a manual entry fallback" loading="lazy" decoding="async"></div>
                         <figcaption><strong>IMEI Capture</strong><span>Customer &middot; Scan or enter manually</span></figcaption>
                     </figure>
-                    <figure>
-                        <div class="shot-phone"><img src="/assets/screens/ddelivery-order-placed.webp" alt="D. Delivery order confirmation screen preparing live tracking" loading="lazy" decoding="async"></div>
+                    <figure class="av-shot">
+                        <div class="shot-phone"><img src="/assets/screens/ddelivery-order-placed.webp" width="540" height="1224" alt="D. Delivery order confirmation screen preparing live tracking" loading="lazy" decoding="async"></div>
                         <figcaption><strong>Order Placed</strong><span>Customer &middot; Booking confirmed</span></figcaption>
                     </figure>
-                    <figure>
-                        <div class="shot-phone"><img src="/assets/screens/ddelivery-live-tracking.webp" alt="D. Delivery live order tracking with rider position, ETA and pickup proof video" loading="lazy" decoding="async"></div>
+                    <figure class="av-shot">
+                        <div class="shot-phone"><img src="/assets/screens/ddelivery-live-tracking.webp" width="540" height="968" alt="D. Delivery live order tracking with rider position, ETA and pickup proof video" loading="lazy" decoding="async"></div>
                         <figcaption><strong>Live Tracking</strong><span>Customer &middot; ETA and pickup proof</span></figcaption>
                     </figure>
-                    <figure>
-                        <div class="shot-phone"><img src="/assets/screens/ddelivery-delivery-receipt.webp" alt="D. Delivery delivery receipt showing IMEI, distance and full fare breakdown" loading="lazy" decoding="async"></div>
+                    <figure class="av-shot">
+                        <div class="shot-phone"><img src="/assets/screens/ddelivery-delivery-receipt.webp" width="540" height="968" alt="D. Delivery delivery receipt showing IMEI, distance and full fare breakdown" loading="lazy" decoding="async"></div>
                         <figcaption><strong>Delivery Receipt</strong><span>Customer &middot; IMEI and fare breakdown</span></figcaption>
                     </figure>
-                    <figure>
-                        <div class="shot-phone"><img src="/assets/screens/ddelivery-rider-job-alert.webp" alt="D. Delivery rider job broadcast alert and admin-assigned job acknowledgement" loading="lazy" decoding="async"></div>
+                    <figure class="av-shot">
+                        <div class="shot-phone"><img src="/assets/screens/ddelivery-rider-job-alert.webp" width="540" height="1516" alt="D. Delivery rider job broadcast alert and admin-assigned job acknowledgement" loading="lazy" decoding="async"></div>
                         <figcaption><strong>Job Alert</strong><span>Rider &middot; Broadcast and dispatch</span></figcaption>
                     </figure>
-                    <figure>
-                        <div class="shot-phone"><img src="/assets/screens/ddelivery-video-proof.webp" alt="D. Delivery rider app recording a mandatory proof of delivery video" loading="lazy" decoding="async"></div>
+                    <figure class="av-shot">
+                        <div class="shot-phone"><img src="/assets/screens/ddelivery-video-proof.webp" width="540" height="1224" alt="D. Delivery rider app recording a mandatory proof of delivery video" loading="lazy" decoding="async"></div>
                         <figcaption><strong>Video Proof</strong><span>Rider &middot; Pickup and drop-off</span></figcaption>
                     </figure>
-                    <figure>
-                        <div class="shot-phone"><img src="/assets/screens/ddelivery-signature.webp" alt="D. Delivery recipient e-signature pad for confirming receipt" loading="lazy" decoding="async"></div>
+                    <figure class="av-shot">
+                        <div class="shot-phone"><img src="/assets/screens/ddelivery-signature.webp" width="540" height="1224" alt="D. Delivery recipient e-signature pad for confirming receipt" loading="lazy" decoding="async"></div>
                         <figcaption><strong>E-Signature</strong><span>Rider &middot; Recipient confirms receipt</span></figcaption>
                     </figure>
-                    <figure>
-                        <div class="shot-phone"><img src="/assets/screens/ddelivery-rate-delivery.webp" alt="D. Delivery customer rating screen after a completed delivery" loading="lazy" decoding="async"></div>
+                    <figure class="av-shot">
+                        <div class="shot-phone"><img src="/assets/screens/ddelivery-rate-delivery.webp" width="540" height="968" alt="D. Delivery customer rating screen after a completed delivery" loading="lazy" decoding="async"></div>
                         <figcaption><strong>Rate Delivery</strong><span>Customer &middot; Post-delivery feedback</span></figcaption>
                     </figure>
                 </div>
