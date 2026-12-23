@@ -1,461 +1,130 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-G75C44N2Y4"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag("consent", "default", { analytics_storage: "denied", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
-        try { if (localStorage.getItem("appvion-consent") === "granted") gtag("consent", "update", { analytics_storage: "granted" }); } catch (e) {}
-        gtag("js", new Date());
-        gtag("config", "G-G75C44N2Y4");
-    </script>
-    <script src="/analytics-events.js" defer></script>
-    <script src="/consent.js" defer></script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PropFix Case Study: Work Order App | AppVion Studio</title>
-    <meta name="description" content="How we built PropFix: a Kotlin Multiplatform property maintenance platform linking managers and contractors through work orders, proof of work and approval.">
-    <meta name="keywords" content="property maintenance app development, work order management app, field service app, contractor management software, Kotlin Multiplatform case study, Supabase app development">
-    <meta name="robots" content="index, follow, max-image-preview:large">
-    <link rel="canonical" href="https://appvionstudio.com/work/profix/">
-    <meta property="og:type" content="article">
-    <meta property="og:site_name" content="AppVion Studio">
-    <meta property="og:title" content="PropFix — Property Maintenance &amp; Work Order Platform | AppVion Studio">
-    <meta property="og:description" content="A Kotlin Multiplatform maintenance workflow: contractor assignment, proof of work, progress visibility, and manager approval in one mobile system.">
-    <meta property="og:image" content="https://appvionstudio.com/assets/og/case-profix.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="PropFix case study with manager home and job detail screens">
-    <meta property="og:url" content="https://appvionstudio.com/work/profix/">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="PropFix — Property Maintenance &amp; Work Order Platform">
-    <meta name="twitter:description" content="Contractor assignment, proof of work, and manager approval in one Kotlin Multiplatform system.">
-    <meta name="twitter:image" content="https://appvionstudio.com/assets/og/case-profix.jpg">
-    <meta name="twitter:image:alt" content="PropFix case study with manager home and job detail screens">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"></noscript>
-    <link rel="icon" href="/appvion-logo-icon.png">
-    <link rel="apple-touch-icon" href="/appvion-logo-icon.png">
-    <link rel="stylesheet" href="/styles.css?v=20261021-perf">
-    <link rel="stylesheet" href="/ui-fixes.css?v=20261113-clients">
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Article",
-      "headline": "PropFix: a Kotlin Multiplatform property maintenance and work order platform",
-      "description": "Case study of a property maintenance platform engineered by AppVion Studio, covering work order dispatch, contractor onboarding, proof of work, and manager approval.",
-      "image": "https://appvionstudio.com/assets/screens/propfix-manager-today.webp",
-      "datePublished": "2026-08-16",
-      "dateModified": "2026-11-14",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://appvionstudio.com/work/profix/"
-      },
-      "author": {
-        "@type": "Organization",
-        "@id": "https://appvionstudio.com/#organization",
-        "name": "AppVion Studio",
-        "url": "https://appvionstudio.com/"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://appvionstudio.com/#organization",
-        "name": "AppVion Studio",
-        "url": "https://appvionstudio.com/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://appvionstudio.com/appvion-logo-icon.png"
-        }
-      },
-      "about": [
-        {
-          "@id": "https://appvionstudio.com/work/profix/#app"
-        },
-        "Property maintenance software",
-        "Work order management",
-        "Kotlin Multiplatform",
-        "Field service app development"
-      ]
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://appvionstudio.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Work", "item": "https://appvionstudio.com/work/" },
-        { "@type": "ListItem", "position": 3, "name": "PropFix", "item": "https://appvionstudio.com/work/profix/" }
-      ]
-    }
-    </script>
-</head>
-<body class="home-page case-study-page">
-    <a class="skip-link" href="#main">Skip to content</a>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PropFix: Housing Society &amp; Property Maintenance Complaint App | AppVion Studio, Multan</title>
+<meta name="description" content="PropFix by AppVion Studio, Multan: residents raise maintenance complaints, the society office assigns the job, the contractor proves the repair with photos. Live on Google Play. See custom build cost in your currency.">
+<link rel="canonical" href="https://appvionstudio.com/work/profix/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AppVion Studio">
+<meta property="og:title" content="PropFix: Housing Society &amp; Property Maintenance Complaint App | AppVion Studio, Multan"><meta property="og:description" content="PropFix by AppVion Studio, Multan: residents raise maintenance complaints, the society office assigns the job, the contractor proves the repair with photos. Live on Google Play. See custom build cost in your currency.">
+<meta property="og:url" content="https://appvionstudio.com/work/profix/"><meta property="og:image" content="https://appvionstudio.com/work/profix/img/propfix-manager-today.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="img/propfix-manager-today.webp" fetchpriority="high">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://appvionstudio.com/work/profix/#webpage", "url": "https://appvionstudio.com/work/profix/", "name": "PropFix: housing society and property maintenance complaint app", "inLanguage": "en", "datePublished": "2026-08-16", "dateModified": "2026-12-23", "isPartOf": {"@type": "WebSite", "name": "AppVion Studio", "url": "https://appvionstudio.com/"}, "about": {"@id": "https://appvionstudio.com/work/profix/#service"}, "breadcrumb": {"@id": "https://appvionstudio.com/work/profix/#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://appvionstudio.com/work/profix/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://appvionstudio.com/"}, {"@type": "ListItem", "position": 2, "name": "Work", "item": "https://appvionstudio.com/work/"}, {"@type": "ListItem", "position": 3, "name": "PropFix", "item": "https://appvionstudio.com/work/profix/"}]}, {"@type": "Service", "@id": "https://appvionstudio.com/work/profix/#service", "name": "Custom housing society and property maintenance app development", "serviceType": "Property maintenance complaint-to-repair software development", "provider": {"@type": "Organization", "name": "AppVion Studio", "url": "https://appvionstudio.com/", "address": {"@type": "PostalAddress", "addressLocality": "Multan", "addressCountry": "PK"}}, "areaServed": [{"@type": "Country", "name": "Pakistan"}, {"@type": "Place", "name": "Worldwide"}], "description": "Custom property maintenance software: residents complaints, work order dispatch, contractor proof of repair and office approval for housing societies, developers and property managers.", "offers": {"@type": "Offer", "priceCurrency": "PKR", "price": "300000", "description": "Starting build price for a custom system like this; the page calculator converts the estimate into the visitor's currency. Final quote depends on scope."}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does a housing society complaint app like PropFix cost?", "acceptedAnswer": {"@type": "Answer", "text": "PropFix itself is live on Google Play and a society or property office can start on its free plan. A custom system under your own brand \u2014 residents\u2019 complaints, office dispatch, contractor proof of repair \u2014 starts at PKR 300,000 in Pakistan, and most business apps we build there land between PKR 3 and 7 lakh. The calculator on this page converts the estimate into your currency."}}, {"@type": "Question", "name": "Does PropFix collect maintenance dues?", "acceptedAnswer": {"@type": "Answer", "text": "No \u2014 deliberately. PropFix runs the complaint-to-repair workflow: resident reports, office assigns, contractor proves the fix, office approves. Maintenance dues and society accounting stay in your existing system; we would rather do the repair workflow properly than pretend to be an accounting package."}}, {"@type": "Question", "name": "Is PropFix on iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Not in production. PropFix is live on Android on Google Play. The iOS code is written from the same shared Kotlin codebase, but it has not yet run on a real iPhone, so we do not claim iOS until it has been tested on real hardware. Any page that says otherwise is ahead of the truth."}}, {"@type": "Question", "name": "Can a developer use it before handover?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. During the defect-liability period before handover, residents raise snagging and repair complaints in the app, the developer\u2019s team assigns each job, and before/after photos close it with evidence \u2014 instead of complaint registers and WhatsApp threads nobody can search later."}}, {"@type": "Question", "name": "We already use WhatsApp groups for complaints. Why change?", "acceptedAnswer": {"@type": "Answer", "text": "If complaints are few and someone always answers, WhatsApp is free and familiar \u2014 keep it. Change when complaints get lost, nobody can say what is open right now, or a resident disputes whether a repair happened. That is the point where a board, an owner and photo proof pay for themselves."}}, {"@type": "Question", "name": "Who owns the code and data if you build ours?", "acceptedAnswer": {"@type": "Answer", "text": "You do. On final payment the source code, repositories, store listings and backend accounts are yours, and payment is made against milestones."}}]}]}</script>
+</head><body><div class="wrap">
+<header><div class="pill"><span class="brand"><img src="img/appvion-logo-icon.webp" width="256" height="256" alt="" aria-hidden="true">AppVion Studio</span>
+<nav><a href="/work/">Work</a> <a href="/pricing.html">Pricing</a> <a class="btn" href="#calculator">Calculate my cost</a></nav></div></header>
 
-    <div class="site-shell">
-        <header class="topbar" data-header>
-            <a class="brand" href="/" aria-label="AppVion Studio Home">
-                <span class="brand-mark">
-                    <img class="brand-mark-image" src="/appvion-logo-icon-128.webp" alt="AppVion Studio logo">
-                </span>
-                <span class="brand-text">
-                    <strong>AppVion Studio</strong>
-                    <small>Case study</small>
-                </span>
-            </a>
-            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
-                <span></span>
-                <span></span>
-            </button>
+<nav aria-label="Breadcrumb" class="small"><a href="/">Home</a> › <a href="/work/">Work</a> › <span aria-current="page">PropFix</span></nav>
+<main><div class="hero"><div>
+<div class="eyebrow">Housing society · Property maintenance · Complaint to repair</div>
+<h1>Residents’ complaints, fixed and proved — not lost in a WhatsApp group.</h1>
+<p class="lede">PropFix is a live maintenance platform for housing societies, developers before handover, and property managers: a resident reports the fault, the society office turns it into a job and assigns a contractor, and the repair closes with before and after photos the office approves. It deliberately does not collect maintenance dues — it does the complaint-to-repair workflow properly. See <a href="/housing-society-complaint-app/">how a housing society runs PropFix</a>, or <a href="#calculator">calculate a custom build in your currency</a>.</p>
+<div class="price"><span>Your own system, build cost from</span><br><b id="heroPrice">PKR 300,000</b>
+<div class="curbar" role="group" aria-label="Show prices in"><button data-cur="PKR" aria-pressed="true">PKR ₨</button><button data-cur="USD" aria-pressed="false">USD $</button><button data-cur="GBP" aria-pressed="false">GBP £</button><button data-cur="EUR" aria-pressed="false">EUR €</button><button data-cur="AED" aria-pressed="false">AED</button><button data-cur="SAR" aria-pressed="false">SAR</button></div>
+<p class="small">One page, one price, converted into your currency. PropFix itself starts free on Google Play; this is the cost of a system under your own brand.</p></div>
+<div class="cta"><a class="btn wa-btn" href="https://wa.me/923467277143" aria-label="Chat on WhatsApp" title="Chat on WhatsApp"><svg viewBox="0 0 24 24" role="img" aria-label="WhatsApp" focusable="false"><title>WhatsApp</title><path fill="#25D366" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Chat on WhatsApp</span></a><a class="btn ghost" href="https://calendly.com/ayyaz-appvionstudio/30min" target="_blank" rel="noopener noreferrer">Book a founder call</a></div>
+<p class="small">AppVion Studio, Multan · PropFix is live on Google Play (Android) · Published 16 Aug 2026 · Updated 23 Dec 2026</p>
+</div>
+<div class="phones">
+<figure><img src="img/propfix-manager-today.webp" width="600" height="1300" fetchpriority="high" decoding="async" alt="PropFix manager home showing open, dispatched and in-progress jobs and a waiting resident complaint"><figcaption>The office board — what is open, dispatched and waiting, at a glance.</figcaption></figure>
+<figure class="card"><img src="img/propfix-tenant-complaints.webp" width="600" height="1300" loading="lazy" decoding="async" style="width:100%;border-radius:14px" alt="Resident complaint in PropFix about a faulty bathroom extractor fan, marked open with medium urgency"><figcaption>A resident’s complaint — recorded, owned, and trackable.</figcaption></figure>
+</div></div>
 
-            <nav id="site-nav" class="nav-links" aria-label="Case study navigation">
-                <a href="/work/">Work</a>
-                <a href="/#services">Services</a>
-                <a href="/pricing.html">Pricing</a>
-                <a href="/#process">Process</a>
-                <a href="/faq.html">FAQ</a>
-                <a href="/about.html">About</a>
-                <a class="button nav-button" href="/#contact">Book a Call</a>
-            </nav>
-        </header>
+<section><div class="eyebrow">The problem</div><h2>Maintenance is coordinated by whoever is willing to keep chasing it.</h2>
+<p>The society office takes the report, finds a contractor, confirms the work happened, and answers for it when a resident or owner asks later. Jobs live in phone calls and messages, so nothing is searchable. Nobody can say which complaints are open right now without asking around. And “it’s done” is a claim, not a record — which makes every disputed bill unwinnable in either direction.</p>
+<div class="grid">
+<div class="card"><div class="tag">Residents</div><h3>Complaint in the app</h3><p>Residents and tenants report the fault with its urgency and follow its status, instead of phoning the office or posting in a group.</p></div>
+<div class="card"><div class="tag">Society office</div><h3>Assign the job</h3><p>The office converts a complaint into a work order against the property and assigns it to a contractor from its own directory, invited by code — not open sign-up.</p></div>
+<div class="card"><div class="tag">Contractor</div><h3>Proof of repair</h3><p>Before and after photos attach to the job itself. Months later, when a bill is queried, the evidence is on the record, not in a camera roll.</p></div>
+<div class="card"><div class="tag">Offline</div><h3>Sync you can see</h3><p>Built offline-first: work continues with poor signal and the dashboard states its own sync status, so “nothing to do” is never confused with “not heard from the server”.</p></div>
+</div>
+<div class="grid3" style="margin-top:16px">
+<figure class="card"><img src="img/propfix-manager-jobs.webp" width="600" height="1300" loading="lazy" decoding="async" style="width:100%;border-radius:14px" alt="PropFix jobs list for the manager filtered by open, dispatched and in-progress status"><figcaption>Every job by status — open, dispatched, in progress.</figcaption></figure>
+<figure class="card"><img src="img/propfix-job-detail.webp" width="600" height="1300" loading="lazy" decoding="async" style="width:100%;border-radius:14px" alt="PropFix job detail with the assigned contractor and proof-of-work photo slots"><figcaption>Job detail — who is assigned, and the proof slots.</figcaption></figure>
+<figure class="card"><img src="img/propfix-contractor-jobs.webp" width="600" height="1300" loading="lazy" decoding="async" style="width:100%;border-radius:14px" alt="PropFix contractor screen listing jobs on now and waiting to start"><figcaption>Contractor’s list — what to do next, no phone chase.</figcaption></figure>
+</div>
+<blockquote class="card" style="margin-top:16px"><p>“PropFix is very helpful, time-saving and easy to use. It saves us time, money and the headache of paperwork in the field.”</p><p class="small"><b>Rao Tasleem Khan</b>, Senior Sub-Engineer (Field), Construction — a PropFix user in the field.</p></blockquote>
+<p style="margin-top:24px">Real screenshots from the shipped Android build, test data shown as-is. The same complaint-to-proof pattern powers technician teams in our <a href="/field-service-app-development/">field service app development</a>, courier fleets in the <a href="/delivery-app-development/">custom delivery and courier app development</a> page and the <a href="/work/d-delivery/">D. Delivery case study</a>, and snow crews in <a href="/work/snowgrid/">SnowGrid</a>. Shared logic is built with <a href="/services/kotlin-multiplatform-development/">Kotlin Multiplatform development</a> and <a href="/services/android-to-kotlin-multiplatform/">Kotlin Multiplatform app development</a>.</p>
+</section>
 
-        <main id="main">
-            <section class="section study-hero-section">
-                <div class="container">
-                    <nav class="eyebrow" aria-label="Breadcrumb">
-                        <a href="/">Home</a> / <a href="/work/">Work</a> / PropFix
-                    </nav>
-                </div>
-                <div class="container study-hero">
-                    <div>
-                        <p class="eyebrow">Property maintenance platform</p>
-                        <h1>PropFix: a field service command layer for modern maintenance teams.</h1>
-                        <p class="lead">
-                            A Kotlin Multiplatform maintenance workflow connecting property managers and the contractors who do
-                            the work &mdash; job assignment, proof of work, progress visibility, and manager approval in one
-                            system instead of four phone calls and a paper docket.
-                        </p>
-                        <div class="case-tags">
-                            <span>Kotlin Multiplatform</span>
-                            <span>Compose Multiplatform</span>
-                            <span>Supabase</span>
-                            <span>Work orders</span>
-                            <span>Multi-role</span>
-                        </div>
-                        <div class="hero-proof">
-                            <span>3 roles</span>
-                            <span>Android &amp; iOS from one codebase</span>
-                            <span>Offline-capable</span>
-                            <span>Live on Google Play</span>
-                        </div>
-                        <p class="article-byline">Published <time datetime="2026-08-16">16 Aug 2026</time> &middot; Updated <time datetime="2026-11-14">14 Nov 2026</time></p>
-                        <div class="case-actions">
-                            <a class="button primary" href="https://play.google.com/store/apps/details?id=com.appvionstudio.propfix" target="_blank" rel="noopener noreferrer" data-contact-action="google-play" data-contact-label="PropFix case study Google Play">Get it on Google Play</a>
-                            <a href="https://www.youtube.com/shorts/xUjasnRtmkQ" target="_blank" rel="noreferrer">Watch the Demo</a>
-                            <a class="button secondary" href="/#contact">Build something like this</a>
-                        </div>
-                    </div>
+<section id="calculator"><div class="calc"><div>
+<div class="eyebrow">Maintenance app cost calculator</div><h2>What would your own system cost?</h2><p>Enter your units and what you pay now. We estimate the build, the running cost, and how long until it pays for itself — including the honest answer when PropFix’s free plan or ready software wins.</p>
+<label for="currency">Show money in</label><select id="currency"><option value="PKR">Pakistani rupee (PKR)</option><option value="USD">US dollar (USD)</option><option value="GBP">British pound (GBP)</option><option value="EUR">Euro (EUR)</option><option value="AED">UAE dirham (AED)</option><option value="SAR">Saudi riyal (SAR)</option></select>
+<label for="rate">Exchange rate — PKR per 1 unit (editable, estimate only)</label>
+<input id="rate" type="number" min="0.0001" step="any" value="1">
+<div class="row"><div><label for="units">Houses / units / properties</label><input id="units" type="number" min="1" value="200"></div>
+<div><label for="months">Months a year you pay for software</label><input id="months" type="number" min="1" max="12" value="12"></div></div>
+<label for="monthly">Current software cost / month</label>
+<input id="monthly" type="number" min="0" value="25000">
+<p class="small" style="color:#c9d4e8">Current-cost figures are read in the currency you selected above. Conversion is an estimate, not a live bank rate — change the rate to today’s and every figure updates. Prices below are readable with JavaScript off.</p>
+</div>
+<div class="results" aria-live="polite"><h3>Your estimate</h3>
+<div class="line"><span>Estimated build cost</span><b id="rBuild">—</b></div>
+<div class="line"><span>Running cost / month (hosting etc., at actuals)</span><b id="rRun">—</b></div>
+<div class="line"><span>You pay now / year</span><b id="rNow">—</b></div>
+<div class="line"><span>Saving per year after build</span><b id="rSave">—</b></div>
+<div class="line"><span>Break-even</span><b id="rBreak">—</b></div>
+<div class="line"><span>3-year cost: own system</span><b id="rOwn36">—</b></div>
+<div class="line"><span>3-year cost: keep paying rent</span><b id="rRent36">—</b></div>
+<div class="verdict" id="rVerdict"></div>
+</div></div></section>
 
-                    <div class="case-visual">
-                        <div class="shot-phone"><img src="/assets/screens/propfix-manager-today.webp" alt="PropFix manager home with open, dispatched, in-progress and completed jobs and a waiting tenant complaint" fetchpriority="high" decoding="async"></div>
-                    </div>
-                </div>
-            </section>
+<section><div class="eyebrow">Scope &amp; price</div><h2>What each level includes.</h2>
+<p>Pakistan builds are priced in rupees — most business apps we build land between PKR 3 and 7 lakh — and converted above into your currency. International engagements are quoted after a founder call (our international range is $12,000–$35,000; see <a href="/pricing.html">app development pricing</a>). PropFix itself can be downloaded and started on its free plan today.</p>
+<table><tr><th>Level</th><th>Build</th><th>Included</th><th>Not included</th><th>Running cost</th></tr>
+<tr><td><b>Starter</b><br>one society / portfolio, up to ~100 units</td><td class="conv" data-base="300000">PKR 300,000</td><td>Resident complaints, office board, contractor jobs, photo proof, offline sync</td><td>Maintenance dues &amp; accounting, resident payments</td><td>Hosting at actuals, est. PKR 5,000/mo</td></tr>
+<tr><td><b>Growth</b><br>up to ~500 units</td><td class="conv" data-base="500000">PKR 500,000</td><td>Everything in Starter + properties &amp; invite codes, reports, your own branding and store listing</td><td>Dues collection, custom integrations</td><td>Hosting at actuals, est. PKR 5,000–10,000/mo</td></tr>
+<tr><td><b>Full platform</b><br>developer / multi-society</td><td class="conv" data-base="700000" data-suffix="+">PKR 700,000+</td><td>Everything in Growth + handover/defect workflow, multi-society controls, integrations</td><td>Accounting package, hardware</td><td>Hosting at actuals, quoted</td></tr></table>
+<p class="small">Platform truth, stated plainly: PropFix is live on Android. The iOS code is written from the same shared codebase but has not yet run on a real iPhone, so iOS is not claimed as in production — if your residents need iPhone on day one, say so on the founder call and we will price the real-device testing honestly.</p>
+</section>
 
-            <section class="section">
-                <div class="container section-heading">
-                    <p class="eyebrow">The problem</p>
-                    <h2>Maintenance work is coordinated by whoever is willing to keep chasing it.</h2>
-                </div>
-                <div class="container study-grid">
-                    <section class="study-panel reveal in-view">
-                        <p class="eyebrow">Context</p>
-                        <p>
-                            A property manager looking after multiple sites is the hub of every maintenance job &mdash; taking
-                            the report, finding an available contractor, confirming the work happened, and answering for it if
-                            an owner asks later.
-                        </p>
-                    </section>
-                    <section class="study-panel reveal in-view">
-                        <p class="eyebrow">What kept breaking</p>
-                        <p>
-                            Jobs lived in phone calls and messages, so nothing was searchable. Nobody could say which jobs were
-                            open right now without asking around. And "it's done" was a claim, not a record &mdash; which made
-                            invoice disputes unwinnable in either direction.
-                        </p>
-                    </section>
-                    <section class="study-panel reveal in-view">
-                        <p class="eyebrow">The real requirement</p>
-                        <p>
-                            A shared state that all three parties read from and write to: the manager who raises the job, the
-                            contractor who does it, and the admin who oversees the whole portfolio.
-                        </p>
-                    </section>
-                </div>
-            </section>
+<section><div class="eyebrow">Honest comparison</div><h2>Ready software, PropFix free, or your own app?</h2>
+<div class="grid2">
+<div class="card"><h3>When ready-made wins</h3><p>If one society office just needs complaints recorded and assigned, download PropFix and start on the free plan, or keep a cheap rented tool. Building your own app to do what a free download already does is money wasted, and we will tell you so.</p></div>
+<div class="card"><h3>When your own app wins</h3><p>When you are a developer handing over multiple projects, a management company running many societies, or you need your own brand, your own rules and offline working that a rented tool will not give you — and the monthly rent across every unit has started to exceed a fixed build cost that stops growing.</p></div>
+</div></section>
 
-            <section class="section">
-                <div class="container section-heading">
-                    <p class="eyebrow">Inside the app</p>
-                    <h2>Screens from the build.</h2>
-                </div>
-                <div class="container screens-grid">
-                    <figure>
-                        <div class="shot-phone"><img src="/assets/screens/propfix-sign-in.webp" alt="PropFix sign-in screen" width="600" height="1300" loading="lazy" decoding="async"></div>
-                        <figcaption><strong>Sign in</strong><span>Role-based entry, encrypted on device</span></figcaption>
-                    </figure>
-                    <figure>
-                        <div class="shot-phone"><img src="/assets/screens/propfix-manager-today.webp" alt="PropFix manager home with the job board counts" width="600" height="1300" loading="lazy" decoding="async"></div>
-                        <figcaption><strong>Today</strong><span>Manager &middot; The board at a glance</span></figcaption>
-                    </figure>
-                    <figure>
-                        <div class="shot-phone"><img src="/assets/screens/propfix-manager-jobs.webp" alt="PropFix jobs list filtered by status" width="600" height="1300" loading="lazy" decoding="async"></div>
-                        <figcaption><strong>Jobs</strong><span>Manager &middot; Open, dispatched, in progress</span></figcaption>
-                    </figure>
-                    <figure>
-                        <div class="shot-phone"><img src="/assets/screens/propfix-job-detail.webp" alt="PropFix job detail with the assigned contractor and proof of work slots" width="600" height="1300" loading="lazy" decoding="async"></div>
-                        <figcaption><strong>Job detail</strong><span>Manager &middot; Assign and evidence</span></figcaption>
-                    </figure>
-                    <figure>
-                        <div class="shot-phone"><img src="/assets/screens/propfix-contractor-jobs.webp" alt="PropFix contractor list of jobs on now and waiting to start" width="600" height="1300" loading="lazy" decoding="async"></div>
-                        <figcaption><strong>My jobs</strong><span>Contractor &middot; What to do next</span></figcaption>
-                    </figure>
-                    <figure>
-                        <div class="shot-phone"><img src="/assets/screens/propfix-tenant-home.webp" alt="PropFix tenant home with reported issues and their status" width="600" height="1300" loading="lazy" decoding="async"></div>
-                        <figcaption><strong>Your home</strong><span>Tenant &middot; Report and follow up</span></figcaption>
-                    </figure>
-                </div>
-            </section>
+<section class="faq"><div class="eyebrow">Questions</div><h2>Asked by society offices, developers and property managers.</h2><details><summary>What does a housing society complaint app like PropFix cost?</summary><p>PropFix itself is live on Google Play and a society or property office can start on its free plan. A custom system under your own brand — residents’ complaints, office dispatch, contractor proof of repair — starts at PKR 300,000 in Pakistan, and most business apps we build there land between PKR 3 and 7 lakh. The calculator on this page converts the estimate into your currency.</p></details><details><summary>Does PropFix collect maintenance dues?</summary><p>No — deliberately. PropFix runs the complaint-to-repair workflow: resident reports, office assigns, contractor proves the fix, office approves. Maintenance dues and society accounting stay in your existing system; we would rather do the repair workflow properly than pretend to be an accounting package.</p></details><details><summary>Is PropFix on iPhone?</summary><p>Not in production. PropFix is live on Android on Google Play. The iOS code is written from the same shared Kotlin codebase, but it has not yet run on a real iPhone, so we do not claim iOS until it has been tested on real hardware. Any page that says otherwise is ahead of the truth.</p></details><details><summary>Can a developer use it before handover?</summary><p>Yes. During the defect-liability period before handover, residents raise snagging and repair complaints in the app, the developer’s team assigns each job, and before/after photos close it with evidence — instead of complaint registers and WhatsApp threads nobody can search later.</p></details><details><summary>We already use WhatsApp groups for complaints. Why change?</summary><p>If complaints are few and someone always answers, WhatsApp is free and familiar — keep it. Change when complaints get lost, nobody can say what is open right now, or a resident disputes whether a repair happened. That is the point where a board, an owner and photo proof pay for themselves.</p></details><details><summary>Who owns the code and data if you build ours?</summary><p>You do. On final payment the source code, repositories, store listings and backend accounts are yours, and payment is made against milestones.</p></details></section>
 
-            <section class="section">
-                <div class="container section-heading">
-                    <p class="eyebrow">The approach</p>
-                    <h2>Three roles, one shared job state.</h2>
-                </div>
-                <div class="container process-grid">
-                    <article class="process-step reveal in-view">
-                        <span>01</span>
-                        <h3>Property manager</h3>
-                        <p>Raise a work order against a property, assign it to a contractor from the directory, and watch its status move without chasing anyone.</p>
-                    </article>
-                    <article class="process-step reveal in-view">
-                        <span>02</span>
-                        <h3>Contractor</h3>
-                        <p>Join by invite code, see assigned jobs, work through them, and attach proof of completion from the phone already in hand.</p>
-                    </article>
-                    <article class="process-step reveal in-view">
-                        <span>03</span>
-                        <h3>Admin</h3>
-                        <p>Oversee the full portfolio: every property, every contractor, every open job, plus billing and plan management.</p>
-                    </article>
-                    <article class="process-step reveal in-view">
-                        <span>04</span>
-                        <h3>Shared core</h3>
-                        <p>Domain models, repositories, and business rules live in shared Kotlin so Android and iOS cannot disagree about what a job's status means.</p>
-                    </article>
-                </div>
-            </section>
-
-            <section class="section">
-                <div class="container section-heading">
-                    <p class="eyebrow">Engineering highlights</p>
-                    <h2>The parts that were harder than they look.</h2>
-                </div>
-                <div class="container study-grid">
-                    <section class="study-panel reveal in-view">
-                        <p class="eyebrow">Invite-code onboarding</p>
-                        <p>
-                            Contractors are not customers &mdash; they should not self-register into someone else's portfolio.
-                            Access is granted by a manager-generated invite code, so the contractor directory stays a curated
-                            list rather than an open sign-up form.
-                        </p>
-                    </section>
-                    <section class="study-panel reveal in-view">
-                        <p class="eyebrow">Proof of work</p>
-                        <p>
-                            Before and after records attach to the job itself, not to a chat thread. When an invoice is queried
-                            months later, the evidence is already sitting on the record rather than somewhere in a phone's
-                            camera roll.
-                        </p>
-                    </section>
-                    <section class="study-panel reveal in-view">
-                        <p class="eyebrow">Sync you can see</p>
-                        <p>
-                            The dashboard states its own sync status rather than silently assuming it is current. A field worker
-                            with poor signal can tell the difference between "nothing to do" and "we have not heard from the
-                            server lately" &mdash; a distinction most apps quietly collapse.
-                        </p>
-                    </section>
-                    <section class="study-panel reveal in-view">
-                        <p class="eyebrow">Shared logic, native shells</p>
-                        <p>
-                            Compose Multiplatform with Koin dependency injection and a local SQLDelight cache. Business rules
-                            are written once; each platform keeps its own native presentation.
-                        </p>
-                    </section>
-                </div>
-            </section>
-
-            <section class="section" id="client-feedback">
-                <div class="container section-heading">
-                    <p class="eyebrow">Client feedback</p>
-                    <h2>What a user in the field says.</h2>
-                </div>
-                <div class="container">
-                    <figure class="client-quote is-light">
-                        <blockquote>
-                            <p>&ldquo;PropFix is very helpful, time-saving and easy to use. It saves us time, money and the headache of paperwork in the field. The app is easy, user-friendly and fast for everyone: customers, contractors and admins. It is reshaping our work.&rdquo;</p>
-                        </blockquote>
-                        <figcaption>
-                            <strong>Rao Tasleem Khan</strong>
-                            <span>Senior Sub-Engineer (Field), Construction</span>
-                        </figcaption>
-                    </figure>
-                </div>
-            </section>
-
-            <section class="section stack-section">
-                <div class="container section-heading">
-                    <p class="eyebrow">Technology</p>
-                    <h2>The stack behind PropFix.</h2>
-                </div>
-                <div class="container stack-cloud">
-                    <span>Kotlin Multiplatform</span>
-                    <span>Compose Multiplatform</span>
-                    <span>Material 3</span>
-                    <span>Coroutines &amp; Flow</span>
-                    <span>Supabase</span>
-                    <span>Supabase Auth</span>
-                    <span>SQLDelight</span>
-                    <span>Koin</span>
-                    <span>Role-Based Access</span>
-                </div>
-            </section>
-
-            <section class="section">
-                <div class="container section-heading">
-                    <p class="eyebrow">More case studies</p>
-                    <h2>Other operational systems we have built.</h2>
-                </div>
-                <div class="container case-grid">
-                    <article class="case-card reveal in-view">
-                        <div>
-                            <span class="case-kicker">Logistics platform</span>
-                            <h3>D. Delivery</h3>
-                            <p>Three-app Kotlin Multiplatform delivery platform with dual video proof of delivery, expanding-radius dispatch, and server-enforced cash reconciliation.</p>
-                        </div>
-                        <a href="/work/d-delivery/">Read the Case Study</a>
-                    </article>
-                    <article class="case-card reveal in-view">
-                        <div>
-                            <span class="case-kicker">Fleet dispatch platform</span>
-                            <h3>SnowGrid</h3>
-                            <p>Three-role snow removal management platform with live dispatch mapping, area measurement, photo verification, and a payment ledger.</p>
-                        </div>
-                        <a href="/work/snowgrid/">Read the Case Study</a>
-                    </article>
-                    <article class="case-card reveal in-view">
-                        <div>
-                            <span class="case-kicker">All work</span>
-                            <h3>Full portfolio</h3>
-                            <p>Every case study and product demo in one place, across logistics, field service, education, events, and SaaS.</p>
-                        </div>
-                        <a href="/work/">Browse all case studies</a>
-                    </article>
-                    <article class="case-card reveal in-view">
-                        <div>
-                            <span class="case-kicker">Industry</span>
-                            <h3>Field service apps</h3>
-                            <p>Dispatch, work orders, proof of work and offline sync: what a field service app needs, from the products we have shipped.</p>
-                        </div>
-                        <a href="/field-service-app-development/">See field service apps</a>
-                    </article>
-                    <article class="case-card reveal in-view">
-                        <div>
-                            <span class="case-kicker">Housing societies</span>
-                            <h3>PropFix for housing societies</h3>
-                            <p>How a housing society or property office in Pakistan runs resident complaints in PropFix, from complaint to approved job.</p>
-                        </div>
-                        <a href="/housing-society-complaint-app/">See PropFix for societies</a>
-                    </article>
-                </div>
-            </section>
-
-            <section id="contact" class="section cta-section">
-                <div class="container cta-copy">
-                    <p class="eyebrow">Start the conversation</p>
-                    <h2>Managing properties, crews, or contractors?</h2>
-                    <p>
-                        Job assignment, proof of work, and getting paid for it &mdash; if that runs on phone calls and a
-                        spreadsheet today, it is usually a strong candidate for the same treatment.
-                    </p>
-                    <div class="case-actions">
-                        <a class="button primary" href="https://calendly.com/ayyaz-appvionstudio/30min" target="_blank" rel="noopener noreferrer" data-contact-action="strategy-call" data-contact-label="PropFix case study strategy call">Book a free 15-min call</a>
-                        <a class="button secondary" href="https://wa.me/923467277143" target="_blank" rel="noreferrer" data-contact-action="whatsapp" data-contact-label="PropFix case study WhatsApp">WhatsApp us</a>
-                    </div>
-                </div>
-            </section>
-        </main>
-
-        <footer class="footer">
-            <div class="container footer-grid">
-                <div>
-                    <a class="brand footer-brand" href="/" aria-label="AppVion Studio Home">
-                        <span class="brand-mark">
-                            <img class="brand-mark-image" src="/appvion-logo-icon-128.webp" alt="AppVion Studio logo">
-                        </span>
-                        <span class="brand-text">
-                            <strong>AppVion Studio</strong>
-                            <small>Mobile app development studio</small>
-                        </span>
-                    </a>
-                    <p>Android Native and Kotlin Multiplatform products, built in Multan and delivered worldwide.</p>
-                </div>
-                <nav class="footer-links" aria-label="Footer navigation">
-                    <a href="/work/">Work</a>
-                    <a href="/pricing.html">Pricing</a>
-                    <a href="/android-app-development.html">Android Development</a>
-                    <a href="/services/kotlin-multiplatform-development/">Kotlin Multiplatform</a>
-                    <a href="/field-service-app-development/">Field Service Apps</a>
-                    <a href="/delivery-app-development/">Delivery Apps</a>
-                    <a href="/insights/">Insights</a>
-                    <a href="/faq.html">FAQ</a>
-                    <a href="/about.html">About</a>
-                    <a href="/outsource-app-development-pakistan/">Outsourcing to Pakistan</a>
-                    <a href="/staff-attendance-app/">Staff attendance app</a>
-                    <a href="/housing-society-complaint-app/">Housing society app</a>
-                    <a href="/mobile-app-development-pakistan/">App Development in Pakistan</a>
-                    <a href="/mobile-app-development-multan/">App Development in Multan</a>
-                    <a href="/mobile-app-development-lahore/">App Development in Lahore</a>
-                    <a href="/mobile-app-development-islamabad/">App Development in Islamabad &amp; Rawalpindi</a>
-                    <a href="/mobile-app-development-karachi/">App Development in Karachi</a>
-                    <a href="/mobile-app-development-faisalabad/">App Development in Faisalabad</a>
-                    <a href="/business-automation-pakistan/">Business Automation</a>
-                    <a href="/#contact">Contact</a>
-                    <a href="https://www.linkedin.com/company/112235810/" target="_blank" rel="noreferrer">LinkedIn</a>
-                    <a href="https://www.facebook.com/appvionstudio" target="_blank" rel="noreferrer">Facebook</a>
-                    <a href="/privacy.html">Privacy</a>
-                    <a href="/terms.html">Terms</a>
-                </nav>
-            </div>
-            <div class="container footer-bottom">
-                <span>AppVion Studio &copy; <span id="year"></span></span>
-                <span>Multan, Pakistan &middot; Working worldwide</span>
-            </div>
-        </footer>
-    </div>
-
-    <a class="sticky-mobile-cta" href="https://wa.me/923467277143" target="_blank" rel="noreferrer" aria-label="Start a project on WhatsApp" data-contact-action="whatsapp" data-contact-label="Sticky WhatsApp">
-        <span>WhatsApp</span>
-        <strong>Start Project</strong>
-    </a>
-
-    <script>
-        document.getElementById("year").textContent = new Date().getFullYear();
-    </script>
-    <script src="/nav.js" defer></script>
-</body>
-</html>
+<section id="contact"><div class="switch"><div><h2 style="color:#fff">Talk to the founder.</h2>
+<p>Chat on WhatsApp for a quick answer in Pakistan, or book a founder call from anywhere in the world. AppVion Studio, Multan builds for clients in Pakistan and worldwide.</p></div>
+<div class="cta"><a class="btn wa-btn" href="https://wa.me/923467277143" aria-label="Chat on WhatsApp" title="Chat on WhatsApp"><svg viewBox="0 0 24 24" role="img" aria-label="WhatsApp" focusable="false"><title>WhatsApp</title><path fill="#25D366" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Chat on WhatsApp</span></a><a class="btn" href="https://calendly.com/ayyaz-appvionstudio/30min" target="_blank" rel="noopener noreferrer">Book a founder call</a></div></div></section>
+</main>
+<footer>AppVion Studio, Multan, Pakistan · Housing society complaint app · Property maintenance software · Work orders<br>
+Case study: /work/profix/ · Related: <a href="/housing-society-complaint-app/">PropFix for housing societies</a> · <a href="/field-service-app-development/">field service apps</a> · <a href="/work/snowgrid/">SnowGrid</a></footer>
+</div>
+<script>
+const CFG={"base": "PKR", "rates": {"PKR": 1, "USD": 280, "GBP": 355, "EUR": 300, "AED": 76, "SAR": 75}, "sym": {"PKR": "PKR ", "USD": "$", "GBP": "\u00a3", "EUR": "\u20ac", "AED": "AED ", "SAR": "SAR "}, "t1": 100, "t2": 500, "p1": 300000, "p2": 500000, "p3": 700000, "r1": 5000, "r2": 10000, "noWin": "Honest answer: at this cost, ready software \u2014 or PropFix\u2019s own free plan \u2014 wins on cash. Build your own only if your own brand, your rules or offline working matter more than the saving."};
+let cur=CFG.base;
+const $=id=>document.getElementById(id);
+function fmt(base){const v=base/parseFloat($('rate').value||1);return CFG.sym[cur]+Math.round(v).toLocaleString('en-US');}
+function calc(){
+  const units=+$('units').value||0, months=+$('months').value||12;
+  const rate=parseFloat($('rate').value||1);
+  const monthlyNow=(+$('monthly').value||0)*rate; // to base currency
+  const build=units<=CFG.t1?CFG.p1:units<=CFG.t2?CFG.p2:CFG.p3;
+  const run=units<=CFG.t2?CFG.r1:CFG.r2;
+  const yearlyNow=monthlyNow*months, yearlySave=yearlyNow-run*12;
+  $('heroPrice').textContent=fmt(CFG.p1);
+  document.querySelectorAll('.conv').forEach(el=>{el.textContent=fmt(+el.dataset.base)+(el.dataset.suffix||'');});
+  $('rBuild').textContent=fmt(build)+(units>CFG.t2?' +':'');
+  $('rRun').textContent=fmt(run);
+  $('rNow').textContent=fmt(yearlyNow);
+  $('rSave').textContent=yearlySave>0?fmt(yearlySave):'—';
+  $('rBreak').textContent=yearlySave>0?Math.ceil(build/yearlySave*12)+' months':'never on cash alone';
+  $('rOwn36').textContent=fmt(build+run*36);
+  $('rRent36').textContent=fmt(yearlyNow*3);
+  $('rVerdict').textContent=yearlySave<=0
+    ? CFG.noWin
+    : 'Your own system pays for itself in about '+Math.ceil(build/yearlySave*12)+' months, then saves about '+fmt(yearlySave)+' a year — and the code and data are yours.';
+}
+function setCur(c){const oldRate=parseFloat($('rate').value||1),newRate=CFG.rates[c];
+  if(c!==cur&&oldRate>0){const v=parseFloat($('monthly').value||0);$('monthly').value=Math.round(v*oldRate/newRate);}
+  cur=c;$('currency').value=c;$('rate').value=newRate;
+  document.querySelectorAll('.curbar button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cur===c));calc();}
+document.querySelectorAll('.curbar button').forEach(b=>b.onclick=()=>setCur(b.dataset.cur));
+$('currency').onchange=e=>setCur(e.target.value);
+['rate','units','months','monthly'].forEach(id=>$(id).addEventListener('input',calc));
+calc();
+</script></body></html>
