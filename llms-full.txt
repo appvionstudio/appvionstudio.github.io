@@ -4,15 +4,14 @@
 > Short version: https://appvionstudio.com/llms.txt
 > Machine-readable company record: https://appvionstudio.com/company.json
 > Generated 2026-12-23 from the 41 content pages in https://appvionstudio.com/sitemap.xml.
+> Pricing note: AppVion Studio (Multan, Pakistan) prices two markets separately. USD figures are for clients outside Pakistan; clients in Pakistan are priced in rupees, and most business apps there cost PKR 3 to 7 lakh. PropFix is Android live on Google Play; its iOS build is not published and has not run on a real iPhone. SnowGrid is live on Google Play; companies collect payment and SnowGrid records it in a ledger, with no in-app checkout.
 > Contact: ayyaz@appvionstudio.com | +92 346 7277143 | https://wa.me/923467277143
-
 
 
 ======================================================================
 ## Kotlin Multiplatform & Android App Development | AppVion Studio
 URL: https://appvionstudio.com/
 ======================================================================
-
 Skip to content
 Kotlin Multiplatform & Android studio
 ### Kotlin Multiplatform and Android apps for teams that work in the field.
@@ -297,7 +296,6 @@ Start Project
 ## Android & Kotlin Multiplatform Insights | AppVion Studio
 URL: https://appvionstudio.com/insights/
 ======================================================================
-
 Skip to content
 Insights
 ### Writing about the decisions, not the buzzwords.
@@ -351,7 +349,6 @@ Start Project
 ## Kotlin Multiplatform vs React Native for Business Apps
 URL: https://appvionstudio.com/insights/kotlin-multiplatform-vs-react-native/
 ======================================================================
-
 Skip to content
 Choosing a framework
 ### Kotlin Multiplatform vs React Native for business apps.
@@ -447,7 +444,6 @@ Start Project
 ## Is Kotlin Multiplatform Production-Ready in 2026?
 URL: https://appvionstudio.com/insights/kotlin-multiplatform-production-ready/
 ======================================================================
-
 Skip to content
 Straight answer
 ### Is Kotlin Multiplatform production-ready in 2026?
@@ -549,7 +545,6 @@ Start Project
 ## Kotlin Multiplatform App Cost in 2026: Real Prices
 URL: https://appvionstudio.com/insights/kotlin-multiplatform-app-cost/
 ======================================================================
-
 Skip to content
 Real prices
 ### How much does a Kotlin Multiplatform app cost?
@@ -688,7 +683,6 @@ Start Project
 ## Offline-First Mobile App Development: How It Works
 URL: https://appvionstudio.com/insights/offline-first-mobile-app-development/
 ======================================================================
-
 Skip to content
 Engineering for the field
 ### Offline-first mobile app development: how it actually works.
@@ -789,7 +783,6 @@ Start Project
 ## App Development Cost in Pakistan 2026: Prices in PKR
 URL: https://appvionstudio.com/insights/app-development-cost-in-pakistan/
 ======================================================================
-
 Skip to content
 Prices in rupees
 ### What an app costs in Pakistan in 2026, in rupees.
@@ -893,7 +886,6 @@ Start Project
 ## Biometric Machine vs Mobile Attendance App: Pakistan Guide
 URL: https://appvionstudio.com/insights/biometric-vs-mobile-attendance-pakistan/
 ======================================================================
-
 Skip to content
 Attendance systems
 ### Biometric machine or mobile attendance app: which suits your institution?
@@ -1015,7 +1007,6 @@ Start Project
 ## How to Choose a Software House in Multan: A Checklist
 URL: https://appvionstudio.com/insights/how-to-choose-a-software-house-in-multan/
 ======================================================================
-
 Skip to content
 Buyer's guide
 ### How to choose a software house in Multan: a buyer's checklist.
@@ -1132,7 +1123,6 @@ Start Project
 ## Housing Society Management App in Pakistan: What It Needs
 URL: https://appvionstudio.com/insights/housing-society-management-app-pakistan/
 ======================================================================
-
 Skip to content
 For housing societies
 ### What a housing society management app should do in Pakistan.
@@ -1263,7 +1253,6 @@ Start Project
 ## Kotlin Multiplatform vs Flutter for Business Apps
 URL: https://appvionstudio.com/insights/kotlin-multiplatform-vs-flutter/
 ======================================================================
-
 Skip to content
 Choosing a framework
 ### Kotlin Multiplatform vs Flutter for business apps.
@@ -1347,7 +1336,6 @@ Start Project
 ## Mobile App Case Studies & Portfolio | AppVion Studio
 URL: https://appvionstudio.com/work/
 ======================================================================
-
 Skip to content
 Case studies
 ### Mobile app development case studies built around real operational pressure.
@@ -1394,122 +1382,89 @@ Start Project
 
 
 ======================================================================
-## SnowGrid Case Study: Fleet Dispatch App | AppVion Studio
+## SnowGrid: Snow Removal Dispatch & Proof-of-Service Software | AppVion Studio, Multan
 URL: https://appvionstudio.com/work/snowgrid/
 ======================================================================
 
-Skip to content
-Fleet dispatch & field service
-### SnowGrid: a three-role dispatch platform for snow removal operations.
-One platform serving three completely different jobs — an operator running the fleet, a property owner buying a service, and a contractor working in the field in bad weather. Live dispatch mapping, map-based area measurement, photo verification, and a payment ledger.
-Fleet management
-Real-time dispatch
-GPS tracking
-Payment ledger
-Multi-role platform
-3 user roles
-14 screens
-Live GPS dispatch
-Published 16 Aug 2026 · Updated 25 Nov 2026
-Get it on Google Play
-Explore the Interactive Demo
-Build something like this
+Snow removal · Lawn care · Dispatch software
+## Snow removal software that proves every job was done.
+SnowGrid is a live dispatch and proof-of-service platform for snow companies: customers measure their property on a satellite map and book, the office dispatches crews by route, and contractors send before and after photos against every job — so a disputed invoice ends with evidence, not an argument. December is storm season: this is the system you wish you had before the first big snowfall, and the same pattern runs lawn routes in summer. See what your own system would cost , or read how the same approach powers our field service app development for technician teams .
+Your own system, build cost from $12,000
+USD $ GBP £ EUR € CAD $ AED PKR ₨
+One price, converted into your currency. Final quote depends on scope — the calculator below shows your estimate.
+Chat on WhatsApp Book a founder call
+AppVion Studio, Multan · SnowGrid is live on Google Play · Published 16 Aug 2026 · Updated 23 Dec 2026
+Measure the property on the map — quotes from area, not guesswork.
+Book in a few taps — no phone tag during a storm.
 The problem
-#### Snow work is priced by guesswork and paid on trust.
-Context
-Snow removal is a weather-driven business. Demand arrives in unpredictable bursts, the work has to be dispatched within hours, and the size of a job depends on a physical area nobody has actually measured.
-What kept breaking
-Quotes were eyeballed, so margin varied wildly between jobs. Dispatch happened over the phone with no view of who was closest or already busy. And once the snow melted, there was no way to prove a property had actually been cleared — which made every disputed invoice a stalemate.
-The real requirement
-Three separate products that stay in sync: an operator command centre, a self-serve customer app, and a field-first contractor app — all reading and writing the same job state in real time.
-The approach
-#### One platform, three deliberately different products.
-Each role got an interface designed around its actual working conditions, not a shared screen with features hidden by permission flags. The contractor app in particular is built for gloved hands, cold weather, and one-handed use in a vehicle.
-01
-##### Admin command centre
-Seven screens for fleet management, live dispatch, revenue and payment tracking, pricing configuration, and oversight of every job in the system.
-02
-##### Customer app
-Four screens: register a property, pin and measure its area on a live satellite map, choose snow depth and priority, get an instant quote, authorise payment.
-03
-##### Contractor app
-Three screens: receive real-time assignments, toggle availability, submit before and after photo verification, handle disputes, and track earnings and payouts.
-04
-##### Shared services
-Role-based authentication, a dynamic pricing engine, live GPS streaming, and a payment ledger tied to each job.
-Inside the apps
-#### Screens from the shipped build.
-Real screenshots from the three role-specific apps — the operator command centre, the customer booking flow, and the field contractor portal.
-Measure the property
-Customer · Map polygon tool
-Request snow removal
-Customer · A few taps
-Pricing engine
-Snow company · Its own rates
-Contractor payouts
-Contractor · Every job and what is owed
-Three roles
-One app for office, crews and customers
-Plans and billing
-Snow company · Usage against the plan
-Engineering highlights
-#### The parts that were harder than they look.
-Map-based area measurement
-Customers draw a polygon over their property on a satellite map and the system computes exact square footage from it. This is what turns a guessed quote into a calculated one — the single change with the largest effect on margin consistency across jobs.
-Dynamic pricing engine
-Price is a matrix, not a number: measured area combined with snow depth, priority tier, and environmental multipliers. Operators tune the matrix from the admin panel without a code change, so pricing can react to a season rather than waiting on a release.
-Live dispatch map
-Every active contractor streams position to a single operator map. Assignment decisions are made against who is genuinely nearest and available, rather than whoever picks up the phone first.
-Payment tied to proof
-Every job carries its own payment record next to its before and after photos, so the customer's protection and the contractor's payout rest on the same piece of evidence instead of on a phone call. We also built a Stripe escrow flow that holds payment until the photos are approved. The live app keeps it switched off: companies collect payment directly, and SnowGrid records it.
-Scope at a glance
-#### What the build actually covers.
-03
-Distinct user roles, each with a purpose-built interface rather than a shared screen.
-14
-Designed and built screens across the admin, customer, and contractor apps.
-08
-Core platform capabilities, from area measurement to the payment ledger.
-Live
-GPS fleet positions streamed to the operator dispatch map in real time.
-Technology
-#### The stack behind SnowGrid.
-Mobile App
-Real-Time Dispatch
-GPS Tracking
-Satellite Mapping
-Polygon Area Tool
-Payment Ledger
-Stripe Escrow Flow (off in live app)
-Role-Based Auth
-Photo Verification
-Dynamic Pricing Engine
-Revenue Dashboard
-More case studies
-#### Other operational systems we have built.
-Logistics platform
-##### D. Delivery
-Three-app Kotlin Multiplatform delivery platform with dual video proof of delivery, expanding-radius dispatch, and server-enforced cash reconciliation.
-Read the Case Study
-Email automation platform
-##### GMassPulse
-Mobile-first outreach platform with Google OAuth, Drive lead import, automated follow-ups, and real-time open tracking.
-Read the Case Study
-All work
-##### Full portfolio
-Every case study and product demo in one place, across logistics, field service, education, events, and SaaS.
-Browse all case studies
-Industry
-##### Field service apps
-Dispatch, work orders, proof of work and offline sync: what a field service app needs, from the products we have shipped.
-See field service apps
-Start the conversation
-#### Running a fleet, a crew, or a dispatch operation?
-Scheduling, job assignment, proof of work, and getting paid for it — if that currently runs on phone calls and a spreadsheet, it is usually a strong candidate for the same treatment.
-Book a free 15-min call
-WhatsApp us
-WhatsApp
-Start Project
+### Snow work is priced by guesswork and paid on trust.
+Demand arrives in storm bursts, crews must be dispatched within hours, and the size of a job depends on an area nobody measured. Quotes get eyeballed, so margin swings job to job. Dispatch happens by phone with no view of who is nearest or already busy. And once the snow melts, there is no proof a property was cleared — every disputed invoice becomes a stalemate.
+Dispatch
+#### Routes, not phone calls
+Every job, crew and property on one dispatch board and map, so assignment goes to who is genuinely nearest and available.
+Quoting
+#### Measured, then priced
+Customers draw their property on a satellite map; area, snow depth and priority feed a pricing engine your office tunes without a code change.
+Proof of service
+#### Before / after photos
+Photo proof attached to the job itself, next to its invoice and payout record — the customer’s protection and the contractor’s pay rest on the same evidence.
+Money
+#### Invoices & payouts
+A payment ledger per job: what was charged, what was collected, what each contractor is owed. Companies collect payment directly; SnowGrid records it.
+Your rates, your matrix — pricing you control, not the vendor’s.
+Contractor payouts — every job and what is owed, no spreadsheet.
+Three roles, one app — office, crews and customers.
+Real screenshots from the shipped build, test data shown as-is. The same dispatch-and-proof approach runs courier fleets in the D. Delivery courier platform case study and technician teams in our custom delivery and courier app development ; the shared Android logic is built with Kotlin Multiplatform development and Kotlin Multiplatform app development .
+Snow software cost calculator
+### What would your own system cost?
+Enter your crews and what you pay now. We estimate the build, the running cost, and how long until it pays for itself against renting — including the honest answer when renting wins.
+Show money in US dollar (USD) British pound (GBP) Euro (EUR) Canadian dollar (CAD) UAE dirham (AED) Pakistani rupee (PKR)
+Exchange rate — USD per 1 unit (editable, estimate only)
+Crews / contractors
+Months a year you pay for software
+Current software cost / month
+Current-cost figures are read in the currency you selected above. Conversion is an estimate, not a live bank rate — change the rate to today’s and every figure updates. Prices below are readable with JavaScript off.
+#### Your estimate
+Estimated build cost —
+Running cost / month (hosting etc., at actuals) —
+You pay now / year —
+Saving per year after build —
+Break-even —
+3-year cost: own system —
+3-year cost: keep paying rent —
+Scope & price
+### What each level includes.
+International builds are priced in US dollars and converted above into your currency; the full range for production builds is $12,000–$35,000 (see our app development pricing ). Your final quote follows a founder call, because scope and support hours differ.
+Level | Build | Included | Not included | Running cost
+Core dispatch one company, up to ~5 crews | $12,000 | Dispatch board, crew app, routes, before/after photo proof, job ledger | Customer booking app, map measurement, integrations | Hosting & maps at actuals, est. $50/mo
+Full platform the SnowGrid pattern | $20,000–$35,000 | Everything in Core + customer booking, map-measured quotes, pricing engine, invoicing, contractor payouts | Payment processing fees, hardware | Hosting & maps at actuals, est. $50–$120/mo
+Snow + lawn, multi-company | $35,000+ | Everything above + seasonal lawn contracts, multiple companies/branches, custom integrations | Third-party licences, hardware | At actuals, quoted
+Mid-storm is the wrong week to rip out your system. If it is December and you are buried, rent what works now and build in the off-season — we would rather start in March than sell you a migration during a blizzard.
+Honest comparison
+### Ready-made snow software or your own?
+#### When ready-made wins
+If you run a handful of properties and a rented tool already routes your crews and sends invoices, keep renting. It is live today, someone else maintains it, and per-user pricing is small at your size. The calculator above will tell you the same.
+#### When your own system wins
+When per-user and per-property fees grow every season, your pricing rules do not fit the vendor’s matrix, customers dispute invoices you cannot prove, or you want booking under your own brand. Then a fixed build cost that stops growing — with the code and data yours — beats rent that never ends.
+Questions
+### Asked by snow and lawn company owners.
+What does snow removal software like SnowGrid cost to build?
+A custom dispatch and proof-of-service system for one snow or lawn company starts at $12,000. The full SnowGrid pattern — customer booking, map-based property measurement, pricing engine, contractor payouts and invoice records — sits in our $20,000–$35,000 international range. The calculator on this page converts the estimate into your own currency.
+We already rent snow software. Why build our own?
+Only if the rent has started to hurt: per-user or per-property fees every season, pricing rules the tool cannot express, or proof of service you cannot show a customer who disputes an invoice. If your current tool is cheap and your crews use it, keep it — the calculator will say so.
+Does it work for lawn care as well as snow?
+SnowGrid itself is built for snow removal. The same dispatch, route, photo proof and invoicing pattern is what we build for lawn care companies, with seasonal contracts instead of storm events — one system for both seasons if you run both.
+How does proof of service work?
+The contractor submits before and after photos against the job itself, next to its payment record. When a customer says the lot was never cleared, the evidence is on the job, not in someone’s camera roll.
+Does SnowGrid take the customer’s payment?
+No. Companies collect payment directly and SnowGrid records it in the job ledger, including what each contractor is owed. An escrow flow was built and is switched off in the live app; we state that plainly rather than imply in-app checkout.
+Is SnowGrid live, and who built it?
+Yes — SnowGrid is live on Google Play. It was built by AppVion Studio, Multan, Pakistan, for snow companies outside Pakistan; founder calls run across UK, Gulf and eastern US working hours.
+Who owns the code and data if you build ours?
+You do. On final payment the source code, repositories, store listings and backend accounts are yours, and payment is made against milestones.
+### Talk to the founder.
+Chat on WhatsApp for a quick answer, or book a founder call from anywhere in the world. AppVion Studio, Multan builds for clients worldwide.
+Chat on WhatsApp Book a founder call
 
 
 ======================================================================
@@ -1517,10 +1472,11 @@ Start Project
 URL: https://appvionstudio.com/work/d-delivery/
 ======================================================================
 
-Skip to content
 Logistics & delivery platform
-### D. Delivery: a Kotlin Multiplatform logistics platform built around verifiable proof of delivery.
-Three connected products — a customer booking app, a rider job app, and an admin control tower — engineered so that every parcel movement leaves behind evidence that holds up in a dispute, and every rupee of cash-on-delivery is reconciled against the platform's own ledger rather than a rider's word.
+## D. Delivery: a Kotlin Multiplatform logistics platform built around verifiable proof of delivery.
+Three connected products — a customer booking app, a rider job app, and an admin control tower —
+engineered so that every parcel movement leaves behind evidence that holds up in a dispute, and every
+rupee of cash-on-delivery is reconciled against the platform's own ledger rather than a rider's word.
 Kotlin Multiplatform
 Jetpack Compose
 Supabase
@@ -1534,64 +1490,79 @@ Get it on Google Play
 Build something like this
 See more work
 The problem
-#### Courier disputes are won by whoever has evidence — and nobody had any.
+### Courier disputes are won by whoever has evidence — and nobody had any.
 Context
-The brief came from a courier company in Hafeez Centre, Lahore, delivering high-value goods — mobile phones, laptops, and electronics — where a single disputed parcel can cost more than a month of delivery revenue. The existing way of working was WhatsApp messages, phone calls, and a rider's memory.
+The brief came from a courier company in Hafeez Centre, Lahore, delivering high-value goods — mobile
+phones, laptops, and electronics — where a single disputed parcel can cost more than a month of delivery revenue.
+The existing way of working was WhatsApp messages, phone calls, and a rider's memory.
 What kept breaking
-Nobody could prove what condition a device was in when it was collected. Cash collected on delivery was reconciled by hand and never quite matched. Riders were assigned by whoever answered first, not by who was actually closest. Customers called for status updates because there was nothing to look at.
+Nobody could prove what condition a device was in when it was collected. Cash collected on delivery
+was reconciled by hand and never quite matched. Riders were assigned by whoever answered first, not
+by who was actually closest. Customers called for status updates because there was nothing to look at.
 The real requirement
-Not "an app that books deliveries." A system where the evidence, the money, and the dispatch decision are all produced by the platform itself — so that the answer to "what happened to my parcel" is a record, not an argument.
+Not "an app that books deliveries." A system where the evidence, the money, and the dispatch decision
+are all produced by the platform itself — so that the answer to "what happened to my parcel"
+is a record, not an argument.
 The approach
-#### One Kotlin Multiplatform codebase, three products, one source of truth.
-Business logic, domain models, and data access live in a shared Kotlin module. The customer app and the rider app are native Jetpack Compose surfaces on top of it, and the admin control tower is a web panel against the same Postgres database. Shared logic means a pricing rule or an order-state rule is written once and cannot drift between apps. Why we chose this over a shared-UI framework is covered in Kotlin Multiplatform vs React Native for business apps
-.
+### One Kotlin Multiplatform codebase, three products, one source of truth.
+Business logic, domain models, and data access live in a shared Kotlin module. The customer app and the
+rider app are native Jetpack Compose surfaces on top of it, and the admin control tower is a web panel
+against the same Postgres database. Shared logic means a pricing rule or an order-state rule is written
+once and cannot drift between apps. Why we chose this over a shared-UI framework is covered in
+Kotlin Multiplatform vs React Native for business apps .
 01
-##### Customer app
+#### Customer app
 Category-aware booking, address search with a manual fallback, insurance based on declared value, live order tracking with a traffic-aware ETA, invoice and rating.
 02
-##### Rider app
+#### Rider app
 Job broadcast, GPS foreground tracking, guided delivery steps, dual video capture, recipient e-signature, wallet and earnings ledger, offline-first sync.
 03
-##### Admin control tower
+#### Admin control tower
 Manual dispatch, rider approval and document review, pricing configuration, dispute flags, and end-of-day cash settlement against the platform ledger.
 04
-##### Shared backend
+#### Shared backend
 Postgres with row-level security, realtime channels, storage for delivery evidence, edge functions for push dispatch, and scheduled jobs for the dispatch loop.
 Interface design
-#### The product design system the apps were built against.
+### The product design system the apps were built against.
 The customer booking flow, IMEI capture, live tracking, and the rider's proof-of-delivery sequence.
-IMEI Capture
-Customer · Scan or enter manually
-Order Placed
-Customer · Booking confirmed
-Live Tracking
-Customer · ETA and pickup proof
-Delivery Receipt
-Customer · IMEI and fare breakdown
-Job Alert
-Rider · Broadcast and dispatch
-Video Proof
-Rider · Pickup and drop-off
-E-Signature
-Rider · Recipient confirms receipt
-Rate Delivery
-Customer · Post-delivery feedback
+IMEI Capture Customer · Scan or enter manually
+Order Placed Customer · Booking confirmed
+Live Tracking Customer · ETA and pickup proof
+Delivery Receipt Customer · IMEI and fare breakdown
+Job Alert Rider · Broadcast and dispatch
+Video Proof Rider · Pickup and drop-off
+E-Signature Rider · Recipient confirms receipt
+Rate Delivery Customer · Post-delivery feedback
 Engineering highlights
-#### The parts that were harder than they look.
+### The parts that were harder than they look.
 Expanding-radius dispatch
-A new order starts searching for riders inside a small radius and widens in steps on a scheduled server loop until someone accepts or the radius caps out and an admin is alerted. All loop state lives in the order row and is re-evaluated from scratch on every tick, so a missed notification or a dropped tick can never leave an order stuck in a phantom state.
+A new order starts searching for riders inside a small radius and widens in steps on a scheduled
+server loop until someone accepts or the radius caps out and an admin is alerted. All loop state
+lives in the order row and is re-evaluated from scratch on every tick, so a missed notification or
+a dropped tick can never leave an order stuck in a phantom state.
 Evidence pipeline
-Pickup video, drop-off video, and a recipient e-signature are captured on-device, compressed before upload rather than after, and written to object storage under a per-order path. Uploads are queued through a background worker so a rider on a weak signal is never blocked from finishing a job.
+Pickup video, drop-off video, and a recipient e-signature are captured on-device, compressed before
+upload rather than after, and written to object storage under a per-order path. Uploads are queued
+through a background worker so a rider on a weak signal is never blocked from finishing a job.
 Money integrity
-Fares are computed on the server at order creation, not trusted from the client. Rider earnings are credited by a database trigger with a uniqueness guarantee, so a retried delivery confirmation can never pay twice. Cash owed back to the platform is calculated server-side and always nets out the rider's own commission — so the rider's figure and the admin's figure cannot disagree.
+Fares are computed on the server at order creation, not trusted from the client. Rider earnings are
+credited by a database trigger with a uniqueness guarantee, so a retried delivery confirmation can
+never pay twice. Cash owed back to the platform is calculated server-side and always nets out the
+rider's own commission — so the rider's figure and the admin's figure cannot disagree.
 Server-enforced order states
-The delivery lifecycle is a state machine enforced in the database, not just in the UI. A modified client cannot skip from "accepted" straight to "delivered" and bypass video capture, and a completed or cancelled order cannot be reopened.
+The delivery lifecycle is a state machine enforced in the database, not just in the UI. A modified
+client cannot skip from "accepted" straight to "delivered" and bypass video capture, and a completed
+or cancelled order cannot be reopened.
 Offline-first rider sync
-Every job-progress mutation goes through a local outbox backed by an encrypted on-device database and is drained by a sync engine. A rider in a basement or a dead-zone keeps working; the server catches up when signal returns, and state is reconciled on resume rather than assumed.
+Every job-progress mutation goes through a local outbox backed by an encrypted on-device database
+and is drained by a sync engine. A rider in a basement or a dead-zone keeps working; the server
+catches up when signal returns, and state is reconciled on resume rather than assumed.
 Realtime that admits when it is unsure
-Live subscriptions are treated as a latency optimisation, never as the only path for anything safety- or money-relevant. Each live screen is paired with a coarser reconciliation fetch on resume and on reconnect, so a dropped socket shows a reconnecting state instead of confidently stale data.
+Live subscriptions are treated as a latency optimisation, never as the only path for anything
+safety- or money-relevant. Each live screen is paired with a coarser reconciliation fetch on resume
+and on reconnect, so a dropped socket shows a reconnecting state instead of confidently stale data.
 Scope at a glance
-#### What the build actually covers.
+### What the build actually covers.
 03
 Connected products delivered from one shared Kotlin Multiplatform codebase.
 02
@@ -1600,13 +1571,32 @@ Mandatory video proofs per delivery, plus a recipient e-signature at drop-off.
 Database tables placed under row-level security with per-role access policies.
 100km
 Operational service radius, enforced on the client and again as a database constraint.
+A day on the system
+### From booking to cash hisaab, in one day.
+What the three apps do between them on an ordinary working day. The cash figures are an illustration of the arithmetic, not client volumes.
+#### Morning: bookings and bilty
+Customers book in the app; each parcel gets its CN number and digital bilty record, so the runsheet is generated from bookings instead of written by hand at the counter.
+#### Dispatch: one rider, one job
+The admin assigns each job to a rider, who accepts it in the rider app and records the mandatory pickup proof video before the parcel moves.
+#### On the road: tracked, with proof
+The customer watches the rider live. At the door, delivery is closed with video proof and the recipient's signature — the evidence a dispute is settled with.
+#### Evening: COD hisaab
+Say a rider collects PKR 48,500 in cash on delivery across the day and his delivery charges come to PKR 6,200. The system already knows both numbers job by job, so settlement is PKR 42,300 handed over against a record both sides can open — not a notebook total argued over at the counter.
 Client feedback
-#### What the client says.
+### What the client says.
 “We are very happy with AppVion Studio. Their work is amazing, the team is very cooperative, and they delivered more than we expected by thinking outside the box. I will 100% recommend them to more people.”
 Muhammad Ahmad
 D. Delivery, Hafeez Centre, Lahore
+Owner questions
+### Asked by courier and cargo owners.
+Can a system like this run our own riders, not a marketplace?
+Yes — that is exactly what D. Delivery is. Your riders, your rates, your cash rules, in apps carrying your name. It is not a marketplace taking commission on your orders. See delivery and courier app development for what each level includes.
+We move cargo between cities, not food. Does it fit?
+The workflow was built for parcels and cargo: CN numbers, digital bilty and runsheets, branch-to-branch movement, video proof at pickup and delivery, and cash settlement per rider. Food delivery is a different, simpler problem.
+What would our version cost?
+For a courier or cargo business in Pakistan, builds start from PKR 300,000 and most land between PKR 3 and 7 lakh depending on roles and integrations, as one fixed price. The calculator on the delivery page prices your own scope in your currency before any call.
 Technology
-#### The stack behind D. Delivery.
+### The stack behind D. Delivery.
 Kotlin Multiplatform
 Jetpack Compose
 Coroutines & Flow
@@ -1627,158 +1617,130 @@ Google Maps & Places
 Google Routes API
 Edge Functions
 Where it stands
-#### The customer app is live on Google Play.
-The customer and rider apps are functionally complete across booking, dispatch, tracking, proof capture, payments, wallet, and settlement. The platform has been through a structured security pass covering access control, fare tampering, rate limiting, input validation, encrypted session and database storage, and crash reporting. The customer app is published on Google Play
-; the rider app and the admin control tower run on the same shared Kotlin codebase.
+### The customer app is live on Google Play.
+The customer and rider apps are functionally complete across booking, dispatch, tracking, proof capture,
+payments, wallet, and settlement. The platform has been through a structured security pass covering
+access control, fare tampering, rate limiting, input validation, encrypted session and database storage,
+and crash reporting. The customer app is published on
+Google Play ;
+the rider app and the admin control tower run on the same shared Kotlin codebase.
 More case studies
-#### Other operational systems we have built.
+### Other operational systems we have built.
 Fleet dispatch platform
-##### SnowGrid
+#### SnowGrid
 Three-role snow removal management platform with live dispatch mapping, map-based area measurement, photo verification, and a payment ledger.
 Read the Case Study
 Email automation platform
-##### GMassPulse
+#### GMassPulse
 Mobile-first outreach platform with Google OAuth, Drive lead import, automated follow-ups, and real-time open tracking.
 Read the Case Study
 All work
-##### Full portfolio
+#### Full portfolio
 Every case study and product demo in one place, across logistics, field service, education, events, and SaaS.
 Browse all case studies
 Industry
-##### Delivery and courier apps
+#### Delivery and courier apps
 Customer, rider and admin apps with video proof of delivery and cash reconciliation.
 See delivery apps
 Start the conversation
-#### Have an operations problem that needs a real mobile system?
-Dispatch, proof of work, field teams, cash handling, approvals — if the workflow currently lives in WhatsApp and a spreadsheet, it is usually a strong candidate for the same treatment.
+### Have an operations problem that needs a real mobile system?
+Dispatch, proof of work, field teams, cash handling, approvals — if the workflow currently lives in
+WhatsApp and a spreadsheet, it is usually a strong candidate for the same treatment.
 Book a free 15-min call
 WhatsApp us
-Planning a system like this for your own courier or cargo operation? See what a system like this costs to build
-, priced in your own currency.
-WhatsApp
-Start Project
+Planning a system like this for your own courier or cargo operation? See what a system like this costs to build , priced in your own currency.
 
 
 ======================================================================
-## PropFix Case Study: Work Order App | AppVion Studio
+## PropFix: Housing Society & Property Maintenance Complaint App | AppVion Studio, Multan
 URL: https://appvionstudio.com/work/profix/
 ======================================================================
 
-Skip to content
-Property maintenance platform
-### PropFix: a field service command layer for modern maintenance teams.
-A Kotlin Multiplatform maintenance workflow connecting property managers and the contractors who do the work — job assignment, proof of work, progress visibility, and manager approval in one system instead of four phone calls and a paper docket.
-Kotlin Multiplatform
-Compose Multiplatform
-Supabase
-Work orders
-Multi-role
-3 roles
-Android & iOS from one codebase
-Offline-capable
-Live on Google Play
-Published 16 Aug 2026 · Updated 14 Nov 2026
-Get it on Google Play
-Watch the Demo
-Build something like this
+Housing society · Property maintenance · Complaint to repair
+## Residents’ complaints, fixed and proved — not lost in a WhatsApp group.
+PropFix is a live maintenance platform for housing societies, developers before handover, and property managers: a resident reports the fault, the society office turns it into a job and assigns a contractor, and the repair closes with before and after photos the office approves. It deliberately does not collect maintenance dues — it does the complaint-to-repair workflow properly. See how a housing society runs PropFix , or calculate a custom build in your currency .
+Your own system, build cost from PKR 300,000
+PKR ₨ USD $ GBP £ EUR € AED SAR
+One page, one price, converted into your currency. PropFix itself starts free on Google Play; this is the cost of a system under your own brand.
+Chat on WhatsApp Book a founder call
+AppVion Studio, Multan · PropFix is live on Google Play (Android) · Published 16 Aug 2026 · Updated 23 Dec 2026
+The office board — what is open, dispatched and waiting, at a glance.
+A resident’s complaint — recorded, owned, and trackable.
 The problem
-#### Maintenance work is coordinated by whoever is willing to keep chasing it.
-Context
-A property manager looking after multiple sites is the hub of every maintenance job — taking the report, finding an available contractor, confirming the work happened, and answering for it if an owner asks later.
-What kept breaking
-Jobs lived in phone calls and messages, so nothing was searchable. Nobody could say which jobs were open right now without asking around. And "it's done" was a claim, not a record — which made invoice disputes unwinnable in either direction.
-The real requirement
-A shared state that all three parties read from and write to: the manager who raises the job, the contractor who does it, and the admin who oversees the whole portfolio.
-Inside the app
-#### Screens from the build.
-Sign in
-Role-based entry, encrypted on device
-Today
-Manager · The board at a glance
-Jobs
-Manager · Open, dispatched, in progress
-Job detail
-Manager · Assign and evidence
-My jobs
-Contractor · What to do next
-Your home
-Tenant · Report and follow up
-The approach
-#### Three roles, one shared job state.
-01
-##### Property manager
-Raise a work order against a property, assign it to a contractor from the directory, and watch its status move without chasing anyone.
-02
-##### Contractor
-Join by invite code, see assigned jobs, work through them, and attach proof of completion from the phone already in hand.
-03
-##### Admin
-Oversee the full portfolio: every property, every contractor, every open job, plus billing and plan management.
-04
-##### Shared core
-Domain models, repositories, and business rules live in shared Kotlin so Android and iOS cannot disagree about what a job's status means.
-Engineering highlights
-#### The parts that were harder than they look.
-Invite-code onboarding
-Contractors are not customers — they should not self-register into someone else's portfolio. Access is granted by a manager-generated invite code, so the contractor directory stays a curated list rather than an open sign-up form.
-Proof of work
-Before and after records attach to the job itself, not to a chat thread. When an invoice is queried months later, the evidence is already sitting on the record rather than somewhere in a phone's camera roll.
-Sync you can see
-The dashboard states its own sync status rather than silently assuming it is current. A field worker with poor signal can tell the difference between "nothing to do" and "we have not heard from the server lately" — a distinction most apps quietly collapse.
-Shared logic, native shells
-Compose Multiplatform with Koin dependency injection and a local SQLDelight cache. Business rules are written once; each platform keeps its own native presentation.
-Client feedback
-#### What a user in the field says.
-“PropFix is very helpful, time-saving and easy to use. It saves us time, money and the headache of paperwork in the field. The app is easy, user-friendly and fast for everyone: customers, contractors and admins. It is reshaping our work.”
-Rao Tasleem Khan
-Senior Sub-Engineer (Field), Construction
-Technology
-#### The stack behind PropFix.
-Kotlin Multiplatform
-Compose Multiplatform
-Material 3
-Coroutines & Flow
-Supabase
-Supabase Auth
-SQLDelight
-Koin
-Role-Based Access
-More case studies
-#### Other operational systems we have built.
-Logistics platform
-##### D. Delivery
-Three-app Kotlin Multiplatform delivery platform with dual video proof of delivery, expanding-radius dispatch, and server-enforced cash reconciliation.
-Read the Case Study
-Fleet dispatch platform
-##### SnowGrid
-Three-role snow removal management platform with live dispatch mapping, area measurement, photo verification, and a payment ledger.
-Read the Case Study
-All work
-##### Full portfolio
-Every case study and product demo in one place, across logistics, field service, education, events, and SaaS.
-Browse all case studies
-Industry
-##### Field service apps
-Dispatch, work orders, proof of work and offline sync: what a field service app needs, from the products we have shipped.
-See field service apps
-Housing societies
-##### PropFix for housing societies
-How a housing society or property office in Pakistan runs resident complaints in PropFix, from complaint to approved job.
-See PropFix for societies
-Start the conversation
-#### Managing properties, crews, or contractors?
-Job assignment, proof of work, and getting paid for it — if that runs on phone calls and a spreadsheet today, it is usually a strong candidate for the same treatment.
-Book a free 15-min call
-WhatsApp us
-WhatsApp
-Start Project
+### Maintenance is coordinated by whoever is willing to keep chasing it.
+The society office takes the report, finds a contractor, confirms the work happened, and answers for it when a resident or owner asks later. Jobs live in phone calls and messages, so nothing is searchable. Nobody can say which complaints are open right now without asking around. And “it’s done” is a claim, not a record — which makes every disputed bill unwinnable in either direction.
+Residents
+#### Complaint in the app
+Residents and tenants report the fault with its urgency and follow its status, instead of phoning the office or posting in a group.
+Society office
+#### Assign the job
+The office converts a complaint into a work order against the property and assigns it to a contractor from its own directory, invited by code — not open sign-up.
+Contractor
+#### Proof of repair
+Before and after photos attach to the job itself. Months later, when a bill is queried, the evidence is on the record, not in a camera roll.
+Offline
+#### Sync you can see
+Built offline-first: work continues with poor signal and the dashboard states its own sync status, so “nothing to do” is never confused with “not heard from the server”.
+Every job by status — open, dispatched, in progress.
+Job detail — who is assigned, and the proof slots.
+Contractor’s list — what to do next, no phone chase.
+“PropFix is very helpful, time-saving and easy to use. It saves us time, money and the headache of paperwork in the field.”
+Rao Tasleem Khan , Senior Sub-Engineer (Field), Construction — a PropFix user in the field.
+Real screenshots from the shipped Android build, test data shown as-is. The same complaint-to-proof pattern powers technician teams in our field service app development , courier fleets in the custom delivery and courier app development page and the D. Delivery case study , and snow crews in SnowGrid . Shared logic is built with Kotlin Multiplatform development and Kotlin Multiplatform app development .
+Maintenance app cost calculator
+### What would your own system cost?
+Enter your units and what you pay now. We estimate the build, the running cost, and how long until it pays for itself — including the honest answer when PropFix’s free plan or ready software wins.
+Show money in Pakistani rupee (PKR) US dollar (USD) British pound (GBP) Euro (EUR) UAE dirham (AED) Saudi riyal (SAR)
+Exchange rate — PKR per 1 unit (editable, estimate only)
+Houses / units / properties
+Months a year you pay for software
+Current software cost / month
+Current-cost figures are read in the currency you selected above. Conversion is an estimate, not a live bank rate — change the rate to today’s and every figure updates. Prices below are readable with JavaScript off.
+#### Your estimate
+Estimated build cost —
+Running cost / month (hosting etc., at actuals) —
+You pay now / year —
+Saving per year after build —
+Break-even —
+3-year cost: own system —
+3-year cost: keep paying rent —
+Scope & price
+### What each level includes.
+Pakistan builds are priced in rupees — most business apps we build land between PKR 3 and 7 lakh — and converted above into your currency. International engagements are quoted after a founder call (our international range is $12,000–$35,000; see app development pricing ). PropFix itself can be downloaded and started on its free plan today.
+Level | Build | Included | Not included | Running cost
+Starter one society / portfolio, up to ~100 units | PKR 300,000 | Resident complaints, office board, contractor jobs, photo proof, offline sync | Maintenance dues & accounting, resident payments | Hosting at actuals, est. PKR 5,000/mo
+Growth up to ~500 units | PKR 500,000 | Everything in Starter + properties & invite codes, reports, your own branding and store listing | Dues collection, custom integrations | Hosting at actuals, est. PKR 5,000–10,000/mo
+Full platform developer / multi-society | PKR 700,000+ | Everything in Growth + handover/defect workflow, multi-society controls, integrations | Accounting package, hardware | Hosting at actuals, quoted
+Platform truth, stated plainly: PropFix is live on Android. The iOS code is written from the same shared codebase but has not yet run on a real iPhone, so iOS is not claimed as in production — if your residents need iPhone on day one, say so on the founder call and we will price the real-device testing honestly.
+Honest comparison
+### Ready software, PropFix free, or your own app?
+#### When ready-made wins
+If one society office just needs complaints recorded and assigned, download PropFix and start on the free plan, or keep a cheap rented tool. Building your own app to do what a free download already does is money wasted, and we will tell you so.
+#### When your own app wins
+When you are a developer handing over multiple projects, a management company running many societies, or you need your own brand, your own rules and offline working that a rented tool will not give you — and the monthly rent across every unit has started to exceed a fixed build cost that stops growing.
+Questions
+### Asked by society offices, developers and property managers.
+What does a housing society complaint app like PropFix cost?
+PropFix itself is live on Google Play and a society or property office can start on its free plan. A custom system under your own brand — residents’ complaints, office dispatch, contractor proof of repair — starts at PKR 300,000 in Pakistan, and most business apps we build there land between PKR 3 and 7 lakh. The calculator on this page converts the estimate into your currency.
+Does PropFix collect maintenance dues?
+No — deliberately. PropFix runs the complaint-to-repair workflow: resident reports, office assigns, contractor proves the fix, office approves. Maintenance dues and society accounting stay in your existing system; we would rather do the repair workflow properly than pretend to be an accounting package.
+Is PropFix on iPhone?
+Not in production. PropFix is live on Android on Google Play. The iOS code is written from the same shared Kotlin codebase, but it has not yet run on a real iPhone, so we do not claim iOS until it has been tested on real hardware. Any page that says otherwise is ahead of the truth.
+Can a developer use it before handover?
+Yes. During the defect-liability period before handover, residents raise snagging and repair complaints in the app, the developer’s team assigns each job, and before/after photos close it with evidence — instead of complaint registers and WhatsApp threads nobody can search later.
+We already use WhatsApp groups for complaints. Why change?
+If complaints are few and someone always answers, WhatsApp is free and familiar — keep it. Change when complaints get lost, nobody can say what is open right now, or a resident disputes whether a repair happened. That is the point where a board, an owner and photo proof pay for themselves.
+Who owns the code and data if you build ours?
+You do. On final payment the source code, repositories, store listings and backend accounts are yours, and payment is made against milestones.
+### Talk to the founder.
+Chat on WhatsApp for a quick answer in Pakistan, or book a founder call from anywhere in the world. AppVion Studio, Multan builds for clients in Pakistan and worldwide.
+Chat on WhatsApp Book a founder call
 
 
 ======================================================================
 ## GMassPulse Case Study: Email Outreach App | AppVion Studio
 URL: https://appvionstudio.com/work/gmasspulse/
 ======================================================================
-
 Skip to content
 SaaS & automation platform
 ### GMassPulse: a mobile-first email outreach and campaign tracking platform.
@@ -1896,7 +1858,6 @@ Start Project
 ## WUM Connect Case Study: University App | AppVion Studio
 URL: https://appvionstudio.com/work/wum-connect/
 ======================================================================
-
 Skip to content
 University communication platform
 ### WUM Connect: one campus announcement that actually reaches everyone.
@@ -2003,7 +1964,6 @@ Start Project
 ## Attendance Management Case Study | AppVion Studio
 URL: https://appvionstudio.com/work/attendance-management/
 ======================================================================
-
 Skip to content
 Institutional attendance platform
 ### Attendance Management: institutional attendance without a biometric machine.
@@ -2104,7 +2064,6 @@ Start Project
 ## Sports Society Events Case Study | AppVion Studio
 URL: https://appvionstudio.com/work/sports-society-events/
 ======================================================================
-
 Skip to content
 Events platform
 ### Sports Society Events: trials, fixtures, and results in one place.
@@ -2200,150 +2159,147 @@ Start Project
 URL: https://appvionstudio.com/pricing.html
 ======================================================================
 
-Skip to content
-Home
+- Home
+- Pricing
 Pricing
-### What a mobile app actually costs in 2026.
-Most studios hide this behind a contact form. Here are real numbers, what moves them, and how offshore pricing compares to a US or European agency.
+## What a mobile app actually costs in 2026.
+Most studios hide this behind a contact form. Here are real numbers, what moves
+them, and how offshore pricing compares to a US or European agency.
 Short answer
-A production-ready mobile app built by AppVion Studio costs $12,000 to $35,000. A first release with a focused feature set typically lands between $12,000 and $18,000 and takes 8 to 12 weeks. Multi-role operational platforms — dispatch, approvals, live tracking, payments — run $20,000 to $35,000 over 12 to 16 weeks.
-Before committing to a build, a Product Clarity Sprint from $1,500 over one to two weeks produces the scope, workflow map, and technical direction needed to price the work accurately. Redesigns of an existing app start at $6,000.
-All figures are USD starting ranges for a studio based in Multan
-, Pakistan
-, working remotely with clients worldwide.
-Engagements
-Market comparison
-What drives the price
-What is and is not included
-Pricing questions
-#### Four ways to work together.
-Every engagement is fixed price. The figure is agreed after the scope is clear, and delivery runs against milestones you can inspect rather than status reports you have to trust.
+A production-ready mobile app built by AppVion Studio costs $12,000 to $35,000 .
+A first release with a focused feature set typically lands between $12,000 and $18,000
+and takes 8 to 12 weeks. Multi-role operational platforms — dispatch, approvals, live tracking,
+payments — run $20,000 to $35,000 over 12 to 16 weeks.
+Before committing to a build, a Product Clarity Sprint from $1,500 over one to
+two weeks produces the scope, workflow map, and technical direction needed to price the work
+accurately. Redesigns of an existing app start at $6,000 .
+All figures are USD starting ranges for a studio based in Multan , Pakistan , working remotely
+with clients worldwide.
+- Engagements
+- Market comparison
+- What drives the price
+- What is and is not included
+- Pricing questions
+### Four ways to work together.
+Every engagement is fixed price. The figure is agreed after the scope is clear, and delivery
+runs against milestones you can inspect rather than status reports you have to trust.
 01 · 1–2 weeks
-##### Product Clarity Sprint
-from $1,500USD
+#### Product Clarity Sprint
+from $1,500 USD
 For founders and teams who need scope, user flows, feature priority, and a realistic launch roadmap before commissioning build work.
-Business model and user role map
-Core workflow and screen inventory
-Feature priority with a cut line
-Technical direction and stack choice
-Build estimate you can take to any studio
+- Business model and user role map
+- Core workflow and screen inventory
+- Feature priority with a cut line
+- Technical direction and stack choice
+- Build estimate you can take to any studio
 Discuss a Clarity Sprint
 02 · 8–16 weeks
-##### Premium App Build
-$12,000 – $35,000USD
+#### Premium App Build
+$12,000 – $35,000 USD
 For serious mobile products that need strategy, interface design, Android or Kotlin Multiplatform engineering, backend integration, and launch refinement in one accountable motion.
-A first production release typically lands at $12,000–$18,000
-Multi-role operational platforms run $20,000–$35,000
-Jetpack Compose interface system
-Backend integration: Supabase, Firebase, or your existing API
-Store submission and launch support
+- A first production release typically lands at $12,000–$18,000
+- Multi-role operational platforms run $20,000–$35,000
+- Jetpack Compose interface system
+- Backend integration: Supabase, Firebase, or your existing API
+- Store submission and launch support
 Discuss a build
 03 · 4–8 weeks
-##### Redesign & Scale
-from $6,000USD
+#### Redesign & Scale
+from $6,000 USD
 For existing apps that feel dated, confusing, slow, or hard to trust and need a premium product experience upgrade without a full rebuild.
-UX audit against real user tasks
-Interface redesign and design system
-Architecture and performance review
-Staged rollout so the app keeps shipping
+- UX audit against real user tasks
+- Interface redesign and design system
+- Architecture and performance review
+- Staged rollout so the app keeps shipping
 Discuss a redesign
 04 · Rolling
-##### Care & Iteration
-from $900/moUSD
+#### Care & Iteration
+from $900/mo USD
 For products that are live and still moving. Maintenance, monitoring, and a steady flow of small improvements rather than a big-bang second version.
-OS and dependency updates
-Store policy compliance
-Bug fixes with agreed response times
-A budgeted slice of new feature work each month
+- OS and dependency updates
+- Store policy compliance
+- Bug fixes with agreed response times
+- A budgeted slice of new feature work each month
 Discuss a retainer
-#### How this compares to the rest of the market.
-The largest single variable in software pricing is not the app. It is where the engineers sit. The same product specification produces wildly different invoices depending on the team's cost base, and a large part of a Western agency's rate funds sales, account management, and office overhead rather than engineering.
+### Pricing for businesses in Pakistan.
+The USD bands above are the international track. AppVion Studio, Multan also builds for Pakistani businesses on a rupee track, labelled separately rather than converted at a made-up rate: most business apps land between PKR 3 and 7 lakh , as one fixed price agreed after a free 15-minute call and paid against milestones. A staff attendance app or a housing society complaint app sits at the lower end; a multi-role system with live tracking, proof of delivery and cash settlement sits higher, and a full courier platform can go beyond the range.
+For delivery and courier systems specifically, the calculator on the delivery page prices your own scope in rupees — or in your currency if you are outside Pakistan — before you talk to anyone. The same ownership terms apply on both tracks: on final payment the source code, repository, design files, store listings and backend accounts are yours.
+### How this compares to the rest of the market.
+The largest single variable in software pricing is not the app. It is where the engineers sit.
+The same product specification produces wildly different invoices depending on the team's cost base,
+and a large part of a Western agency's rate funds sales, account management, and office overhead
+rather than engineering.
 Typical 2026 rates for mobile app development
-Where the team is
-Hourly rate
-Typical production app
-United States agency
-$150 – $250
-$100,000 – $500,000
-Western Europe agency
-$80 – $150
-$60,000 – $150,000
-Eastern Europe agency
-$50 – $100
-$40,000 – $100,000
-AppVion Studio (Multan, Pakistan)
-$45 – $65
-$12,000 – $35,000
-Commodity freelance marketplace
-$10 – $25
-$3,000 – $8,000
-How outsourcing to Pakistan works with us, and how we remove its usual risks: outsource app development to Pakistan
-. Comparison figures are drawn from published 2026 industry pricing guides, including Netguru, TechAhead, Velvetech, and Pakistan market reports. They are indicative ranges for a comparable product, not quotes from those firms. AppVion Studio's rate sits at the top of the Pakistani market rather than the bottom — the studio competes on judgement, not on being the cheapest bid.
-#### What actually moves the number.
+Where the team is | Hourly rate | Typical production app
+United States agency | $150 – $250 | $100,000 – $500,000
+Western Europe agency | $80 – $150 | $60,000 – $150,000
+Eastern Europe agency | $50 – $100 | $40,000 – $100,000
+AppVion Studio (Multan, Pakistan) | $45 – $65 | $12,000 – $35,000
+Commodity freelance marketplace | $10 – $25 | $3,000 – $8,000
+How outsourcing to Pakistan works with us, and how we remove its usual risks: outsource app development to Pakistan . Comparison figures are drawn from published 2026 industry pricing guides,
+including Netguru, TechAhead, Velvetech, and Pakistan market reports. They are indicative ranges for
+a comparable product, not quotes from those firms. AppVion Studio's rate sits at the top of the Pakistani
+market rather than the bottom — the studio competes on judgement, not on being the cheapest bid.
+### What actually moves the number.
 Screen count is the weakest predictor of cost. These seven factors decide almost everything:
-Number of user roles. One role is a list and a detail screen. Four roles with different permissions is four products sharing a backend. This is the single biggest driver on operational apps.
-Whether the data is live. A screen that refreshes on pull is cheap. A screen that updates the moment a driver moves or a job status changes needs realtime infrastructure, conflict handling, and a great deal more testing.
-Offline behaviour. Working offline is not a toggle. It means a local database, a sync queue, and a decision about what happens when two people edit the same record on a bad connection. How offline-first apps work
-.
-Integrations. Payments, maps, SMS, calendars, and existing ERP or CRM systems each carry their own edge cases, credentials, and failure states. Three integrations often cost more than ten screens.
-Interface ambition. A functional interface and a premium one differ by motion, empty states, loading states, error states, and the hundred small decisions that make an app feel expensive.
-Platform count. Android only is the baseline. Adding iOS through Kotlin Multiplatform typically adds 35 to 55 percent rather than doubling the cost, because the business logic is shared and only the interface is rebuilt. What a Kotlin Multiplatform app costs
-.
-How clear the scope is on day one. The most expensive projects are the ones that changed direction in week six. This is why the Clarity Sprint exists.
-#### What is included, and what is not.
-##### Included in a build
-Product strategy and workflow mapping
-Interface design and a reusable Compose design system
-Android Native or Kotlin Multiplatform engineering
-Backend integration and data modelling
-Testing on real devices across screen sizes and OS versions
-Play Store submission and launch support
-Source code, repository, and design files handed over in full
-A founder-led point of contact from first call to launch
-##### Not included
-Apple Developer Program membership ($99 per year, paid by you, in your name)
-Google Play Console registration (one-off $25, in your name)
-Hosting, database, mapping, SMS, and payment-processor fees
-Paid marketing, app store optimisation campaigns, and content production
-Ongoing maintenance after launch, which is a separate retainer
-Third-party accounts are always registered in the client's name. If the working relationship ends, nothing needs to be transferred and nothing can be withheld.
-#### Pricing questions, answered directly.
-##### How much does it cost to build a mobile app in 2026?
+- Number of user roles. One role is a list and a detail screen. Four roles with different permissions is four products sharing a backend. This is the single biggest driver on operational apps.
+- Whether the data is live. A screen that refreshes on pull is cheap. A screen that updates the moment a driver moves or a job status changes needs realtime infrastructure, conflict handling, and a great deal more testing.
+- Offline behaviour. Working offline is not a toggle. It means a local database, a sync queue, and a decision about what happens when two people edit the same record on a bad connection. How offline-first apps work .
+- Integrations. Payments, maps, SMS, calendars, and existing ERP or CRM systems each carry their own edge cases, credentials, and failure states. Three integrations often cost more than ten screens.
+- Interface ambition. A functional interface and a premium one differ by motion, empty states, loading states, error states, and the hundred small decisions that make an app feel expensive.
+- Platform count. Android only is the baseline. Adding iOS through Kotlin Multiplatform typically adds 35 to 55 percent rather than doubling the cost, because the business logic is shared and only the interface is rebuilt. What a Kotlin Multiplatform app costs .
+- How clear the scope is on day one. The most expensive projects are the ones that changed direction in week six. This is why the Clarity Sprint exists.
+### What is included, and what is not.
+#### Included in a build
+- Product strategy and workflow mapping
+- Interface design and a reusable Compose design system
+- Android Native or Kotlin Multiplatform engineering
+- Backend integration and data modelling
+- Testing on real devices across screen sizes and OS versions
+- Play Store submission and launch support
+- Source code, repository, and design files handed over in full
+- A founder-led point of contact from first call to launch
+#### Not included
+- Apple Developer Program membership ($99 per year, paid by you, in your name)
+- Google Play Console registration (one-off $25, in your name)
+- Hosting, database, mapping, SMS, and payment-processor fees
+- Paid marketing, app store optimisation campaigns, and content production
+- Ongoing maintenance after launch, which is a separate retainer
+Third-party accounts are always registered in the client's name. If the working relationship
+ends, nothing needs to be transferred and nothing can be withheld.
+### Pricing questions, answered directly.
+#### How much does it cost to build a mobile app in 2026?
 A production-ready mobile app costs between $12,000 and $35,000 when built by AppVion Studio. The same product costs $40,000 to $100,000 through an Eastern European agency and $100,000 or more through a US agency, because the largest single cost driver in software is where the engineering team sits, not the app itself. Simple apps with a handful of screens and no backend logic can land below $12,000, and multi-role operational platforms with live tracking and payments run to the top of the range.
-##### What is the cheapest way to start?
+#### What is the cheapest way to start?
 A Product Clarity Sprint, from $1,500 over one to two weeks. It produces a workflow map, a prioritised feature list, a technical direction, and a realistic launch plan. Most cost overruns happen because a build started before anyone agreed what was being built, so the sprint usually saves more than it costs.
-##### Why is AppVion Studio cheaper than a US or European agency?
+#### Why is AppVion Studio cheaper than a US or European agency?
 Because the team is in Multan, Pakistan, and the studio is small. There is no account management layer, no sales team, and no city-centre office to fund. Senior engineering rates in Pakistan run $40 to $80 per hour at the top tier compared with $150 to $250 in the United States. AppVion Studio charges a blended $45 to $65 per hour, which is the top of the local market, not the bottom.
-##### Is a fixed price or an hourly rate better?
+#### Is a fixed price or an hourly rate better?
 Fixed price, in almost every case. AppVion Studio quotes a fixed figure per engagement after the scope is clear, and delivery runs against milestones. Hourly billing transfers all the estimation risk to the client and rewards a slow team. The exception is open-ended iteration after launch, which is better suited to a monthly retainer.
-##### What does the price not include?
+#### What does the price not include?
 Third-party costs that belong to the client and are paid directly: Apple Developer Program at $99 per year, Google Play Console at a one-off $25, and any hosting, database, mapping, SMS, or payment-processor fees. AppVion Studio sets these accounts up in the client's name so the client owns them outright.
-##### How much does an app cost to run after launch?
+#### How much does an app cost to run after launch?
 Budget 15 to 25 percent of the original build cost per year for maintenance across the industry. On a $20,000 build that is roughly $3,000 to $5,000 a year for keeping the app current with OS releases, store policy changes, and dependency updates. AppVion Studio's care and iteration retainer starts at $900 per month and covers both maintenance and ongoing feature work.
-##### Do you require full payment upfront?
+#### Do you require full payment upfront?
 No. Engagements are split across milestones, with a deposit to begin and the remainder released as each milestone is delivered and reviewed. The client sees working software at each stage rather than a status report.
-##### Who owns the code and the app?
+#### Who owns the code and the app?
 The client does, in full, on final payment. That includes the source code, the repository, the store listings, the backend accounts, and the design files. AppVion Studio does not retain a licence or hold accounts hostage.
-#### Get a real number for your product.
+#### What does an app cost for a business in Pakistan?
+Most business apps AppVion Studio builds for companies in Pakistan cost PKR 3 to 7 lakh, as one fixed price agreed after a free 15-minute call and paid against milestones. Delivery and courier systems start from PKR 300,000, and the calculator on the delivery page prices a specific scope in rupees. The USD bands on this page are the separate international track.
+### Get a real number for your product.
 Send a short brief or book a 15-minute call. You will get a scope view and an honest range, whether or not you build with AppVion Studio.
 Book a free 15-min call
 Send a Project Brief
-#### Keep reading
-See the work
-Seven products, described screen by screen.
-Android development
-What native Kotlin and Compose buy you.
-Full FAQ
-Timelines, ownership, process, and technology.
-WhatsApp
-Start Project
+### Keep reading
+See the work Seven products, described screen by screen.
+Android development What native Kotlin and Compose buy you.
+Full FAQ Timelines, ownership, process, and technology.
 
 
 ======================================================================
 ## Android App Development in Kotlin & Compose | AppVion Studio
 URL: https://appvionstudio.com/android-app-development.html
 ======================================================================
-
 Skip to content
 Home
 Android App Development
@@ -2423,45 +2379,50 @@ Start Project
 URL: https://appvionstudio.com/services/kotlin-multiplatform-development/
 ======================================================================
 
-Skip to content
 Kotlin Multiplatform development
-### Kotlin Multiplatform development: share the logic, keep the interface native.
-One Kotlin module holds your domain models, business rules, networking, and local storage. Android and iOS each keep a genuinely native interface on top. You stop maintaining the same pricing rule in two languages, and your users never feel like they are using a port.
+## Kotlin Multiplatform development: share the logic, keep the interface native.
+One Kotlin module holds your domain models, business rules, networking, and local storage. Android and
+iOS each keep a genuinely native interface on top. You stop maintaining the same pricing rule in two
+languages, and your users never feel like they are using a port.
 Book a free 15-min call
 See a KMP build in detail
 The actual argument
-#### Why choose Kotlin Multiplatform for your app?
-Because the bug you cannot afford is the one that exists on only one platform. Cross-platform frameworks are usually sold on cost. That is the least interesting benefit. The real one is consistency: when a fare calculation, an order state machine, or a permission rule exists once instead of twice, it cannot silently disagree with itself between your Android and iOS users.
-##### Rules cannot drift
+### Why choose Kotlin Multiplatform for your app?
+Because the bug you cannot afford is the one that exists on only one platform. Cross-platform frameworks are usually sold on cost. That is the least interesting benefit. The real one
+is consistency: when a fare calculation, an order state machine, or a permission rule exists once
+instead of twice, it cannot silently disagree with itself between your Android and iOS users.
+#### Rules cannot drift
 Pricing, validation, and state transitions live in one place. A fix applies everywhere at once, rather than being ported and half-remembered three months later.
-##### The interface stays native
+#### The interface stays native
 Jetpack Compose on Android, SwiftUI on iOS. Platform conventions, gestures, accessibility, and performance are real rather than approximated by a rendering layer.
-##### Incremental adoption
-KMP does not demand a rewrite. A well-layered Android app can move its domain and data layers into a shared module while the existing interface keeps working. How a migration runs
-.
-##### No framework lock-in tax
+#### Incremental adoption
+KMP does not demand a rewrite. A well-layered Android app can move its domain and data layers into a shared module while the existing interface keeps working. How a migration runs .
+#### No framework lock-in tax
 Shared code is plain Kotlin. If a platform ever needs to diverge, it diverges at the interface layer without unpicking a proprietary runtime.
 What we share, and what we do not
-#### What Kotlin Multiplatform shares, and what stays native.
-Sharing too much is how multiplatform projects turn brittle. The boundary matters more than the technology.
+### What Kotlin Multiplatform shares, and what stays native.
+Sharing too much is how multiplatform projects turn brittle. The boundary matters more than the
+technology.
 Shared
-Domain models and business rules
-Use cases and validation logic
-Networking and API contracts
-Local database and caching
-Repository and data-source layers
-Dependency injection wiring
+- Domain models and business rules
+- Use cases and validation logic
+- Networking and API contracts
+- Local database and caching
+- Repository and data-source layers
+- Dependency injection wiring
 Platform-specific
-All user interface code
-Navigation and lifecycle handling
-Permissions and system dialogs
-Camera, location, and sensors
-Push notification handling
-Secure credential storage
+- All user interface code
+- Navigation and lifecycle handling
+- Permissions and system dialogs
+- Camera, location, and sensors
+- Push notification handling
+- Secure credential storage
 Why the line sits there
-Business logic is where correctness lives and where duplication is genuinely dangerous. Interface and platform integration are where users notice compromise immediately. Sharing the first and never the second gives you consistency without the uncanny feel of a ported app.
+Business logic is where correctness lives and where duplication is genuinely dangerous. Interface
+and platform integration are where users notice compromise immediately. Sharing the first and never
+the second gives you consistency without the uncanny feel of a ported app.
 Technology
-#### The Kotlin Multiplatform tech stack we use.
+### The Kotlin Multiplatform tech stack we use.
 Kotlin Multiplatform
 Jetpack Compose
 Compose Multiplatform
@@ -2475,76 +2436,76 @@ Supabase
 Firebase
 SQLCipher
 Proof
-#### Kotlin Multiplatform apps we have shipped.
-This is not a first experiment with the technology. Both platforms below run shared Kotlin in production code.
+### Kotlin Multiplatform apps we have shipped.
+This is not a first experiment with the technology. Both platforms below run shared Kotlin in production
+code.
+Worked example
+#### What is shared in D. Delivery, and what stays native
+Shared once in Kotlin: order and job rules, cash-on-delivery reconciliation, offline sync, and the data layer behind the customer, rider and admin apps. Kept native per platform: the interface, maps, camera proof capture, barcode scanning and notifications. That split is why a rule change — say, how a rider's cash is settled — is written and tested once, while each app still feels like it belongs on its phone.
+See the D. Delivery case study
 Logistics platform
-##### D. Delivery
+#### D. Delivery
 Three apps from one shared Kotlin codebase: customer booking, rider job app, and admin control tower. Realtime dispatch, offline-first sync, video proof capture, and server-enforced cash reconciliation.
 Read the Case Study
 Field service
-##### PropFix
+#### PropFix
 A Kotlin Multiplatform maintenance workflow bringing contractor assignment, proof of work, progress visibility, and manager approval into one mobile system.
 Read the Case Study
 All work
-##### Full portfolio
+#### Full portfolio
 Every case study and product demo in one place, across logistics, field service, education, events, and SaaS.
 Browse all case studies
 Hire a KMP team
-#### Hire Kotlin Multiplatform developers from AppVion Studio.
-AppVion Studio is a founder-led team of four in Multan, Pakistan. The founder, Ayyaz Sajjad, works directly on the architecture and the Android and Kotlin Multiplatform engineering, so you speak to the person building your app rather than an account manager.
-##### Who builds it
-Ayyaz Sajjad
-leads product strategy and the Android and KMP engineering. Saif Malik
-manages delivery and client communication. Tayyaba Sajjad
-builds app interfaces from approved designs.
-##### Rate: $45 to $65 an hour
+### Hire Kotlin Multiplatform developers from AppVion Studio.
+AppVion Studio is a founder-led team of four in Multan, Pakistan. The founder, Ayyaz Sajjad, works
+directly on the architecture and the Android and Kotlin Multiplatform engineering, so you speak to the
+person building your app rather than an account manager.
+#### Who builds it
+Ayyaz Sajjad leads product strategy and the Android and KMP engineering. Saif Malik manages delivery and client communication. Tayyaba Sajjad builds app interfaces from approved designs.
+#### Rate: $45 to $65 an hour
 That is our blended rate. Most work is quoted as fixed-price stages after a Product Clarity Sprint, so you pay for an agreed result rather than open-ended hours.
-##### Working hours
+#### Working hours
 Pakistan Standard Time is UTC+5: a full working overlap with Europe, the Middle East and Asia, and a morning overlap with the eastern United States. New enquiries get a reply within 24 hours.
-##### How to start
+#### How to start
 A free 15-minute call, then a Product Clarity Sprint from $1,500 over one to two weeks that ends in a fixed quote. Builds are paid against milestones, and you own the code on final payment.
 Engagements
-#### How much Kotlin Multiplatform development costs.
-Fixed prices per engagement, milestone payments, and full ownership of the code on final payment. These are the published starting ranges; the full breakdown is on the pricing page
-, and what a Kotlin Multiplatform app costs
-explains what moves the number.
-##### Product Clarity Sprint: from $1,500
+### How much Kotlin Multiplatform development costs.
+Fixed prices per engagement, milestone payments, and full ownership of the code on final payment.
+These are the published starting ranges; the full breakdown is on the pricing page , and
+what a Kotlin Multiplatform app costs explains what moves the number.
+#### Product Clarity Sprint: from $1,500
 One to two weeks. The workflow map, feature priority and technical direction, including whether Kotlin Multiplatform is the right call for your product at all, and a fixed quote for the build.
-##### First release: $12,000 to $18,000
+#### First release: $12,000 to $18,000
 8 to 12 weeks for a focused feature set, with the shared Kotlin core and a native interface on each platform you need.
-##### Operational platform: $20,000 to $35,000
+#### Operational platform: $20,000 to $35,000
 12 to 16 weeks for multi-role systems with dispatch, approvals, live tracking or payments, shipped in focused releases.
-##### Care and iteration: from $900 a month
+#### Care and iteration: from $900 a month
 For products that are live and still moving: OS and dependency updates, store policy compliance, bug fixes with agreed response times, and a budgeted slice of new feature work each month.
 FAQ
-#### Kotlin Multiplatform questions we get asked.
+### Kotlin Multiplatform questions we get asked.
 Is Kotlin Multiplatform worth it?
 It is worth it when an app needs both Android and iOS and its value sits in business rules, offline data or payments. Those are written once, tested once and fixed once for both platforms. For an app that needs only one platform, or is mostly screens with little logic, a single native app or Flutter is often simpler.
 Is Kotlin Multiplatform production ready?
-Yes. JetBrains declared Kotlin Multiplatform stable in November 2023, Google has officially supported it for sharing business logic between Android and iOS since May 2024, and Compose Multiplatform for iOS became stable in May 2025. Netflix, McDonald’s, Cash App and Google Docs use it in production, and we have shipped a three-app KMP logistics platform ourselves. Who uses it, with sources
-.
+Yes. JetBrains declared Kotlin Multiplatform stable in November 2023, Google has officially supported it for sharing business logic between Android and iOS since May 2024, and Compose Multiplatform for iOS became stable in May 2025. Netflix, McDonald’s, Cash App and Google Docs use it in production, and we have shipped a three-app KMP logistics platform ourselves. Who uses it, with sources .
 How is KMP different from Flutter or React Native?
-Flutter and React Native share the user interface and render it themselves. Kotlin Multiplatform shares the logic — domain models, business rules, networking, local storage — while each platform keeps its own genuinely native interface. The result feels native because it is native, and the rules that matter cannot drift between your Android and iOS users. We go through this in depth, including where each option breaks, in Kotlin Multiplatform vs React Native for business apps
-and Kotlin Multiplatform vs Flutter
-.
+Flutter and React Native share the user interface and render it themselves. Kotlin Multiplatform shares the logic — domain models, business rules, networking, local storage — while each platform keeps its own genuinely native interface. The result feels native because it is native, and the rules that matter cannot drift between your Android and iOS users. We go through this in depth, including where each option breaks, in Kotlin Multiplatform vs React Native for business apps and Kotlin Multiplatform vs Flutter .
 How much does Kotlin Multiplatform development cost?
-At AppVion Studio a focused first release costs $12,000 to $18,000 over 8 to 12 weeks, and a multi-role operational platform $20,000 to $35,000 over 12 to 16 weeks. Adding iOS through Kotlin Multiplatform typically adds 35 to 55 percent to an Android-only build rather than doubling it. What moves the number
-.
+At AppVion Studio a focused first release costs $12,000 to $18,000 over 8 to 12 weeks, and a multi-role operational platform $20,000 to $35,000 over 12 to 16 weeks. Adding iOS through Kotlin Multiplatform typically adds 35 to 55 percent to an Android-only build rather than doubling it. What moves the number .
 Can I hire a Kotlin Multiplatform developer by the hour?
 Our blended rate is $45 to $65 an hour, and we can take a defined slice of your project, such as a shared Kotlin module or an architecture review, alongside your own team. Most work is still quoted as fixed-price stages after a Product Clarity Sprint, so the cost is agreed before the build starts.
 Can you migrate our existing Android app to KMP?
 Usually yes, and incrementally rather than as a rewrite. A well-structured Android app already separates its domain and data layers; those move into a shared module first while the Android interface keeps working untouched, and an iOS interface is added afterwards.
 When is KMP the wrong choice?
 When you only need one platform and have no near-term plan for the second, KMP adds structure you are not yet using. It is also a poor fit for products that are mostly interface with very little business logic, since there is little worth sharing. In both cases we will tell you to build native for one platform instead.
+What does shared code not save?
+It does not halve the bill. The interface is still built natively for each platform, and store review, device testing and platform features (maps, camera, notifications) are paid per platform. On our builds, adding iOS through Kotlin Multiplatform typically adds 35 to 55 percent rather than doubling the cost. If you only ever need Android, native Android alone is cheaper and we will recommend that instead.
 Start the conversation
-#### Considering Kotlin Multiplatform for your product?
-Bring the product, the platforms you need, and the constraints. If KMP is the wrong tool for it, that is a useful answer to get early — and you will get it straight.
+### Considering Kotlin Multiplatform for your product?
+Bring the product, the platforms you need, and the constraints. If KMP is the wrong tool for it, that is
+a useful answer to get early — and you will get it straight.
 Book a free 15-min call
 WhatsApp us
-Our shared-logic courier platform built with Kotlin Multiplatform
-shows this approach running a live delivery operation.
-WhatsApp
-Start Project
+Our shared-logic courier platform built with Kotlin Multiplatform shows this approach running a live delivery operation.
 
 
 ======================================================================
@@ -2552,62 +2513,71 @@ Start Project
 URL: https://appvionstudio.com/services/android-to-kotlin-multiplatform/
 ======================================================================
 
-Skip to content
 Kotlin Multiplatform migration
-### Add iOS to your Android app without starting again.
+## Add iOS to your Android app without starting again.
 If your Android app is written in Kotlin, most of what makes it valuable can be shared with iOS: the business rules, the data layer, the networking and the offline storage. We move those into a shared Kotlin module step by step, keep your Android app shipping the whole time, and build the iOS app on the same core.
 Book a free 15-min call
 How we do Kotlin Multiplatform
 How the move runs
-#### How to migrate an Android app to Kotlin Multiplatform, in five steps.
+### How to migrate an Android app to Kotlin Multiplatform, in five steps.
 The Android app never stops shipping: the shared Kotlin core grows underneath it, one feature at a time.
-##### 1. Map the layers
+#### 1. Map the layers
 In the Clarity Sprint we read the codebase, mark what is domain, data and interface, and find the code that has to be untangled first.
-##### 2. Share the core
+#### 2. Share the core
 Domain models, rules, validation, networking and local storage move into a shared Kotlin module, one feature at a time.
-##### 3. Keep Android shipping
+#### 3. Keep Android shipping
 The Android interface stays as it is and keeps releasing on top of the shared module throughout.
-##### 4. Build iOS on the same core
+#### 4. Build iOS on the same core
 The iOS app gets its interface, native SwiftUI or shared Compose Multiplatform, and calls the same rules as Android.
-##### 5. Release both
+#### 5. Release both
 From here a rule is written and fixed once, and both apps get it in the same release.
 What moves and what stays
-#### What moves to shared Kotlin, and what stays native.
+### What moves to shared Kotlin, and what stays native.
 Business logic is where correctness lives and where duplication is dangerous. Interface and platform integration are where users notice compromise. We share the first and keep the second platform-specific.
-##### Moves to shared Kotlin
+#### Moves to shared Kotlin
 Domain models and business rules; use cases and validation; networking and API contracts; local database and caching; repositories and dependency injection.
-##### Stays on each platform
+#### Stays on each platform
 Interface code (unless you choose Compose Multiplatform); navigation and lifecycle; permissions and system dialogs; camera, location and sensors; push notifications; secure credential storage.
-##### Signs you are ready
+#### Signs you are ready
 Kotlin code, business rules kept out of Activities and Fragments, and a repository or data layer. Missing pieces are fixed first, inside the plan.
+Honest comparison
+### When migrating is the wrong move.
+Migration earns its cost only in some situations. Staying Android-only, or rebuilding, is sometimes the better answer — and we will tell you which one you are in before quoting.
+#### Your users are all on Android
+If crews, riders or customers use Android phones and no client is asking for iOS, a migration buys you nothing today. Spend the money on the workflow instead.
+#### The app is mostly interface
+Kotlin Multiplatform shares business rules and data, not screens. A simple app with little logic saves little by sharing it.
+#### The codebase needs replacing anyway
+If the Android app is tangled, untested and due a rewrite, migrating it preserves the problems. A clean rebuild — native or KMP — can be cheaper over two years.
+#### When it does pay
+Real business rules, offline data or payments, an iOS audience you can name, and an Android app that must keep shipping while iOS is built. That is the case D. Delivery was built for.
 Proof
-#### Kotlin Multiplatform apps we have shipped.
+### Kotlin Multiplatform apps we have shipped.
 Logistics platform
-##### D. Delivery
+#### D. Delivery
 Three apps from one shared Kotlin codebase: customer, rider and admin control tower. The customer app is live on Google Play.
 Read the case study
 Field service
-##### PropFix
-Property maintenance across managers, contractors and tenants, with business rules written once for Android and iOS.
+#### PropFix
+Property maintenance across managers, contractors and tenants, with business rules written once in shared Kotlin; the Android app is live on Google Play, and the shared core is what an iOS app would be built on.
 Read the case study
 Comparison
-##### KMP vs Flutter
+#### KMP vs Flutter
 Why moving a Kotlin app to KMP extends it, while Flutter would replace it.
 Read the article
 Engagements
-#### How much an Android to Kotlin Multiplatform migration costs.
-The same published prices as every AppVion Studio engagement. The full breakdown is on the pricing page
-.
-##### Product Clarity Sprint: from $1,500
+### How much an Android to Kotlin Multiplatform migration costs.
+The same published prices as every AppVion Studio engagement. The full breakdown is on the pricing page .
+#### Product Clarity Sprint: from $1,500
 One to two weeks. The workflow map, feature priorities, technical direction and a fixed quote for the build. You own the output whether or not we build it.
-##### First release: $12,000 to $18,000
+#### First release: $12,000 to $18,000
 8 to 12 weeks for a focused feature set, paid against milestones.
-##### Operational platform: $20,000 to $35,000
+#### Operational platform: $20,000 to $35,000
 12 to 16 weeks for multi-role systems with dispatch, approvals, live tracking or payments, shipped in focused releases.
-##### You own the code
+#### You own the code
 On final payment you own the source code, repositories, store listings and backend accounts. No lock-in.
 FAQ
-#### Android to Kotlin Multiplatform migration questions.
+### Android to Kotlin Multiplatform migration questions.
 Do we need to rewrite the Android app?
 Usually not. A well-structured Android app already separates its domain and data layers. Those move into a shared Kotlin module while the Android interface keeps working untouched.
 Will our Android users notice anything?
@@ -2618,15 +2588,14 @@ Is Kotlin better than Swift for an iOS app?
 They do different jobs here. Kotlin Multiplatform lets your existing Kotlin business logic run on iOS, so the rules are written once. Swift and SwiftUI remain the native way to build the iOS interface on top of that shared code, unless you choose Compose Multiplatform to share the screens as well.
 How long does it take and what does it cost?
 It depends on how cleanly the app is layered today, which is exactly what the Clarity Sprint (from $1,500, one to two weeks) establishes. You get a fixed quote and timeline before any build starts; full builds run $12,000 to $35,000.
+Can we pause the migration halfway?
+Yes, and that is the point of doing it in steps. At every stage the Android app keeps shipping from the same codebase, with more of its core shared than before. If priorities change, you pause with a working Android app and shared logic already in place — not with a half-finished rewrite nobody can release.
 Start the conversation
-#### Have an Android app and an iOS plan?
+### Have an Android app and an iOS plan?
 Send us the repository or describe the app. In fifteen minutes we can tell you how much of it can be shared.
 Book a free 15-min call
 WhatsApp us
-See delivery app development with a Kotlin Multiplatform core
-in the live D. Delivery system.
-WhatsApp
-Start Project
+See delivery app development with a Kotlin Multiplatform core in the live D. Delivery system.
 
 
 ======================================================================
@@ -2634,66 +2603,75 @@ Start Project
 URL: https://appvionstudio.com/field-service-app-development/
 ======================================================================
 
-Skip to content
 Field service app development
-### Field service apps for crews, dispatchers and the customers they serve.
+## Field service apps for crews, dispatchers and the customers they serve.
 Jobs that live in phone calls, quotes that are guessed, and "it's done" with no proof: we replace that with one system where the office, the crew and the customer read the same job. Built from two field products we have shipped, SnowGrid and PropFix.
 Book a free 15-min call
 See SnowGrid
 What breaks without a system
-#### What is a field service app?
+### What is a field service app?
 A field service app is a mobile system for businesses whose work happens on site. It sends each job to the right technician or crew, tracks its status, records proof of work such as before and after photos, and lets the office and the customer see the same job. Without one, field work is coordinated by whoever keeps chasing it.
-##### Dispatch by phone
+#### Dispatch by phone
 Work goes to whoever answers first, not whoever is nearest or free.
-##### Quotes by guesswork
+#### Quotes by guesswork
 When nobody measures the job, margin swings from job to job.
-##### "Done" is a claim
+#### "Done" is a claim
 Without before and after evidence on the job record, every disputed invoice is one word against another.
-##### Nothing is searchable
+#### Nothing is searchable
 Open jobs, owed payments and history live in messages and memory.
 What we build
-#### Features every field service app needs.
-##### Jobs and work orders
+### Features every field service app needs.
+#### Jobs and work orders
 Raise a job against a property or site, assign it, and watch its status move without calling anyone.
-##### Dispatch
+#### Dispatch
 Assign by who is nearest and free, with live positions on a map when the work needs it.
-##### Proof of work
+#### Proof of work
 Before and after photos attached to the job itself, so the evidence is on the record months later.
-##### Quotes from measurement
+#### Quotes from measurement
 Measure an area on a satellite map and price it from the company's own rates.
-##### Offline-first
-Crews keep working without signal; the app syncs later and says when it last did. How offline-first works
-.
-##### Roles and payments
+#### Offline-first
+Crews keep working without signal; the app syncs later and says when it last did. How offline-first works .
+#### Roles and payments
 Office, crew and customer each get their own app view, with payouts and escrow where money is involved.
 Built before
-#### Field service apps we have shipped.
+### Field service apps we have shipped.
+Real screens from the shipped apps above — SnowGrid measuring a site before quoting, and the PropFix manager board. See the SnowGrid case study and the PropFix case study for the full workflow.
 Snow removal operations
-##### SnowGrid
+#### SnowGrid
 Three roles on one platform: map measurement, pricing from the company's own rates, contractor payouts. Live on Google Play.
 Read the case study
 Property maintenance
-##### PropFix
+#### PropFix
 Work orders from report to sign-off across managers, contractors and tenants, in Kotlin Multiplatform. Live on Google Play.
 Read the case study
 Google Play
-##### SnowGrid on Google Play
+#### SnowGrid on Google Play
 Install the shipped app and judge it yourself.
 Open Google Play
+Worked example
+### One job, from phone call to sign-off.
+How a single maintenance job moves through a system like PropFix, instead of a WhatsApp thread nobody can search later.
+#### 1. Reported once
+The tenant or customer reports the fault in the app with a photo. It becomes a work order with a number, not a message buried under forty others.
+#### 2. Assigned, not broadcast
+The manager assigns it to one contractor, who accepts on their own phone. Everyone can see who owns the job and since when.
+#### 3. Proof before payment
+On site, the contractor records before-and-after photos and the customer signs off in the app. “Done” stops being a claim and becomes evidence.
+#### 4. Closed and searchable
+The manager approves, the payout is recorded against that job, and months later the whole history — photos, times, sign-off — is one search away when a dispute starts.
 Engagements
-#### How much a field service app costs.
-Published prices; the full breakdown is on the pricing page
-.
-##### Product Clarity Sprint: from $1,500
+### How much a field service app costs.
+Published prices in USD for international clients. For businesses in Pakistan, most field service and business apps we build land at PKR 3 to 7 lakh as one fixed price agreed after a free 15-minute call — the same two-track pricing as our delivery app calculator . The full breakdown is on the pricing page .
+#### Product Clarity Sprint: from $1,500
 One to two weeks. The workflow map, feature priorities, technical direction and a fixed quote for the build. You own the output whether or not we build it.
-##### First release: $12,000 to $18,000
+#### First release: $12,000 to $18,000
 8 to 12 weeks for a focused feature set, paid against milestones.
-##### Operational platform: $20,000 to $35,000
+#### Operational platform: $20,000 to $35,000
 12 to 16 weeks for multi-role systems with dispatch, approvals, live tracking or payments, shipped in focused releases.
-##### You own the code
+#### You own the code
 On final payment you own the source code, repositories, store listings and backend accounts. No lock-in.
 FAQ
-#### Field service app questions.
+### Field service app questions.
 Does the app work without signal?
 Yes. We build offline-first: work is recorded on the phone and synced when the connection returns, and the app shows its own sync status so a field worker can tell the difference.
 Can contractors use their own phones?
@@ -2704,22 +2682,20 @@ How much does a field service app cost?
 Multi-role operational platforms run $20,000 to $35,000 over 12 to 16 weeks. A focused first release is $12,000 to $18,000. Most projects start with a $1,500 Clarity Sprint that ends in a fixed quote.
 How long does it take to build a field service app?
 A focused first release takes 8 to 12 weeks, and a multi-role platform with dispatch, payments and live tracking takes 12 to 16 weeks, shipped in focused releases. A one to two week Product Clarity Sprint comes first and fixes the scope, so the timeline in the quote is the one you can plan around.
+We run on WhatsApp today. Why change?
+WhatsApp is fine until a job is disputed, a contractor leaves with the only record on his phone, or you need last month's jobs for a client or an auditor. A field service app keeps every job, photo, sign-off and payment in one searchable system that belongs to your business, while your team still gets simple notifications on their own phones. If WhatsApp genuinely covers your volume, keep it — we will say so on the first call.
 Start the conversation
-#### Running crews, contractors or a dispatch desk?
+### Running crews, contractors or a dispatch desk?
 If jobs still run on calls and a spreadsheet, fifteen minutes is enough to map what an app would change.
 Book a free 15-min call
 WhatsApp us
-Running riders instead of technicians? See the same dispatch-and-proof approach for courier and cargo teams
-.
-WhatsApp
-Start Project
+Running riders instead of technicians? See the same dispatch-and-proof approach for courier and cargo teams .
 
 
 ======================================================================
 ## Custom Delivery & Courier App Development in Pakistan and Worldwide | AppVion Studio, MultanWhatsAppWhatsApp
 URL: https://appvionstudio.com/delivery-app-development/
 ======================================================================
-
 Courier · Cargo · Delivery software
 ### Custom delivery & courier app development, priced in your own currency.
 Courier dispatch software with live rider tracking, proof of delivery and COD settlement — built for companies that deliver with their own riders, in Pakistan and worldwide. In Pakistan that means bilty, runsheet and COD hisaab handled in one system; everywhere else it means leaving per-task subscription pricing behind. See the live D. Delivery courier platform
@@ -2840,7 +2816,6 @@ Book a founder call
 ## Staff Attendance App Without Biometrics | AppVion Studio
 URL: https://appvionstudio.com/staff-attendance-app/
 ======================================================================
-
 Skip to content
 Staff attendance app
 ### A staff attendance app for universities, colleges and offices in Pakistan, without biometric machines.
@@ -2934,7 +2909,6 @@ Start Project
 ## Housing Society Complaint App: PropFix | AppVion Studio
 URL: https://appvionstudio.com/housing-society-complaint-app/
 ======================================================================
-
 Skip to content
 PropFix for housing societies
 ### PropFix: a maintenance complaint app for housing societies and property offices in Pakistan.
@@ -3057,96 +3031,97 @@ Start Project
 URL: https://appvionstudio.com/faq.html
 ======================================================================
 
-Skip to content
-Home
-FAQ
+- Home
+- FAQ
 Frequently asked questions
-### Everything a buyer asks before the first call.
-28 questions on cost, timelines, ownership, process, technology, and what it is actually like to work with a small studio on the other side of the world.
-Last reviewed August 2026
-Getting started
-Cost and commercials
-Process and timelines
-Ownership and risk
-Technology
-Working with a studio in Pakistan
-After launch
-#### Getting started
-##### What does AppVion Studio actually do?
+## Everything a buyer asks before the first call.
+31 questions on cost, timelines, ownership, process, technology, and what
+it is actually like to work with a small studio on the other side of the world.
+Last reviewed December 2026
+- Getting started
+- Cost and commercials
+- Process and timelines
+- Ownership and risk
+- Technology
+- Working with a studio in Pakistan
+- After launch
+#### How much does a courier or delivery app cost in Pakistan?
+Builds start from PKR 300,000 and most courier and cargo systems land between PKR 3 and 7 lakh, depending on roles, branches and integrations, as one fixed price. The calculator on the delivery page prices your own scope in rupees or your own currency. International clients are quoted on the USD track on the pricing page.
+#### Can the app work where there is no signal?
+Yes. Field and rider apps are built offline-first: work is recorded on the phone — job status, photos, signatures, cash collected — and syncs when the connection returns, with conflicts resolved by rules agreed up front rather than by whoever syncs last.
+#### We run everything on WhatsApp. Do we need an app at all?
+Maybe not yet. WhatsApp breaks down when a delivery or job is disputed, when the only record sits on an employee's phone, or when you need searchable history for a client or auditor. If none of that hurts yet, keep WhatsApp and spend nothing; a 15-minute call will tell you honestly which side of that line you are on.
+### Getting started
+#### What does AppVion Studio actually do?
 AppVion Studio designs and builds mobile applications, principally native Android apps in Kotlin and Jetpack Compose, and cross-platform products using Kotlin Multiplatform. The studio specialises in operational software: dispatch, approvals, attendance, field service, communication, and internal business tools. It also takes on redesigns of existing apps that have aged badly.
-##### What kind of projects are you best suited to?
+#### What kind of projects are you best suited to?
 Products where the difficulty is in the workflow rather than the visuals. Multi-role systems, offline-capable field apps, data-heavy tools, realtime dispatch and tracking, and founder-led MVPs that need to look credible in front of a buyer or an investor.
-##### What are you not a good fit for?
+#### What are you not a good fit for?
 Games, blockchain speculation projects, and anyone shopping for the cheapest possible bid. The studio also declines work where the client wants to skip scoping entirely and start building on a verbal description, because that reliably ends badly for both sides.
-##### How do I start a conversation?
+#### How do I start a conversation?
 Send a short brief through the contact form, email ayyaz@appvionstudio.com, or message +92 346 7277143 on WhatsApp. Include the product idea, who uses it, which platforms you need, your stage, and a rough budget and timeline. The first response comes within 24 hours.
-##### Do I need to know exactly what I want first?
+#### Do I need to know exactly what I want first?
 No. That is what the Product Clarity Sprint is for. It costs from $1,500, runs one to two weeks, and turns a rough idea into a workflow map, a prioritised feature list, a technical direction, and an estimate you could take to any studio.
-#### Cost and commercials
-##### How much will my app cost?
+### Cost and commercials
+#### How much will my app cost?
 A production mobile app from AppVion Studio costs $12,000 to $35,000. A focused first release usually lands at $12,000 to $18,000. Multi-role operational platforms run to $35,000. Redesigns start at $6,000 and a scoping sprint starts at $1,500. The pricing page breaks down what moves those numbers.
-##### Is the price fixed?
+#### Is the price fixed?
 Yes. AppVion Studio quotes a fixed figure per engagement once the scope is clear, and delivery runs against milestones. If the scope changes mid-build, the change is priced and agreed before it is built rather than appearing on an invoice afterwards.
-##### How are payments structured?
+#### How are payments structured?
 Across milestones, with a deposit to begin and the balance released as each milestone is delivered and reviewed. You see working software at each stage.
-##### Are there costs beyond your fee?
+#### Are there costs beyond your fee?
 Yes, and they are paid by you directly so you own them: Google Play Console registration is a one-off $25, the Apple Developer Program is $99 per year, and hosting, database, mapping, SMS, or payment-processing fees depend on the product and its usage.
-#### Process and timelines
-##### How long does a build take?
+### Process and timelines
+#### How long does a build take?
 Eight to twelve weeks for a focused first release, twelve to sixteen for a multi-role operational platform with realtime data. A redesign takes four to eight weeks. Those figures assume the scope was settled first; they are not reliable if the product is still being invented while it is built.
-##### What does the process look like week to week?
+#### What does the process look like week to week?
 Four phases. A Signal Audit maps the business model, user roles, and the screens that must feel exceptional. A Product Blueprint fixes information architecture, feature sequencing, and the data model. Design Engineering builds the interface, backend integration, and product logic in focused releases. Launch Refinement covers polish, QA, deployment, and the first improvement loop.
-##### How often will I hear from you?
+#### How often will I hear from you?
 A working build at each milestone, plus a written update in between. The studio deliberately does not run daily stand-ups with clients, because they consume the time that produces the software.
-##### What happens if the project runs late?
+#### What happens if the project runs late?
 You are told as soon as it is known rather than at the deadline, along with the options: cut scope, move the date, or change the approach. Fixed-price engagements mean a delay caused by AppVion Studio is the studio's problem, not a change order.
-#### Ownership and risk
-##### Who owns the code?
+### Ownership and risk
+#### Who owns the code?
 You do, entirely, on final payment. That covers the source code, the repository, the design files, the store listings, and the backend accounts. AppVion Studio retains no licence and holds no accounts.
-##### Will I be locked in to AppVion Studio?
+#### Will I be locked in to AppVion Studio?
 No, and the architecture is deliberately conventional to make sure of it. The apps use standard Kotlin, Jetpack Compose, and mainstream backends, so another competent Android team can pick the project up. Being hard to replace is not a business model the studio is interested in.
-##### Do you sign an NDA?
+#### Do you sign an NDA?
 Yes, before any detailed discussion of your product if you prefer.
-##### What if I already have a development team?
+#### What if I already have a development team?
 That is common. AppVion Studio can take a defined slice — the Android app, a Kotlin Multiplatform module, an architecture review, or an interface redesign — and work alongside your team rather than replacing it.
-#### Technology
-##### What technology do you build with?
+### Technology
+#### What technology do you build with?
 Kotlin and Jetpack Compose for Android, Kotlin Multiplatform with Ktor and SQLDelight for shared logic, and Supabase or Firebase for backend and realtime where a custom backend is not already in place. Room and Paging 3 handle local storage and large lists, and WorkManager handles background sync.
-##### Do you build iOS apps?
+#### Do you build iOS apps?
 Through Kotlin Multiplatform, yes: shared business logic in Kotlin with a native SwiftUI interface. The studio does not take on iOS-only projects, because Android is where its depth is.
-##### Can you build a backend as well?
+#### Can you build a backend as well?
 Yes, using Supabase, Firebase, or Ktor depending on the product. If you already have an API, AppVion Studio integrates with it rather than insisting on a rewrite.
-##### Do you work with AI features?
+#### Do you work with AI features?
 Yes, where they earn their place: intelligent workflows, command surfaces, automation-ready interactions, and data-aware interface patterns. The studio does not add a chatbot to a product that does not need one.
-#### Working with a studio in Pakistan
-##### Where are you based?
+### Working with a studio in Pakistan
+#### Where are you based?
 Multan, Punjab, Pakistan. The studio is remote-first and works with clients worldwide.
-##### How do time zones work?
+#### How do time zones work?
 Pakistan Standard Time is UTC+5. That gives a full working overlap with Europe, the Middle East, and Asia, and a morning overlap with the eastern United States. Calls are scheduled inside the client's working hours rather than the studio's.
-##### What language do you work in?
+#### What language do you work in?
 English for all project communication, documentation, and code. The team also speaks Urdu.
-##### Why should I trust an offshore studio?
+#### Why should I trust an offshore studio?
 You should not, on assertion alone. That is why AppVion Studio publishes working prototypes and named client feedback, names every team member with an individual profile page, and lists direct contact routes to the founder. Start with a $1,500 scoping sprint rather than a $20,000 build, and judge the work before committing to it.
-#### After launch
-##### Do you maintain the app after launch?
+### After launch
+#### Do you maintain the app after launch?
 Yes, through a care and iteration retainer from $900 per month covering OS and dependency updates, store policy compliance, bug fixes with agreed response times, and a budgeted slice of new feature work.
-##### What does maintenance normally cost across the industry?
+#### What does maintenance normally cost across the industry?
 Fifteen to twenty-five percent of the original build cost per year is the usual guidance. On a $20,000 build that is roughly $3,000 to $5,000 annually just to keep the app current with Android releases and store policy.
-##### What if I want to take maintenance in-house?
+#### What if I want to take maintenance in-house?
 Then you take it in-house. You already own everything, the architecture is conventional, and AppVion Studio will run a handover with your team.
-#### Question not answered here?
+### Question not answered here?
 Ask it directly. Email, WhatsApp, or a 15-minute call — you will get a straight answer within 24 hours.
 Book a free 15-min call
 Send a Project Brief
-#### Keep reading
-Pricing
-Real numbers and what moves them.
-About the studio
-Who does the work, and where.
-See the work
-Seven products, screen by screen.
-WhatsApp
-Start Project
+### Keep reading
+Pricing Real numbers and what moves them.
+About the studio Who does the work, and where.
+See the work Seven products, screen by screen.
 
 
 ======================================================================
@@ -3154,116 +3129,93 @@ Start Project
 URL: https://appvionstudio.com/about.html
 ======================================================================
 
-Skip to content
-Home
+- Home
+- About
 About
-### A small studio that does the work itself.
-AppVion Studio builds mobile products for businesses that need software to hold up under daily operational pressure. It is four people in Multan, Pakistan, working with clients worldwide.
+## A small studio that does the work itself.
+AppVion Studio builds mobile products for businesses that need software to hold up
+under daily operational pressure. It is four people in Multan, Pakistan, working with clients
+worldwide.
 In one paragraph
-AppVion Studio is a founder-led mobile app development studio based in Multan, Punjab, Pakistan. It builds native Android applications in Kotlin and Jetpack Compose, and cross-platform products using Kotlin Multiplatform, with a focus on operational business systems: dispatch, approvals, attendance, field service, and internal tools. The studio works remotely with clients worldwide, in English, and responds to new enquiries within 24 hours. Engagements run from a $1,500 scoping sprint to a $35,000 full product build.
-#### The facts, in one place.
-Studio name
-AppVion Studio
-Type
-Mobile app development studio
-Location
-Multan
-, Punjab, Pakistan
-Service area
-Worldwide, remote-first
-Team size
-4
-Founder
-Ayyaz Sajjad
-Primary platform
-Android (Kotlin, Jetpack Compose)
-Cross-platform
-Kotlin Multiplatform
-Languages
-English, Urdu
-Time zone
-PKT, UTC+5
-Email
-ayyaz@appvionstudio.com
-WhatsApp
-+92 346 7277143
-Engagement range
-$1,500 – $35,000 USD
-First response
-Within 24 hours
-#### Why the studio is small on purpose.
-Most agencies grow by inserting people between the client and the engineer. It is a reasonable way to scale revenue and a terrible way to keep a product coherent. Decisions get relayed, context is lost in the handoff, and the person who understood why a rule existed has moved to another account by month three.
-AppVion Studio is built the other way round. The founder does the strategy and writes the Android code, so the person deciding what to build is the person who knows what it costs to build it. That caps how many projects run at once. It also means nothing is lost in translation.
-#### Proof you can inspect, and clients who will say so.
-The site publishes no star ratings, and the only client quotes on it come from named people at real organisations, because invented ones are worse than none. Most of the proof is the work itself, made inspectable: seven products described screen by screen, interactive prototypes you can click through on the home page, and public video demos. Read what our clients say
-, then judge the software.
-#### Who does the work.
-##### Ayyaz Sajjad — Founder & CEO
-Leads AppVion Studio across product strategy, Android engineering, Kotlin Multiplatform systems, and premium mobile execution. Every engagement runs through him rather than an account manager. View profile
-.
-##### Saif Malik — Project Manager
-Keeps projects moving and communication clear between the studio, the team, and clients. Ten years managing delivery across online platforms. View profile
-.
-##### Tayyaba Sajjad — Developer
-Builds the interfaces of the studio's Android and Kotlin Multiplatform apps from approved designs. Three years of development experience. View profile
-.
-##### Momina Shah — Studio Associate
-Supports project coordination and client communication across studio projects. Three years of experience. View profile
-.
-#### What the studio does.
-Android app development
-in Kotlin and Jetpack Compose
-Kotlin Multiplatform
-systems sharing business logic across Android and iOS
-Mobile product strategy, workflow mapping, and scoping
-Operational business tools: dispatch, approvals, tracking, attendance, communication
-Redesigns and architecture reviews of existing apps
-Backend integration with Supabase, Firebase, Ktor, or an existing API
-AI-ready interfaces and automation-aware interaction patterns
-Android Native
-Kotlin
-Jetpack Compose
-Kotlin Multiplatform
-Ktor
-Supabase
-Firebase
-SQLDelight
-Paging 3
-Realtime systems
-Offline-first
-AI-ready UX
-#### How to verify any of this.
-Every claim on this site is checkable. The product demos are public on YouTube, the team members have individual profile pages, and the studio's company record is published in machine-readable form.
-Company record for machines: company.json
-Summary for AI assistants: llms.txt
-LinkedIn: AppVion Studio
-Facebook: AppVion Studio
-Independent listings: GoodFirms
-, TechBehemoths
-, Sortlist
-, DesignRush
-, Crunchbase
-Direct line to the founder: ayyaz@appvionstudio.com
-#### Start with a conversation, not a contract.
+AppVion Studio is a founder-led mobile app development studio based in Multan,
+Punjab, Pakistan. It builds native Android applications in Kotlin and Jetpack Compose,
+and cross-platform products using Kotlin Multiplatform, with a focus on operational business
+systems: dispatch, approvals, attendance, field service, and internal tools. The studio works
+remotely with clients worldwide, in English, and responds to new enquiries within 24 hours.
+Engagements run from a $1,500 scoping sprint to a $35,000 full product build.
+### The facts, in one place.
+Studio name AppVion Studio
+Type Mobile app development studio
+Location Multan , Punjab, Pakistan
+Service area Worldwide, remote-first
+Team size 4
+Founder Ayyaz Sajjad
+Primary platform Android (Kotlin, Jetpack Compose)
+Cross-platform Kotlin Multiplatform
+Languages English, Urdu
+Time zone PKT, UTC+5
+Email ayyaz@appvionstudio.com
+WhatsApp +92 346 7277143
+Engagement range $1,500 – $35,000 USD
+First response Within 24 hours
+### Why the studio is small on purpose.
+Most agencies grow by inserting people between the client and the engineer. It is a
+reasonable way to scale revenue and a terrible way to keep a product coherent. Decisions get
+relayed, context is lost in the handoff, and the person who understood why a rule existed has
+moved to another account by month three.
+AppVion Studio is built the other way round. The founder does the strategy and writes the Android
+code, so the person deciding what to build is the person who knows what it costs to build it.
+That caps how many projects run at once. It also means nothing is lost in translation.
+### Proof you can inspect, and clients who will say so.
+The site publishes no star ratings, and the only client quotes on it come from named people at
+real organisations, because invented ones are worse than none. Most of the proof is the work
+itself, made inspectable: seven products described screen by screen, interactive prototypes you can
+click through on the home page, and public video demos. Read what our
+clients say , then judge the software.
+### Who does the work.
+#### Ayyaz Sajjad — Founder & CEO
+Leads AppVion Studio across product strategy, Android engineering, Kotlin Multiplatform systems, and premium mobile execution. Every engagement runs through him rather than an account manager. View profile .
+#### Saif Malik — Project Manager
+Keeps projects moving and communication clear between the studio, the team, and clients. Ten years managing delivery across online platforms. View profile .
+#### Tayyaba Sajjad — Developer
+Builds the interfaces of the studio's Android and Kotlin Multiplatform apps from approved designs. Three years of development experience. View profile .
+#### Momina Shah — Studio Associate
+Supports project coordination and client communication across studio projects. Three years of experience. View profile .
+### What the studio does.
+- Android app development in Kotlin and Jetpack Compose
+- Kotlin Multiplatform systems sharing business logic across Android and iOS
+- Mobile product strategy, workflow mapping, and scoping
+- Operational business tools: dispatch, approvals, tracking, attendance, communication
+- Redesigns and architecture reviews of existing apps
+- Backend integration with Supabase, Firebase, Ktor, or an existing API
+- AI-ready interfaces and automation-aware interaction patterns
+Android Native Kotlin Jetpack Compose
+Kotlin Multiplatform Ktor Supabase
+Firebase SQLDelight Paging 3
+Realtime systems Offline-first AI-ready UX
+### How to verify any of this.
+Every claim on this site is checkable. The product demos are public on YouTube, the team members have individual profile pages, and the
+studio's company record is published in machine-readable form.
+- Company record for machines: company.json
+- Summary for AI assistants: llms.txt
+- LinkedIn: AppVion Studio
+- Facebook: AppVion Studio
+- Independent listings: GoodFirms , TechBehemoths , Sortlist , DesignRush , Crunchbase
+- Direct line to the founder: ayyaz@appvionstudio.com
+### Start with a conversation, not a contract.
 Fifteen minutes is usually enough to tell whether this is a good fit in either direction.
 Book a free 15-min call
 Send a Project Brief
-#### Keep reading
-See the work
-Seven products, screen by screen.
-Pricing
-What engagements cost.
-Full FAQ
-Twenty-eight questions answered directly.
-WhatsApp
-Start Project
+### Keep reading
+See the work Seven products, screen by screen.
+Pricing What engagements cost.
+Full FAQ Thirty-one questions answered directly.
 
 
 ======================================================================
 ## Outsource App Development to Pakistan | AppVion Studio
 URL: https://appvionstudio.com/outsource-app-development-pakistan/
 ======================================================================
-
 Skip to content
 For companies in the US, UK, Europe, Australia and the Gulf
 ### Outsource Android and mobile app development to Pakistan.
@@ -3386,7 +3338,6 @@ Start Project
 ## Mobile App Development Company in Pakistan | AppVion Studio
 URL: https://appvionstudio.com/mobile-app-development-pakistan/
 ======================================================================
-
 Skip to content
 Mobile app development company in Pakistan
 ### A mobile app development company in Pakistan building systems businesses actually run on.
@@ -3480,7 +3431,6 @@ Start Project
 ## App Development Company & Software House in Multan | AppVion Studio
 URL: https://appvionstudio.com/mobile-app-development-multan/
 ======================================================================
-
 Skip to content
 Mobile app development company & software house in Multan
 ### A mobile app development company in Multan building systems businesses actually run on.
@@ -3598,7 +3548,6 @@ Start Project
 ## Mobile App Development in Lahore | AppVion Studio
 URL: https://appvionstudio.com/mobile-app-development-lahore/
 ======================================================================
-
 Skip to content
 Mobile app development company for Lahore
 ### Mobile apps for Lahore businesses, from the studio behind a Hafeez Centre courier platform.
@@ -3720,7 +3669,6 @@ Start Project
 ## App Development in Islamabad & Rawalpindi | AppVion Studio
 URL: https://appvionstudio.com/mobile-app-development-islamabad/
 ======================================================================
-
 Skip to content
 Mobile app development for Islamabad & Rawalpindi
 ### Mobile apps for Islamabad and Rawalpindi organisations that want control of their data.
@@ -3828,7 +3776,6 @@ Start Project
 ## Mobile App Development in Karachi | AppVion Studio
 URL: https://appvionstudio.com/mobile-app-development-karachi/
 ======================================================================
-
 Skip to content
 Mobile app development for Karachi
 ### Delivery, dispatch and field sales apps for Karachi businesses that move goods.
@@ -3930,7 +3877,6 @@ Start Project
 ## Mobile App Development in Faisalabad | AppVion Studio
 URL: https://appvionstudio.com/mobile-app-development-faisalabad/
 ======================================================================
-
 Skip to content
 Mobile app development for Faisalabad
 ### Apps for Faisalabad mills, factories and distributors: attendance, breakdowns and orders.
@@ -4017,7 +3963,6 @@ Start Project
 ## Business & WhatsApp Automation in Pakistan | AppVion Studio
 URL: https://appvionstudio.com/business-automation-pakistan/
 ======================================================================
-
 Skip to content
 Business automation in Pakistan
 ### Business automation in Pakistan: follow-ups, reports and alerts that run on their own.
@@ -4131,7 +4076,6 @@ Start Project
 ## Ayyaz Sajjad | Founder at AppVion Studio
 URL: https://appvionstudio.com/ayyaz-sajjad.html
 ======================================================================
-
 Skip to content
 Founder portfolio
 Founder & CEO
@@ -4187,7 +4131,6 @@ Email ayyaz@appvionstudio.com
 ## Saif Malik | Project Manager at AppVion Studio
 URL: https://appvionstudio.com/saif-malik.html
 ======================================================================
-
 Skip to content
 Team profile
 Project Manager | AppVion Studio
@@ -4222,7 +4165,6 @@ Back to Team
 ## Tayyaba Sajjad | Developer at AppVion Studio
 URL: https://appvionstudio.com/tayyaba-sajjad.html
 ======================================================================
-
 Skip to content
 Team profile
 Developer | AppVion Studio
@@ -4257,7 +4199,6 @@ Back to Team
 ## Momina Shah | Studio Associate at AppVion Studio
 URL: https://appvionstudio.com/momina-shah.html
 ======================================================================
-
 Skip to content
 Team profile
 Studio Associate | AppVion Studio
