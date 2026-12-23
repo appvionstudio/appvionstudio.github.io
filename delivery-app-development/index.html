@@ -1,408 +1,153 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-G75C44N2Y4"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag("consent", "default", { analytics_storage: "denied", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
-        try { if (localStorage.getItem("appvion-consent") === "granted") gtag("consent", "update", { analytics_storage: "granted" }); } catch (e) {}
-        gtag("js", new Date());
-        gtag("config", "G-G75C44N2Y4");
-    </script>
-    <script src="/analytics-events.js" defer></script>
-    <script src="/consent.js" defer></script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Delivery &amp; Courier App Development | AppVion Studio</title>
-    <meta name="description" content="Courier and delivery apps with video proof of delivery, radius dispatch, live tracking and cash-on-delivery reconciliation, from the D. Delivery build.">
-    <meta name="keywords" content="delivery app development, courier app development, proof of delivery app, last mile delivery app, rider app development">
-    <meta name="robots" content="index, follow, max-image-preview:large">
-    <link rel="canonical" href="https://appvionstudio.com/delivery-app-development/">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="AppVion Studio">
-    <meta property="og:title" content="Delivery &amp; Courier App Development | AppVion Studio">
-    <meta property="og:description" content="Courier and delivery apps with video proof of delivery, radius dispatch, live tracking and cash-on-delivery reconciliation, from the D. Delivery build.">
-    <meta property="og:image" content="https://appvionstudio.com/assets/og/delivery-apps.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Delivery and courier app development by AppVion Studio, with D. Delivery screens">
-    <meta property="og:url" content="https://appvionstudio.com/delivery-app-development/">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Delivery &amp; Courier App Development | AppVion Studio">
-    <meta name="twitter:description" content="Courier and delivery apps with video proof of delivery, radius dispatch, live tracking and cash-on-delivery reconciliation, from the D. Delivery build.">
-    <meta name="twitter:image" content="https://appvionstudio.com/assets/og/delivery-apps.jpg">
-    <meta name="twitter:image:alt" content="Delivery and courier app development by AppVion Studio, with D. Delivery screens">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"></noscript>
-    <link rel="icon" href="/appvion-logo-icon.png">
-    <link rel="apple-touch-icon" href="/appvion-logo-icon.png">
-    <link rel="stylesheet" href="/styles.css?v=20261021-perf">
-    <link rel="stylesheet" href="/ui-fixes.css?v=20261026-aeo1">
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "name": "Delivery and courier app development",
-      "serviceType": "Delivery app development",
-      "url": "https://appvionstudio.com/delivery-app-development/",
-      "description": "Customer, rider and admin apps for courier and delivery businesses, with video proof of delivery, radius dispatch, live tracking and cash-on-delivery reconciliation.",
-      "provider": {
-        "@type": "Organization",
-        "@id": "https://appvionstudio.com/#organization",
-        "name": "AppVion Studio",
-        "url": "https://appvionstudio.com/"
-      },
-      "areaServed": [
-        {
-          "@type": "Place",
-          "name": "Worldwide"
-        }
-      ]
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Do you build the rider app and the admin panel too?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. A delivery business needs three products: a customer booking app, a rider job app and an admin control tower. In D. Delivery all three share one Kotlin codebase and one database."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How does proof of delivery work?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The rider records a video at pickup and at drop-off, and the recipient signs on the phone. The evidence is compressed on the device and stored under the order, so it holds up in a dispute."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can riders keep working on a weak signal?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Uploads are queued by a background worker, so a rider is never blocked from finishing a job by the network."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How much does it cost to build a delivery app?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A multi-app delivery platform sits in the $20,000 to $35,000 range over 12 to 16 weeks. A focused first release is $12,000 to $18,000. Most projects start with a $1,500 Clarity Sprint that ends in a fixed quote."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I start my own delivery app?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Start with the workflow, not the screens: who books, how riders are dispatched and paid, how cash is settled and what evidence settles a dispute. A Product Clarity Sprint, from $1,500 over one to two weeks, turns that into a workflow map and a fixed quote; a focused first release then takes 8 to 12 weeks."
-          }
-        }
-      ]
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://appvionstudio.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Delivery apps",
-          "item": "https://appvionstudio.com/delivery-app-development/"
-        }
-      ]
-    }
-    </script>
-</head>
-<body class="home-page case-study-page">
-    <a class="skip-link" href="#main">Skip to content</a>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Custom Delivery &amp; Courier App Development in Pakistan and Worldwide | AppVion Studio, Multan</title>
+<meta name="description" content="Custom courier and delivery app development by AppVion Studio, Multan: rider tracking, proof of delivery, COD hisaab and dispatch. Use the calculator to see the build cost in your own currency.">
+<link rel="canonical" href="https://appvionstudio.com/delivery-app-development/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AppVion Studio">
+<meta property="og:title" content="Custom Delivery &amp; Courier App Development in Pakistan and Worldwide">
+<meta property="og:description" content="Rider tracking, video proof of delivery, bilty, runsheets and COD hisaab in one custom system. Calculate the build cost in your own currency.">
+<meta property="og:url" content="https://appvionstudio.com/delivery-app-development/">
+<meta property="og:image" content="https://appvionstudio.com/delivery-app-development/img/ddelivery-live-tracking.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="img/ddelivery-live-tracking.webp" fetchpriority="high">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://appvionstudio.com/delivery-app-development/#webpage","url":"https://appvionstudio.com/delivery-app-development/","name":"Custom Delivery & Courier App Development in Pakistan and Worldwide","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"AppVion Studio","url":"https://appvionstudio.com/"},"about":{"@id":"https://appvionstudio.com/delivery-app-development/#service"},"breadcrumb":{"@id":"https://appvionstudio.com/delivery-app-development/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://appvionstudio.com/delivery-app-development/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://appvionstudio.com/"},{"@type":"ListItem","position":2,"name":"Delivery app development","item":"https://appvionstudio.com/delivery-app-development/"}]},{"@type":"Service","@id":"https://appvionstudio.com/delivery-app-development/#service","name":"Custom delivery and courier app development","serviceType":"Courier, cargo and delivery software development","provider":{"@type":"Organization","name":"AppVion Studio","url":"https://appvionstudio.com/","address":{"@type":"PostalAddress","addressLocality":"Multan","addressCountry":"PK"}},"areaServed":[{"@type":"Country","name":"Pakistan"},{"@type":"Place","name":"Worldwide"}],"description":"Custom courier, cargo and delivery software: dispatch, live rider tracking, bilty and runsheets, proof of delivery and COD settlement.","offers":{"@type":"Offer","priceCurrency":"PKR","price":"300000","description":"Starting build price in Pakistani rupees; the page calculator converts the estimate into the visitor's currency. Final quote depends on scope."}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does a delivery app cost?","acceptedAnswer":{"@type":"Answer","text":"For a courier company with its own riders, our build starts at PKR 300,000 and a full three-app platform is PKR 700,000 or more. The calculator on this page converts the estimate into your own currency."}},{"@type":"Question","name":"We already pay for courier software. Why build our own?","acceptedAnswer":{"@type":"Answer","text":"Only if the rent has started to hurt: per-order fees, rider limits, or COD hisaab you cannot trust. If your current tool is cheap and works, keep it."}},{"@type":"Question","name":"Can customers track parcels?","acceptedAnswer":{"@type":"Answer","text":"Yes. Parcel tracking with live rider location and proof of delivery is built in, under your own brand and CN numbers."}},{"@type":"Question","name":"Who owns the code and data?","acceptedAnswer":{"@type":"Answer","text":"You do. On final payment the source code, repositories, store listings and backend accounts are yours, and payment is made against milestones."}},{"@type":"Question","name":"Do you work outside Pakistan?","acceptedAnswer":{"@type":"Answer","text":"Yes. AppVion Studio, Multan builds for clients worldwide. Prices on this page convert into your currency; your final quote follows a founder call."}}]}]}</script>
+</head><body><div class="wrap">
+<header><div class="pill"><span class="brand"><img src="img/appvion-logo-icon.webp" width="256" height="256" alt="" aria-hidden="true">AppVion Studio</span>
+<nav><a href="/work/">Work</a> <a href="/pricing.html">Pricing</a> <a class="btn" href="#calculator">Calculate my cost</a></nav></div></header>
 
-    <div class="site-shell">
-        <header class="topbar" data-header>
-            <a class="brand" href="/" aria-label="AppVion Studio Home">
-                <span class="brand-mark">
-                    <img class="brand-mark-image" src="/appvion-logo-icon-128.webp" alt="AppVion Studio logo">
-                </span>
-                <span class="brand-text">
-                    <strong>AppVion Studio</strong>
-                    <small>Industries</small>
-                </span>
-            </a>
-            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
-                <span></span>
-                <span></span>
-            </button>
+<nav aria-label="Breadcrumb" class="small"><a href="/">Home</a> › <span aria-current="page">Delivery app development</span></nav>
+<main><div class="hero"><div>
+<div class="eyebrow">Courier · Cargo · Delivery software</div>
+<h1>Custom delivery &amp; courier app development, priced in your own currency.</h1>
+<p class="lede">Courier dispatch software with live rider tracking, proof of delivery and COD settlement — built for companies that deliver with their own riders, in Pakistan and worldwide. In Pakistan that means bilty, runsheet and COD hisaab handled in one system; everywhere else it means leaving per-task subscription pricing behind. <a href="/work/d-delivery/">See the live D. Delivery courier platform</a> or <a href="#calculator">calculate your build cost</a>.</p>
+<div class="price"><span>Build cost from</span><br><b id="heroPrice">PKR 300,000</b>
+<div class="curbar" role="group" aria-label="Show prices in">
+<button data-cur="PKR" aria-pressed="true">PKR ₨</button><button data-cur="USD" aria-pressed="false">USD $</button>
+<button data-cur="GBP" aria-pressed="false">GBP £</button><button data-cur="EUR" aria-pressed="false">EUR €</button>
+<button data-cur="AED" aria-pressed="false">AED</button><button data-cur="SAR" aria-pressed="false">SAR</button></div>
+<p class="small">One page, one price, converted into your currency. Final quote depends on scope — the calculator below shows your estimate.</p></div>
+<div class="cta"><a class="btn wa-btn" href="https://wa.me/923467277143" aria-label="Chat on WhatsApp" title="Chat on WhatsApp"><svg viewBox="0 0 24 24" role="img" aria-label="WhatsApp" focusable="false"><title>WhatsApp</title><path fill="#25D366" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Chat on WhatsApp</span></a><a class="btn ghost" href="#contact">Book a founder call</a></div>
+<p class="small">AppVion Studio, Multan · D. Delivery is live on Google Play</p>
+</div>
+<div class="phones">
+<figure><img src="img/ddelivery-live-tracking.webp" width="540" height="968" fetchpriority="high" decoding="async" alt="Live rider tracking and parcel tracking screen in the D. Delivery courier app"><figcaption>Live rider tracking — where is my rider, answered without a phone call.</figcaption></figure>
+<figure><img src="img/ddelivery-video-proof.webp" width="540" height="1224" loading="lazy" decoding="async" alt="Video proof of delivery screen in the D. Delivery courier app"><figcaption>Video proof of delivery — disputes end with evidence, not arguments.</figcaption></figure>
+</div></div>
 
-            <nav id="site-nav" class="nav-links" aria-label="Primary navigation">
-                <a href="/work/">Work</a>
-                <a href="/#services">Services</a>
-                <a href="/pricing.html">Pricing</a>
-                <a href="/#process">Process</a>
-                <a href="/faq.html">FAQ</a>
-                <a href="/about.html">About</a>
-                <a class="button nav-button" href="/#contact">Book a Call</a>
-            </nav>
-        </header>
+<section id="calculator"><div class="calc"><div>
+<div class="eyebrow">Delivery app development cost calculator</div>
+<h2>What would your own system cost?</h2>
+<p>Enter your riders and orders. We estimate the build, the running cost, and how many months until it pays for itself against what you pay now.</p>
+<label for="currency">Show money in</label>
+<select id="currency"><option value="PKR">Pakistani rupee (PKR)</option><option value="USD">US dollar (USD)</option><option value="GBP">British pound (GBP)</option><option value="EUR">Euro (EUR)</option><option value="AED">UAE dirham (AED)</option><option value="SAR">Saudi riyal (SAR)</option></select>
+<label for="rate">Exchange rate — PKR per 1 unit (editable, estimate only)</label>
+<input id="rate" type="number" min="0.01" step="0.01" value="1">
+<div class="row"><div><label for="riders">Riders / drivers</label><input id="riders" type="number" min="1" value="15"></div>
+<div><label for="orders">Orders per day</label><input id="orders" type="number" min="1" value="300"></div></div>
+<div class="row"><div><label for="days">Working days per month</label><input id="days" type="number" min="1" max="31" value="26"></div>
+<div><label for="monthly">Current software cost / month</label><input id="monthly" type="number" min="0" value="50000"></div></div>
+<label for="perOrder">Plus fee per order / parcel (if any)</label>
+<input id="perOrder" type="number" min="0" step="0.01" value="0">
+<p class="small" style="color:#c9d4e8">Current-cost figures are read in the currency you selected above. Conversion is an estimate, not a live bank rate — change the rate to today's and every figure updates.</p>
+</div>
+<div class="results" aria-live="polite">
+<h3>Your estimate</h3>
+<div class="line"><span>Orders per month</span><b id="rOrders">—</b></div>
+<div class="line"><span>Estimated build cost</span><b id="rBuild">—</b></div>
+<div class="line"><span>Running cost / month (hosting etc., at actuals)</span><b id="rRun">—</b></div>
+<div class="line"><span>You pay now / month</span><b id="rNow">—</b></div>
+<div class="line"><span>Monthly saving after build</span><b id="rSave">—</b></div>
+<div class="line"><span>Break-even</span><b id="rBreak">—</b></div>
+<div class="line"><span>36-month cost: own system</span><b id="rOwn36">—</b></div>
+<div class="line"><span>36-month cost: keep paying rent</span><b id="rRent36">—</b></div>
+<div class="verdict" id="rVerdict"></div>
+</div></div></section>
 
-        <main id="main">
-            <section class="section">
-                <div class="container">
-                    <nav class="eyebrow" aria-label="Breadcrumb">
-                        <a href="/">Home</a> / Delivery apps
-                    </nav>
-                </div>
-                <div class="container section-heading">
-                    <p class="eyebrow">Delivery and courier app development</p>
-                    <h1>Delivery apps where every parcel leaves evidence.</h1>
-                    <p>
-                        Customer booking, rider dispatch, live tracking and cash-on-delivery that reconciles against the platform's own ledger. Built from D. Delivery, our three-app Kotlin Multiplatform courier platform, whose customer app is live on Google Play.
-                    </p>
-                    <div class="case-actions">
-                        <a class="button primary" href="https://play.google.com/store/apps/details?id=com.appvionstudio.ddelivery.customer" target="_blank" rel="noopener noreferrer" data-contact-action="google-play" data-contact-label="Delivery page Google Play">Get D. Delivery on Google Play</a>
-                        <a class="button secondary" href="/work/d-delivery/">Read the D. Delivery case study</a>
-                    </div>
-                </div>
-            </section>
+<section><div class="eyebrow">What it does</div><h2>Dispatch, tracking, proof and cash — one system.</h2>
+<p>Whether you search for courier software price in Pakistan or delivery management software worldwide, the daily problems are the same: which rider has which parcel, did it arrive, and where is the cash?</p>
+<div class="grid">
+<div class="card"><div class="tag">Dispatch</div><h3>Bilty &amp; runsheet, digital</h3><p>Bookings, bilty and CN numbers and rider runsheets generated by the system, not written by hand. Cargo and courier teams assign, reassign and see the whole day at once.</p></div>
+<div class="card"><div class="tag">Rider tracking</div><h3>Live location</h3><p>Parcel tracking for your office and your customer, from pickup to doorstep, with stuck-parcel alerts.</p></div>
+<div class="card"><div class="tag">Proof of delivery</div><h3>Photo, video, signature</h3><p>Timestamped proof of delivery on every drop, so "parcel not received" is settled in seconds.</p></div>
+<div class="card"><div class="tag">COD hisaab</div><h3>Cash settlement</h3><p>COD collected by each rider reconciled against the system's own ledger. Short cash shows the same day, not at month end.</p></div>
+</div>
+<div class="grid" style="margin-top:16px">
+<figure class="card"><img src="img/ddelivery-rider-job-alert.webp" width="540" height="1516" loading="lazy" decoding="async" style="width:100%;border-radius:14px" alt="Rider job alert and dispatch screen in the D. Delivery rider app"><figcaption>Rider job alerts — no phone-call dispatch.</figcaption></figure>
+<figure class="card"><img src="img/ddelivery-signature.webp" width="540" height="1224" loading="lazy" decoding="async" style="width:100%;border-radius:14px" alt="Signature proof of delivery screen in the D. Delivery rider app"><figcaption>Signature on delivery — proof your client can see.</figcaption></figure>
+<figure class="card"><img src="img/ddelivery-delivery-receipt.webp" width="540" height="968" loading="lazy" decoding="async" style="width:100%;border-radius:14px" alt="Digital delivery receipt with CN number in D. Delivery"><figcaption>Digital receipt for every parcel and CN number.</figcaption></figure>
+<figure class="card"><img src="img/ddelivery-order-placed.webp" width="540" height="1224" loading="lazy" decoding="async" style="width:100%;border-radius:14px" alt="Customer order and parcel tracking screen in D. Delivery"><figcaption>Customer ordering and tracking in your own app.</figcaption></figure>
+</div>
+<p style="margin-top:24px">See this exact system working in the <a href="/work/d-delivery/">D. Delivery courier platform case study — live rider tracking, video proof and COD settlement</a>. The same offline-first approach powers our <a href="/field-service-app-development/">field service app development for technician teams</a>, and the shared Android logic is built with <a href="/services/kotlin-multiplatform-development/">Kotlin Multiplatform development</a> and <a href="/services/android-to-kotlin-multiplatform/">Kotlin Multiplatform app development</a>.</p>
+</section>
 
-            <section class="section">
-                <div class="container section-heading">
-                    <p class="eyebrow">The real problem</p>
-                    <h2>Why a courier business needs proof of delivery.</h2>
-                    <p>
-                        Courier disputes are won by whoever has evidence. In D. Delivery the goods were phones, laptops and electronics, where one disputed parcel can cost more than a month of delivery revenue. Bookings ran on WhatsApp, cash was reconciled by hand, and riders were assigned by whoever answered first.
-                    </p>
-                </div>
-                <div class="container choice-grid">
-                    <article class="choice-card reveal in-view">
-                        <h3>No record of condition</h3>
-                        <p>Nobody could prove what state a device was in at pickup.</p>
-                    </article>
-                    <article class="choice-card reveal in-view">
-                        <h3>Cash that never matched</h3>
-                        <p>Cash on delivery was reconciled by hand at the end of the day.</p>
-                    </article>
-                    <article class="choice-card reveal in-view">
-                        <h3>Dispatch by phone</h3>
-                        <p>The first rider to answer got the job, not the nearest one.</p>
-                    </article>
-                    <article class="choice-card reveal in-view">
-                        <h3>Customers calling for status</h3>
-                        <p>There was nothing for them to look at.</p>
-                    </article>
-                </div>
-            </section>
+<section><div class="eyebrow">Scope &amp; price</div><h2>What each level includes.</h2>
+<p>Prices are set in Pakistani rupees and converted above into your currency. International engagements are quoted after a founder call, because support hours and scope differ — the calculator gives you the honest starting estimate either way.</p>
+<table><tr><th>Level</th><th>Build</th><th>Included</th><th>Not included</th><th>Running cost</th></tr>
+<tr><td><b>Starter</b><br>up to ~10 riders</td><td class="conv" data-pkr="300000">PKR 300,000</td><td>Rider app, dispatch board, live tracking, photo proof, COD ledger</td><td>Customer app, client portal, integrations</td><td>Hosting at actuals, est. PKR 5,000/mo</td></tr>
+<tr><td><b>Growth</b><br>up to ~30 riders</td><td class="conv" data-pkr="500000">PKR 500,000</td><td>Everything in Starter + customer app, video proof, runsheets, reports</td><td>Multi-branch, custom integrations</td><td>Hosting at actuals, est. PKR 5,000–10,000/mo</td></tr>
+<tr><td><b>Full platform</b><br>30+ riders / multi-branch</td><td class="conv" data-pkr="700000" data-suffix="+">PKR 700,000+</td><td>Everything in Growth + client portal, invoicing, branch controls, integrations</td><td>Hardware, third-party licences</td><td>Hosting at actuals, quoted</td></tr></table>
+</section>
 
-            <section class="section">
-                <div class="container section-heading">
-                    <p class="eyebrow">What we build</p>
-                    <h2>Delivery app features: customer, rider and admin apps.</h2>
-                </div>
-                <div class="container choice-grid">
-                    <article class="choice-card reveal in-view">
-                        <h3>Customer app</h3>
-                        <p>Booking with address search, insurance based on declared value, live tracking with a traffic-aware ETA, receipt and rating.</p>
-                    </article>
-                    <article class="choice-card reveal in-view">
-                        <h3>Rider app</h3>
-                        <p>Job alerts, guided pickup and drop-off, dual video proof, recipient e-signature, wallet and earnings, offline-first sync.</p>
-                    </article>
-                    <article class="choice-card reveal in-view">
-                        <h3>Admin control tower</h3>
-                        <p>Manual dispatch, rider approval and documents, pricing, dispute flags and end-of-day cash settlement against the ledger.</p>
-                    </article>
-                    <article class="choice-card reveal in-view">
-                        <h3>Expanding-radius dispatch</h3>
-                        <p>New orders search a small radius first and widen step by step until a rider accepts, with the admin alerted if nobody does.</p>
-                    </article>
-                    <article class="choice-card reveal in-view">
-                        <h3>Evidence pipeline</h3>
-                        <p>Videos and signatures are compressed on the phone and stored per order; uploads queue in the background on weak signal.</p>
-                    </article>
-                    <article class="choice-card reveal in-view">
-                        <h3>Money on the record</h3>
-                        <p>Cash on delivery is settled against the platform's own ledger, not the rider's word.</p>
-                    </article>
-                </div>
-            </section>
+<section><div class="eyebrow">Honest comparison</div><h2>Ready software or your own app?</h2>
+<div class="grid2">
+<div class="card"><h3>When ready software wins</h3><p>If you sell online and TCS, Leopards or another courier delivers for you, buy the seller tool. At around PKR 2,500 a month it beats a custom build on cash every time, and we will tell you so rather than sell you an app. It is live today, with a free trial and no developer risk.</p></div>
+<div class="card"><h3>When your own app wins</h3><p>If your own riders deliver, seller tools do not do your job. The ready-made own-rider equivalent costs about PKR 35,000–75,000 a month in Pakistan, and per-task pricing abroad grows with every order. Against PKR 35,000 a month, a PKR 500,000 build breaks even in about 17 months — and then the system, the data and the code are yours.</p></div>
+</div></section>
 
-            <section class="section">
-                <div class="container section-heading">
-                    <p class="eyebrow">Built before</p>
-                    <h2>The delivery app we shipped.</h2>
-                </div>
-                <div class="container case-grid">
-                    <article class="case-card reveal in-view">
-                        <div>
-                            <span class="case-kicker">Logistics platform</span>
-                            <h3>D. Delivery</h3>
-                            <p>Three apps from one Kotlin Multiplatform codebase, built around verifiable proof of delivery.</p>
-                        </div>
-                        <a href="/work/d-delivery/">Read the case study</a>
-                    </article>
-                    <article class="case-card reveal in-view">
-                        <div>
-                            <span class="case-kicker">Google Play</span>
-                            <h3>D. on Google Play</h3>
-                            <p>Install the customer app and try the booking flow yourself.</p>
-                        </div>
-                        <a href="https://play.google.com/store/apps/details?id=com.appvionstudio.ddelivery.customer" target="_blank" rel="noopener noreferrer">Open Google Play</a>
-                    </article>
-                    <article class="case-card reveal in-view">
-                        <div>
-                            <span class="case-kicker">Kotlin Multiplatform</span>
-                            <h3>Why one codebase</h3>
-                            <p>How sharing the rules keeps pricing and order states identical across the apps.</p>
-                        </div>
-                        <a href="/services/kotlin-multiplatform-development/">See the service</a>
-                    </article>
-                </div>
-            </section>
+<section class="faq"><div class="eyebrow">Questions</div><h2>Asked by courier and cargo owners.</h2>
+<details><summary>App banwane ki price kya hai? What does a delivery app cost?</summary><p>For a courier company with its own riders, our build starts at PKR 300,000 and a full three-app platform is PKR 700,000 or more. Use the calculator above to see it in your own currency and against what you pay now.</p></details>
+<details><summary>We already pay for courier software. Why build our own?</summary><p>Only if the rent has started to hurt: per-order fees, rider limits, or COD hisaab you cannot trust. If your current tool is cheap and works, keep it — the calculator will say so.</p></details>
+<details><summary>Is this an Onfleet alternative?</summary><p>It is the alternative to renting dispatch by the task. You own the system, the data and the code, with proof of delivery, client portal and invoicing in one place, instead of a monthly bill that grows with your orders.</p></details>
+<details><summary>Can customers track parcels?</summary><p>Yes. Parcel tracking with live rider location and proof of delivery is built in, under your own brand and CN numbers.</p></details>
+<details><summary>Who owns the code and data?</summary><p>You do. On final payment the source code, repositories, store listings and backend accounts are yours, and payment is made against milestones.</p></details>
+<details><summary>Do you work outside Pakistan?</summary><p>Yes. AppVion Studio, Multan builds for clients worldwide, with a full working-day overlap with the UK and Gulf and mornings with the eastern US. Prices on this page convert into your currency; your final quote follows a founder call.</p></details>
+<details><summary>پاکستان میں کورئیر اور ڈیلیوری مینجمنٹ سافٹ ویئر کی قیمت کیا ہے؟</summary><p>اپنے رائیڈرز والی کورئیر کمپنی کے لیے کسٹم سسٹم PKR 300,000 سے شروع ہوتا ہے۔ اوپر والا کیلکولیٹر آپ کی قیمت آپ کی اپنی کرنسی میں دکھاتا ہے۔</p></details>
+</section>
 
-            <section class="section">
-                <div class="container section-heading">
-                    <p class="eyebrow">Engagements</p>
-                    <h2>How much it costs to build a delivery app.</h2>
-                    <p>
-                        Published prices; the full breakdown is on the <a href="/pricing.html">pricing page</a>.
-                    </p>
-                </div>
-                <div class="container choice-grid">
-                    <article class="choice-card reveal in-view">
-                        <h3>Product Clarity Sprint: from $1,500</h3>
-                        <p>One to two weeks. The workflow map, feature priorities, technical direction and a fixed quote for the build. You own the output whether or not we build it.</p>
-                    </article>
-                    <article class="choice-card reveal in-view">
-                        <h3>First release: $12,000 to $18,000</h3>
-                        <p>8 to 12 weeks for a focused feature set, paid against milestones.</p>
-                    </article>
-                    <article class="choice-card reveal in-view">
-                        <h3>Operational platform: $20,000 to $35,000</h3>
-                        <p>12 to 16 weeks for multi-role systems with dispatch, approvals, live tracking or payments, shipped in focused releases.</p>
-                    </article>
-                    <article class="choice-card reveal in-view">
-                        <h3>You own the code</h3>
-                        <p>On final payment you own the source code, repositories, store listings and backend accounts. No lock-in.</p>
-                    </article>
-                </div>
-            </section>
+<section id="contact"><div class="switch"><div><h2 style="color:#fff">Talk to the founder.</h2>
+<p>WhatsApp for a quick answer in Pakistan, or book a founder call from anywhere in the world. <!-- PUBLISH: link WhatsApp button to the site's existing WhatsApp number and the call button to the existing contact/booking route. No number is invented in this preview. --></p></div>
+<div class="cta"><a class="btn wa-btn" href="https://wa.me/923467277143" aria-label="Chat on WhatsApp" title="Chat on WhatsApp"><svg viewBox="0 0 24 24" role="img" aria-label="WhatsApp" focusable="false"><title>WhatsApp</title><path fill="#25D366" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Chat on WhatsApp</span></a><a class="btn" href="#contact">Book a founder call</a></div></div></section>
 
-            <section class="section faq-section">
-                <div class="container section-heading">
-                    <p class="eyebrow">FAQ</p>
-                    <h2>Delivery app development questions.</h2>
-                </div>
-                <div class="container faq-list">
-                    <details class="faq-item reveal in-view" open>
-                        <summary>Do you build the rider app and the admin panel too?</summary>
-                        <p>Yes. A delivery business needs three products: a customer booking app, a rider job app and an admin control tower. In D. Delivery all three share one Kotlin codebase and one database.</p>
-                    </details>
-                    <details class="faq-item reveal in-view">
-                        <summary>How does proof of delivery work?</summary>
-                        <p>The rider records a video at pickup and at drop-off, and the recipient signs on the phone. The evidence is compressed on the device and stored under the order, so it holds up in a dispute.</p>
-                    </details>
-                    <details class="faq-item reveal in-view">
-                        <summary>Can riders keep working on a weak signal?</summary>
-                        <p>Yes. Uploads are queued by a background worker, so a rider is never blocked from finishing a job by the network.</p>
-                    </details>
-                    <details class="faq-item reveal in-view">
-                        <summary>How much does it cost to build a delivery app?</summary>
-                        <p>A multi-app delivery platform sits in the $20,000 to $35,000 range over 12 to 16 weeks. A focused first release is $12,000 to $18,000. Most projects start with a $1,500 Clarity Sprint that ends in a fixed quote.</p>
-                    </details>
-                    <details class="faq-item reveal in-view">
-                        <summary>How do I start my own delivery app?</summary>
-                        <p>Start with the workflow, not the screens: who books, how riders are dispatched and paid, how cash is settled and what evidence settles a dispute. A Product Clarity Sprint, from $1,500 over one to two weeks, turns that into a workflow map and a fixed quote; a focused first release then takes 8 to 12 weeks.</p>
-                    </details>
-                </div>
-            </section>
-
-            <section id="contact" class="section cta-section">
-                <div class="container cta-copy">
-                    <p class="eyebrow">Start the conversation</p>
-                    <h2>Running deliveries on WhatsApp and a ledger?</h2>
-                    <p>
-                        Fifteen minutes is enough to map the booking, dispatch and proof flow your business needs.
-                    </p>
-                    <div class="case-actions">
-                        <a class="button primary" href="https://calendly.com/ayyaz-appvionstudio/30min" target="_blank" rel="noopener noreferrer" data-contact-action="strategy-call" data-contact-label="Delivery apps">Book a free 15-min call</a>
-                        <a class="button secondary" href="https://wa.me/923467277143" target="_blank" rel="noreferrer" data-contact-action="whatsapp" data-contact-label="Delivery apps WhatsApp">WhatsApp us</a>
-                    </div>
-                </div>
-            </section>
-        </main>
-
-        <footer class="footer">
-            <div class="container footer-grid">
-                <div>
-                    <a class="brand footer-brand" href="/" aria-label="AppVion Studio Home">
-                        <span class="brand-mark">
-                            <img class="brand-mark-image" src="/appvion-logo-icon-128.webp" alt="AppVion Studio logo">
-                        </span>
-                        <span class="brand-text">
-                            <strong>AppVion Studio</strong>
-                            <small>Mobile app development studio</small>
-                        </span>
-                    </a>
-                    <p>Android Native and Kotlin Multiplatform products, built in Multan and delivered worldwide.</p>
-                </div>
-                <nav class="footer-links" aria-label="Footer navigation">
-                    <a href="/work/">Work</a>
-                    <a href="/pricing.html">Pricing</a>
-                    <a href="/android-app-development.html">Android Development</a>
-                    <a href="/services/kotlin-multiplatform-development/">Kotlin Multiplatform</a>
-                    <a href="/field-service-app-development/">Field Service Apps</a>
-                    <a href="/delivery-app-development/">Delivery Apps</a>
-                    <a href="/insights/">Insights</a>
-                    <a href="/faq.html">FAQ</a>
-                    <a href="/about.html">About</a>
-                    <a href="/outsource-app-development-pakistan/">Outsourcing to Pakistan</a>
-                    <a href="/staff-attendance-app/">Staff attendance app</a>
-                    <a href="/housing-society-complaint-app/">Housing society app</a>
-                    <a href="/mobile-app-development-pakistan/">App Development in Pakistan</a>
-                    <a href="/mobile-app-development-multan/">App Development in Multan</a>
-                    <a href="/mobile-app-development-lahore/">App Development in Lahore</a>
-                    <a href="/mobile-app-development-islamabad/">App Development in Islamabad &amp; Rawalpindi</a>
-                    <a href="/mobile-app-development-karachi/">App Development in Karachi</a>
-                    <a href="/mobile-app-development-faisalabad/">App Development in Faisalabad</a>
-                    <a href="/business-automation-pakistan/">Business Automation</a>
-                    <a href="/#contact">Contact</a>
-                    <a href="https://www.linkedin.com/company/112235810/" target="_blank" rel="noreferrer">LinkedIn</a>
-                    <a href="https://www.facebook.com/appvionstudio" target="_blank" rel="noreferrer">Facebook</a>
-                    <a href="/privacy.html">Privacy</a>
-                    <a href="/terms.html">Terms</a>
-                </nav>
-            </div>
-            <div class="container footer-bottom">
-                <span>AppVion Studio &copy; <span id="year"></span></span>
-                <span>Multan, Pakistan &middot; Working worldwide</span>
-            </div>
-        </footer>
-    </div>
-
-    <a class="sticky-mobile-cta" href="https://wa.me/923467277143" target="_blank" rel="noreferrer" aria-label="Start a project on WhatsApp" data-contact-action="whatsapp" data-contact-label="Sticky WhatsApp">
-        <span>WhatsApp</span>
-        <strong>Start Project</strong>
-    </a>
-
-    <script>
-        document.getElementById("year").textContent = new Date().getFullYear();
-    </script>
-    <script src="/nav.js" defer></script>
-</body>
-</html>
+</main>
+<footer>AppVion Studio, Multan, Pakistan · Delivery app development · Courier software · Cargo &amp; rider tracking<br>
+Preview only — not published. Existing page: /delivery-app-development/</footer>
+</div>
+<script>
+const RATES={PKR:1,USD:280,GBP:355,EUR:300,AED:76,SAR:75};
+const SYM={PKR:'PKR ',USD:'$',GBP:'£',EUR:'€',AED:'AED ',SAR:'SAR '};
+let cur='PKR';
+const $=id=>document.getElementById(id);
+function fmt(pkr){const v=pkr/parseFloat($('rate').value||1);return SYM[cur]+Math.round(v).toLocaleString('en-US');}
+function calc(){
+  const riders=+$('riders').value||0, orders=+$('orders').value||0, days=+$('days').value||26;
+  const rate=parseFloat($('rate').value||1);
+  const monthlyNow=((+$('monthly').value||0)+(+$('perOrder').value||0)*orders*days)*rate; // to PKR
+  const build=riders<=10?300000:riders<=30?500000:700000;
+  const run=riders<=30?5000:10000;
+  const save=monthlyNow-run;
+  $('heroPrice').textContent=fmt(300000);
+  document.querySelectorAll('.conv').forEach(el=>{el.textContent=fmt(+el.dataset.pkr)+(el.dataset.suffix||'');});
+  $('rOrders').textContent=(orders*days).toLocaleString('en-US');
+  $('rBuild').textContent=fmt(build)+(riders>30?' +':'');
+  $('rRun').textContent=fmt(run);
+  $('rNow').textContent=fmt(monthlyNow);
+  $('rSave').textContent=save>0?fmt(save):'—';
+  $('rBreak').textContent=save>0?Math.ceil(build/save)+' months':'never on cash alone';
+  $('rOwn36').textContent=fmt(build+run*36);
+  $('rRent36').textContent=fmt(monthlyNow*36);
+  $('rVerdict').textContent=save<=0
+    ? 'Honest answer: at this cost, ready software wins on cash. Build your own only if control, COD proof or your own brand matters more than the saving.'
+    : 'Your own system pays for itself in about '+Math.ceil(build/save)+' months, then saves about '+fmt(save)+' every month — and the code and data are yours.';
+}
+function setCur(c){const oldRate=parseFloat($('rate').value||1),newRate=RATES[c];
+  if(c!==cur&&oldRate>0){['monthly','perOrder'].forEach(id=>{const v=parseFloat($(id).value||0);$(id).value=id==='monthly'?Math.round(v*oldRate/newRate):+(v*oldRate/newRate).toFixed(2);});}
+  cur=c;$('currency').value=c;$('rate').value=newRate;
+  document.querySelectorAll('.curbar button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cur===c));calc();}
+document.querySelectorAll('.curbar button').forEach(b=>b.onclick=()=>setCur(b.dataset.cur));
+$('currency').onchange=e=>setCur(e.target.value);
+['rate','riders','orders','days','monthly','perOrder'].forEach(id=>$(id).addEventListener('input',calc));
+calc();
+</script></body></html>
