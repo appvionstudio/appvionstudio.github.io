@@ -106,7 +106,8 @@
             "@type": "Answer",
             "text": "It depends on how cleanly the app is layered today, which is exactly what the Clarity Sprint (from $1,500, one to two weeks) establishes. You get a fixed quote and timeline before any build starts; full builds run $12,000 to $35,000."
           }
-        }
+        },
+        {"@type":"Question","name":"Can we pause the migration halfway?","acceptedAnswer":{"@type":"Answer","text":"Yes, and that is the point of doing it in steps. At every stage the Android app keeps shipping from the same codebase, with more of its core shared than before. If priorities change, you pause with a working Android app and shared logic already in place \u2014 not with a half-finished rewrite nobody can release."}}
       ]
     }
     </script>
@@ -245,9 +246,24 @@
 
             <section class="section">
                 <div class="container section-heading">
+                    <p class="eyebrow">Honest comparison</p>
+                    <h2>When migrating is the wrong move.</h2>
+                    <p>Migration earns its cost only in some situations. Staying Android-only, or rebuilding, is sometimes the better answer — and we will tell you which one you are in before quoting.</p>
+                </div>
+                <div class="container choice-grid">
+                    <article class="choice-card reveal in-view"><h3>Your users are all on Android</h3><p>If crews, riders or customers use Android phones and no client is asking for iOS, a migration buys you nothing today. Spend the money on the workflow instead.</p></article>
+                    <article class="choice-card reveal in-view"><h3>The app is mostly interface</h3><p>Kotlin Multiplatform shares business rules and data, not screens. A simple app with little logic saves little by sharing it.</p></article>
+                    <article class="choice-card reveal in-view"><h3>The codebase needs replacing anyway</h3><p>If the Android app is tangled, untested and due a rewrite, migrating it preserves the problems. A clean rebuild — native or KMP — can be cheaper over two years.</p></article>
+                    <article class="choice-card reveal in-view"><h3>When it does pay</h3><p>Real business rules, offline data or payments, an iOS audience you can name, and an Android app that must keep shipping while iOS is built. That is the case <a href="/work/d-delivery/">D. Delivery</a> was built for.</p></article>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="container section-heading">
                     <p class="eyebrow">Proof</p>
                     <h2>Kotlin Multiplatform apps we have shipped.</h2>
                 </div>
+                <div class="container case-grid"><figure class="case-card reveal in-view"><img src="/assets/screens/ddelivery-live-tracking.webp" width="540" height="968" loading="lazy" decoding="async" alt="D. Delivery app built on a shared Kotlin core: live rider tracking with ETA and pickup proof video"></figure></div>
                 <div class="container case-grid">
                     <article class="case-card reveal in-view">
                         <div>
@@ -261,7 +277,7 @@
                         <div>
                             <span class="case-kicker">Field service</span>
                             <h3>PropFix</h3>
-                            <p>Property maintenance across managers, contractors and tenants, with business rules written once for Android and iOS.</p>
+                            <p>Property maintenance across managers, contractors and tenants, with business rules written once in shared Kotlin; the Android app is live on Google Play, and the shared core is what an iOS app would be built on.</p>
                         </div>
                         <a href="/work/profix/">Read the case study</a>
                     </article>
@@ -330,6 +346,7 @@
                         <summary>How long does it take and what does it cost?</summary>
                         <p>It depends on how cleanly the app is layered today, which is exactly what the Clarity Sprint (from $1,500, one to two weeks) establishes. You get a fixed quote and timeline before any build starts; full builds run $12,000 to $35,000.</p>
                     </details>
+                    <details class="faq-item reveal in-view"><summary>Can we pause the migration halfway?</summary><p>Yes, and that is the point of doing it in steps. At every stage the Android app keeps shipping from the same codebase, with more of its core shared than before. If priorities change, you pause with a working Android app and shared logic already in place — not with a half-finished rewrite nobody can release.</p></details>
                 </div>
             </section>
 
