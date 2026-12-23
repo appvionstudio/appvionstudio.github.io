@@ -115,7 +115,8 @@
             "@type": "Answer",
             "text": "When you only need one platform and have no near-term plan for the second, KMP adds structure you are not yet using. It is also a poor fit for products that are mostly interface with very little business logic, since there is little worth sharing. In both cases we will tell you to build native for one platform instead."
           }
-        }
+        },
+        {"@type":"Question","name":"What does shared code not save?","acceptedAnswer":{"@type":"Answer","text":"It does not halve the bill. The interface is still built natively for each platform, and store review, device testing and platform features (maps, camera, notifications) are paid per platform. On our builds, adding iOS through Kotlin Multiplatform typically adds 35 to 55 percent rather than doubling the cost. If you only ever need Android, native Android alone is cheaper and we will recommend that instead."}}
       ]
     }
     </script>
@@ -286,6 +287,7 @@
                         code.
                     </p>
                 </div>
+                <div class="container case-grid"><figure class="case-card reveal in-view"><img src="/assets/screens/ddelivery-live-tracking.webp" width="540" height="968" loading="lazy" decoding="async" alt="D. Delivery Kotlin Multiplatform app: live rider tracking with ETA and pickup proof video"></figure><article class="case-card reveal in-view"><div><span class="case-kicker">Worked example</span><h3>What is shared in D. Delivery, and what stays native</h3><p>Shared once in Kotlin: order and job rules, cash-on-delivery reconciliation, offline sync, and the data layer behind the customer, rider and admin apps. Kept native per platform: the interface, maps, camera proof capture, barcode scanning and notifications. That split is why a rule change — say, how a rider's cash is settled — is written and tested once, while each app still feels like it belongs on its phone.</p></div><a href="/work/d-delivery/">See the D. Delivery case study</a></article></div>
                 <div class="container case-grid">
                     <article class="case-card reveal in-view">
                         <div>
@@ -407,6 +409,7 @@
                         <summary>When is KMP the wrong choice?</summary>
                         <p>When you only need one platform and have no near-term plan for the second, KMP adds structure you are not yet using. It is also a poor fit for products that are mostly interface with very little business logic, since there is little worth sharing. In both cases we will tell you to build native for one platform instead.</p>
                     </details>
+                    <details class="faq-item reveal in-view"><summary>What does shared code not save?</summary><p>It does not halve the bill. The interface is still built natively for each platform, and store review, device testing and platform features (maps, camera, notifications) are paid per platform. On our builds, adding iOS through Kotlin Multiplatform typically adds 35 to 55 percent rather than doubling the cost. If you only ever need Android, native Android alone is cheaper and we will recommend that instead.</p></details>
                 </div>
             </section>
 
