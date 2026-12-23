@@ -30,16 +30,16 @@ AppVion Studio is small and deliberately so. The founder, Ayyaz Sajjad, works di
 - **Care & iteration retainer** — from $900 per month.
 - **Blended rate reference** — $45–65 per hour.
 
-Prices are in USD and are starting ranges, not quotes. Full breakdown: https://appvionstudio.com/pricing.html
+Prices above are in USD, for clients outside Pakistan, and are starting ranges, not quotes. Businesses in Pakistan are priced separately in rupees: most business apps cost PKR 3 to 7 lakh (PKR 300,000 to 700,000), one fixed price agreed after a free 15-minute call, with larger systems such as a full courier platform quoted after scoping. The pricing page carries both tracks, and the delivery page has a calculator that converts the build cost into the visitor's own currency: https://appvionstudio.com/delivery-app-development/#calculator Full breakdown: https://appvionstudio.com/pricing.html
 
 ## Case studies
 
 Each covers the problem, the engineering decisions that made the product trustworthy, and what it changed for the business. Technical claims come from the projects' own repository documentation; performance figures are measured engineering results.
 
-- [SnowGrid](https://appvionstudio.com/work/snowgrid/): Multi-tenant snow-removal operations, live on Google Play (https://play.google.com/store/apps/details?id=com.snowgrid.app). 46 production migrations. Job prices recomputed server-side, money splits computed by database trigger, plan limits enforced as BEFORE INSERT triggers, cross-tenant admin access gated behind TOTP.
+- [SnowGrid](https://appvionstudio.com/work/snowgrid/): Snow removal dispatch and proof-of-service software for snow and lawn-care companies, live on Google Play (https://play.google.com/store/apps/details?id=com.snowgrid.app). Companies collect payment themselves and SnowGrid records it in a ledger; there is no in-app checkout in the live app. The page carries a build-cost calculator with currency conversion. 46 production migrations; job prices recomputed server-side, money splits computed by database trigger, plan limits enforced as BEFORE INSERT triggers, cross-tenant admin access gated behind TOTP.
 - [D. Delivery](https://appvionstudio.com/work/d-delivery/): Kotlin Multiplatform logistics platform; the customer app is live on Google Play (https://play.google.com/store/apps/details?id=com.appvionstudio.ddelivery.customer). Two mandatory videos per parcel, pickup and drop-off, which are the evidence behind a parcel insurance product. Customer app, rider app, web control tower.
 - [GMassPulse](https://appvionstudio.com/work/gmasspulse/): Mobile email outreach platform. Google OAuth, Drive lead import, personalised campaign composition, automated follow-ups, and real-time open tracking.
-- [PropFix](https://appvionstudio.com/work/profix/): Kotlin Multiplatform property management across four roles, live on Google Play (https://play.google.com/store/apps/details?id=com.appvionstudio.propfix). Plan limits enforced in Postgres, invite-gated contractor and tenant access, 56-case test plan.
+- [PropFix](https://appvionstudio.com/work/profix/): Housing society and property maintenance complaint app for residents, the society office and contractors; the Android app is live on Google Play (https://play.google.com/store/apps/details?id=com.appvionstudio.propfix). The iOS code is written from the shared codebase but has never run on a real iPhone, so PropFix is not an iOS app in production today. It deliberately does not collect maintenance dues. The page carries a build-cost calculator with currency conversion (PKR base). Plan limits enforced in Postgres, invite-gated contractor and resident access, 56-case test plan.
 - [WUM Connect](https://appvionstudio.com/work/wum-connect/): Offline-first university communication. Measured: 18% better p95 frame time, 320ms faster cold start, ~99% sync success on low connectivity.
 - [Attendance Suite](https://appvionstudio.com/work/attendance-management/): Institutional attendance at scale. Paging 3 for four-thousand-row rosters, conflict-safe writes, ~99% sync success.
 - [VU Sports Society](https://appvionstudio.com/work/sports-society-events/): Campus events and role management. Event publish flow 35% faster, automatic capacity locking, FCM reminders.
@@ -47,12 +47,12 @@ Each covers the problem, the engineering decisions that made the product trustwo
 ## Pages
 
 - [Home](https://appvionstudio.com/): Studio overview, interactive product prototypes, services, process, and contact.
-- [Pricing](https://appvionstudio.com/pricing.html): What a mobile app costs in 2026, AppVion Studio's engagement bands, and how offshore pricing compares to US and European agencies.
+- [Pricing](https://appvionstudio.com/pricing.html): What a mobile app costs in 2026, AppVion Studio's engagement bands in USD for clients outside Pakistan and the separate PKR 3 to 7 lakh track for businesses in Pakistan, how offshore pricing compares to US and European agencies, and a link to the build-cost calculator.
 - [Android app development](https://appvionstudio.com/android-app-development.html): Native Android engineering with Kotlin and Jetpack Compose — approach, architecture, and what native buys you over cross-platform.
 - [Kotlin Multiplatform development](https://appvionstudio.com/services/kotlin-multiplatform-development/): What KMP is, what it shares and what stays native, and how it compares to Flutter and React Native.
 - [Case studies](https://appvionstudio.com/work/): Seven products covered in depth, with the interactive prototype embedded in each.
 - [Work](https://appvionstudio.com/work/): Seven products with a screen-by-screen description of what each one does.
-- [FAQ](https://appvionstudio.com/faq.html): Detailed answers on cost, timelines, ownership, process, technology, and working with an offshore studio.
+- [FAQ](https://appvionstudio.com/faq.html): 31 detailed answers on cost (including courier app cost in Pakistan), timelines, ownership, process, technology, working with no mobile signal, WhatsApp versus an app, and working with an offshore studio.
 - [About](https://appvionstudio.com/about.html): Entity facts, team, capabilities, contact routes, and how to verify the studio.
 - [Insights](https://appvionstudio.com/insights/): Practical writing on framework choices, real costs, and what breaks in production.
 - [Move an Android app to Kotlin Multiplatform](https://appvionstudio.com/services/android-to-kotlin-multiplatform/): Adding iOS to an existing Kotlin Android app without a rewrite: shared core first, Android keeps shipping.
@@ -90,9 +90,9 @@ Each covers the problem, the engineering decisions that made the product trustwo
 
 ## Products in the portfolio
 
-- **SnowGrid** — Enterprise snow-removal operations platform. Live dispatch map, fleet intelligence, dynamic pricing engine, a payment ledger, and separate property-owner and driver portals.
+- **SnowGrid** — Snow-removal operations platform, live on Google Play. Live dispatch map, fleet intelligence, dynamic pricing engine, and a payment ledger: companies collect payment directly and SnowGrid records it, with no in-app checkout. Separate property-owner, snow company and contractor roles.
 - **GMassPulse** — Cold-email outreach infrastructure on Android. Lead import from Google Sheets, campaign editor, timezone-aware auto follow-ups, and a deliverability throttling engine.
-- **PropFix** — Kotlin Multiplatform field-service command layer. Dispatch, job detail, photo proof of work, and remote manager approval in one loop.
+- **PropFix** — Housing society and property maintenance complaint app for residents, the society office and contractors. Android is live on Google Play; the iOS build has never run on a real iPhone and is not in production. Complaints, assignment, photo proof of work and office approval in one loop; it does not collect maintenance dues.
 - **WUM Connect** — Role-aware university communication app. Firebase backend, real-time announcements, offline-first sync across student, faculty, and admin roles.
 - **Attendance Suite** — Data-heavy Android attendance system using Paging 3 to browse thousands of records smoothly, with reporting and exceptions surfaced first.
 - **D. Delivery** — Kotlin Multiplatform delivery and logistics platform. Customer app, rider app, and a web control tower. Every parcel is recorded on video at pickup and drop-off, backing a parcel insurance product. Cash on delivery, rider wallet, expanding-radius dispatch, routed distance pricing.
