@@ -108,7 +108,15 @@
           }
         },
         {"@type":"Question","name":"Can we pause the migration halfway?","acceptedAnswer":{"@type":"Answer","text":"Yes, and that is the point of doing it in steps. At every stage the Android app keeps shipping from the same codebase, with more of its core shared than before. If priorities change, you pause with a working Android app and shared logic already in place \u2014 not with a half-finished rewrite nobody can release."}}
-      ]
+      ,
+            {
+                  "@type": "Question",
+                  "name": "How do we know if our existing Android app is ready to move to Kotlin Multiplatform?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "If the app is written in Kotlin and its business rules and data layer sit outside Activities and Fragments, most of that core can usually move into a shared module step by step. If rules live inside screens, those pieces are untangled first, inside the plan. A Product Clarity Sprint, from $1,500 over one to two weeks, maps the layers and ends in a fixed quote before any build starts. Businesses in Pakistan are priced separately in rupees, where most business apps land at PKR 3 to 7 lakh as one fixed price."
+                  }
+            }]
     }
     </script>
     <script type="application/ld+json">
@@ -374,6 +382,7 @@ figure.shot,figure.shot.card,figure.case-card.shot{padding:0!important;margin:0 
                         <p>It depends on how cleanly the app is layered today, which is exactly what the Clarity Sprint (from $1,500, one to two weeks) establishes. You get a fixed quote and timeline before any build starts; full builds run $12,000 to $35,000.</p>
                     </details>
                     <details class="faq-item reveal in-view"><summary>Can we pause the migration halfway?</summary><p>Yes, and that is the point of doing it in steps. At every stage the Android app keeps shipping from the same codebase, with more of its core shared than before. If priorities change, you pause with a working Android app and shared logic already in place — not with a half-finished rewrite nobody can release.</p></details>
+                    <details class="faq-item reveal in-view"><summary>How do we know if our existing Android app is ready to move to Kotlin Multiplatform?</summary><p>If the app is written in Kotlin and its business rules and data layer sit outside Activities and Fragments, most of that core can usually move into a shared module step by step. If rules live inside screens, those pieces are untangled first, inside the plan. A Product Clarity Sprint, from $1,500 over one to two weeks, maps the layers and ends in a fixed quote before any build starts. Businesses in Pakistan are priced separately in rupees, where most business apps land at PKR 3 to 7 lakh as one fixed price.</p></details>
                 </div>
             </section>
 

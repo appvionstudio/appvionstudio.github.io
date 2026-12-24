@@ -117,7 +117,15 @@
           }
         },
         {"@type":"Question","name":"What does shared code not save?","acceptedAnswer":{"@type":"Answer","text":"It does not halve the bill. The interface is still built natively for each platform, and store review, device testing and platform features (maps, camera, notifications) are paid per platform. On our builds, adding iOS through Kotlin Multiplatform typically adds 35 to 55 percent rather than doubling the cost. If you only ever need Android, native Android alone is cheaper and we will recommend that instead."}}
-      ]
+      ,
+            {
+                  "@type": "Question",
+                  "name": "Can Kotlin Multiplatform work offline for field teams who lose signal on site?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. The shared Kotlin module holds local storage, sync rules and business logic once, while camera, location and notifications stay native on each platform. Work recorded without signal syncs when the connection returns, and the app shows its own sync status. D. Delivery uses that split for rider jobs and cash settlement, and PropFix uses it for contractor proof of repair. PropFix is live on Android, and its iOS code has not yet run on a real iPhone."
+                  }
+            }]
     }
     </script>
     <script type="application/ld+json">
@@ -436,6 +444,7 @@ figure.shot,figure.shot.card,figure.case-card.shot{padding:0!important;margin:0 
                         <p>When you only need one platform and have no near-term plan for the second, KMP adds structure you are not yet using. It is also a poor fit for products that are mostly interface with very little business logic, since there is little worth sharing. In both cases we will tell you to build native for one platform instead.</p>
                     </details>
                     <details class="faq-item reveal in-view"><summary>What does shared code not save?</summary><p>It does not halve the bill. The interface is still built natively for each platform, and store review, device testing and platform features (maps, camera, notifications) are paid per platform. On our builds, adding iOS through Kotlin Multiplatform typically adds 35 to 55 percent rather than doubling the cost. If you only ever need Android, native Android alone is cheaper and we will recommend that instead.</p></details>
+                    <details class="faq-item reveal in-view"><summary>Can Kotlin Multiplatform work offline for field teams who lose signal on site?</summary><p>Yes. The shared Kotlin module holds local storage, sync rules and business logic once, while camera, location and notifications stay native on each platform. Work recorded without signal syncs when the connection returns, and the app shows its own sync status. D. Delivery uses that split for rider jobs and cash settlement, and PropFix uses it for contractor proof of repair. PropFix is live on Android, and its iOS code has not yet run on a real iPhone.</p></details>
                 </div>
             </section>
 
