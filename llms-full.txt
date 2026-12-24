@@ -2739,6 +2739,8 @@ Monthly saving after build —
 Break-even —
 36-month cost: own system —
 36-month cost: keep paying rent —
+How this estimate works: the build level is set by rider count (up to 10, up to 30, or 30+ riders). What you pay now is your monthly software cost plus any per-order fee × orders per day × working days per month. Monthly saving is that total minus the estimated running cost, charged at actuals; break-even is the build cost divided by the monthly saving, rounded up to whole months. Prices are set in Pakistani rupees and converted at the editable rate above — an estimate, not a live bank rate — and your final quote depends on scope.
+Last updated: 24 December 2026
 What it does
 ### Dispatch, tracking, proof and cash — one system.
 Whether you search for courier software price in Pakistan or delivery management software worldwide, the daily problems are the same: which rider has which parcel, did it arrive, and where is the cash?
