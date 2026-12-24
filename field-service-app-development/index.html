@@ -131,7 +131,26 @@
       ]
     }
     </script>
-</head>
+<style>
+/* Rounded real-phone presentation (Harper approved 2026-12-24) */
+.phones{align-items:start}
+.shot{text-align:center;margin:0 auto}
+.phone{position:relative;display:block;width:min(238px,100%);margin:0 auto;padding:10px;border-radius:46px;background:linear-gradient(145deg,#3b4658,#111827 38%,#2b3547 72%,#0b1220);box-shadow:0 24px 48px rgba(22,35,58,.22),0 4px 12px rgba(22,35,58,.16),inset 0 0 0 1px rgba(255,255,255,.22),inset 0 0 0 3px rgba(0,0,0,.35);box-sizing:border-box}
+.phone::before,.phone::after{content:"";position:absolute;right:-3px;width:3px;border-radius:3px;background:#1f2937}
+.phone::before{top:118px;height:64px}
+.phone::after{top:192px;height:42px}
+.phone img{width:100%!important;height:auto!important;object-fit:contain!important;border:0!important;border-radius:37px;display:block;background:#fff}
+.shot figcaption{max-width:238px;margin:14px auto 0;text-align:center}
+figure.shot.card{background:transparent;border:0;box-shadow:none;padding:8px 0}
+@media(max-width:820px){
+ .phones{gap:14px}.phone{width:min(168px,100%);padding:8px;border-radius:38px}.phone img{border-radius:31px}
+ .grid3{grid-template-columns:1fr 1fr;gap:18px 12px}.grid3 .shot:last-child{grid-column:1/-1}
+ .shot figcaption{max-width:168px}
+}
+
+figure.case-card.shot{background:transparent;border:0;box-shadow:none;padding:8px 0}
+.shot-phone.phone{width:min(238px,100%)}
+</style></head>
 <body class="home-page case-study-page">
     <a class="skip-link" href="#main">Skip to content</a>
 
@@ -248,7 +267,7 @@
                     <p class="eyebrow">Built before</p>
                     <h2>Field service apps we have shipped.</h2>
                 </div>
-                <div class="container case-grid"><figure class="case-card reveal in-view"><img src="/assets/screens/snowgrid/site-measurement.webp" width="600" height="1300" loading="lazy" decoding="async" alt="SnowGrid field service app: a property owner marks their lot on a satellite map so the quote is measured, not guessed"></figure><figure class="case-card reveal in-view"><img src="/assets/screens/propfix-manager-today.webp" width="600" height="1300" loading="lazy" decoding="async" alt="PropFix field service app: the manager home screen with today's job board counts"></figure></div>
+                <div class="container case-grid"><figure class="shot case-card reveal in-view"><span class="phone"><img src="/assets/screens/snowgrid/site-measurement.webp" width="600" height="1300" loading="lazy" decoding="async" alt="SnowGrid field service app: a property owner marks their lot on a satellite map so the quote is measured, not guessed"></span></figure><figure class="shot case-card reveal in-view"><span class="phone"><img src="/assets/screens/propfix-manager-today.webp" width="600" height="1300" loading="lazy" decoding="async" alt="PropFix field service app: the manager home screen with today's job board counts"></span></figure></div>
                 <div class="container"><p>Real screens from the shipped apps above — SnowGrid measuring a site before quoting, and the PropFix manager board. See <a href="/work/snowgrid/">the SnowGrid case study</a> and <a href="/work/profix/">the PropFix case study</a> for the full workflow.</p></div>
                 <div class="container case-grid">
                     <article class="case-card reveal in-view">
