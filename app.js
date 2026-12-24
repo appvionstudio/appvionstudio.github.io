@@ -9,8 +9,8 @@ const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)
 const firebaseConfig = window.APPVION_FIREBASE_CONFIG || {};
 const isFirebaseConfigured = Boolean(firebaseConfig.apiKey && firebaseConfig.projectId && !String(firebaseConfig.apiKey).includes("YOUR_"));
 const calendlyUrl = "https://calendly.com/ayyaz-appvionstudio/30min";
-const adminAlertEmail = "ayyazali.sajjadali@gmail.com";
-const emailAlertEndpoint = `https://formsubmit.co/${adminAlertEmail}`;
+const adminAlertEmail = "ayyazali.sajjadali@gmail.com"; const emailAlertAccessKey = "8d1a4457-3b88-4538-b5df-796f6999ed8e";
+const emailAlertEndpoint = "https://api.web3forms.com/submit";
 let firebaseBriefsReady = null;
 let calendlyReady = null;
 
@@ -160,10 +160,10 @@ function sendAdminEmailAlert(subject, fields) {
     form.style.display = "none";
 
     const alertFields = {
-        _subject: subject,
-        _template: "table",
-        _captcha: "false",
-        _replyto: fields.email || adminAlertEmail,
+        access_key: emailAlertAccessKey, subject: subject, from_name: "AppVion Studio Website",
+        botcheck: "",
+         
+        replyto: fields.email || adminAlertEmail,
         ...fields
     };
 
@@ -339,7 +339,7 @@ if (contactForm) {
                 window.setTimeout(() => {
                     contactForm.reset();
                     updateFormStatus(
-                        `Firebase did not save this brief, so it was sent through the backup email service. Check ${adminAlertEmail} and FormSubmit.`,
+                        `Firebase did not save this brief, so it was sent through the backup email service. Check ${adminAlertEmail} and Web3Forms.`,
                         "success"
                     );
                 }, 900);
