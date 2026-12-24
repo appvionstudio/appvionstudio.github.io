@@ -567,3 +567,18 @@ h1 { max-width: 18ch; }
 
 /* 2026-11-27: links inside cards were indistinguishable from text */
 .choice-card p a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Founder-direct symmetry 2026-12-24: same centred, equal treatment */
+.founder-direct .section-heading{margin-inline:auto;text-align:center}
+.founder-direct .section-heading .eyebrow,.founder-direct .section-heading h2{margin-inline:auto;text-align:center}
+.founder-direct .study-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:16px}
+.founder-direct .study-grid>*{grid-column:auto!important;height:100%}
+.founder-direct .study-panel{align-content:start;text-align:center;padding:28px 24px}
+.founder-direct .study-panel .eyebrow,.founder-direct .study-panel p,.founder-direct .study-panel address{margin-inline:auto;text-align:center}
+.founder-direct .study-panel p{max-width:340px}
+.founder-direct .study-panel address{font-style:normal;line-height:1.9}
+.founder-direct .study-panel address a{display:inline-flex;align-items:center;justify-content:center;width:min(100%,280px);min-height:44px;margin:3px auto;padding:8px 14px;border:1px solid rgba(79,70,229,.16);border-radius:999px;text-align:center;overflow-wrap:anywhere}
+@media(max-width:900px){
+ .founder-direct .study-grid{grid-template-columns:minmax(0,560px);justify-content:center}
+ .founder-direct .study-panel{width:100%}
+}
