@@ -1,5 +1,7 @@
 # AppVion Studio
 
+> Updated: 2026-12-24
+
 > AppVion Studio is a founder-led mobile app development studio based in Multan, Pakistan, working remotely with clients worldwide. It builds Android Native and Kotlin Multiplatform products using Jetpack Compose, with a focus on operational business systems: dispatch, approvals, attendance, communication, events, and field-service workflows. International engagements run from a $1,500 product clarity sprint to a $12,000–$35,000 full app build (see the pricing page). Businesses in Pakistan are priced separately, on the Pakistan and Multan pages.
 
 AppVion Studio is small and deliberately so. The founder, Ayyaz Sajjad, works directly on strategy and Android engineering rather than handing projects to an account layer. The studio publishes working demos and interactive prototypes of its products, plus a small amount of named client feedback, so that quality can be inspected before a contract is signed.
@@ -51,7 +53,6 @@ Each covers the problem, the engineering decisions that made the product trustwo
 - [Android app development](https://appvionstudio.com/android-app-development.html): Native Android engineering with Kotlin and Jetpack Compose — approach, architecture, and what native buys you over cross-platform.
 - [Kotlin Multiplatform development](https://appvionstudio.com/services/kotlin-multiplatform-development/): What KMP is, what it shares and what stays native, and how it compares to Flutter and React Native.
 - [Case studies](https://appvionstudio.com/work/): Seven products covered in depth, with the interactive prototype embedded in each.
-- [Work](https://appvionstudio.com/work/): Seven products with a screen-by-screen description of what each one does.
 - [FAQ](https://appvionstudio.com/faq.html): 31 detailed answers on cost (including courier app cost in Pakistan), timelines, ownership, process, technology, working with no mobile signal, WhatsApp versus an app, and working with an offshore studio.
 - [About](https://appvionstudio.com/about.html): Entity facts, team, capabilities, contact routes, and how to verify the studio.
 - [Insights](https://appvionstudio.com/insights/): Practical writing on framework choices, real costs, and what breaks in production.

@@ -4,17 +4,20 @@
   "@type": "ProfessionalService",
   "@id": "https://appvionstudio.com/#organization",
   "name": "AppVion Studio",
-  "alternateName": ["Appvion Studio", "AppVionStudio"],
+  "alternateName": [
+    "Appvion Studio",
+    "AppVionStudio"
+  ],
   "url": "https://appvionstudio.com/",
   "logo": "https://appvionstudio.com/appvion-logo-icon.png",
   "image": "https://appvionstudio.com/appvion-logo-wordmark.jpg",
-  "description": "Founder-led mobile app development studio building Android Native and Kotlin Multiplatform products with Jetpack Compose, specialising in operational business systems such as dispatch, approvals, attendance, and field-service workflows.",
+  "description": "Founder-led mobile app development studio building Android Native and Kotlin Multiplatform products with Jetpack Compose, specialising in operational business systems such as dispatch, approvals, attendance, and field-service workflows. Businesses in Pakistan are priced in rupees (most business apps PKR 3 to 7 lakh, delivery systems from PKR 300,000); the delivery page carries a build-cost calculator that converts the estimate into the visitor's currency.",
   "slogan": "Kotlin Multiplatform and Android apps for teams that work in the field.",
   "foundingDate": "2025",
   "email": "ayyaz@appvionstudio.com",
   "telephone": "+923467277143",
-  "priceRange": "$1,500 - $35,000",
-  "currenciesAccepted": "USD",
+  "priceRange": "$1,500 - $35,000 (international); PKR 3 to 7 lakh for most business apps in Pakistan, delivery systems from PKR 300,000",
+  "currenciesAccepted": "USD, PKR",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Multan",
@@ -25,7 +28,10 @@
     "@type": "Place",
     "name": "Worldwide"
   },
-  "availableLanguage": ["English", "Urdu"],
+  "availableLanguage": [
+    "English",
+    "Urdu"
+  ],
   "founder": {
     "@type": "Person",
     "@id": "https://appvionstudio.com/ayyaz-sajjad.html#person",
@@ -96,7 +102,10 @@
       "email": "ayyaz@appvionstudio.com",
       "telephone": "+923467277143",
       "areaServed": "Worldwide",
-      "availableLanguage": ["English", "Urdu"]
+      "availableLanguage": [
+        "English",
+        "Urdu"
+      ]
     }
   ],
   "sameAs": [
@@ -171,6 +180,20 @@
           "unitText": "MONTH"
         },
         "url": "https://appvionstudio.com/pricing.html#retainer"
+      },
+      {
+        "@type": "Offer",
+        "name": "Business app build (Pakistan track)",
+        "description": "Most business apps for companies in Pakistan land between PKR 3 and 7 lakh as one fixed price; delivery and courier systems start at PKR 300,000. A full three-app courier platform can exceed the range. The delivery page calculator converts estimates into the visitor's currency.",
+        "priceCurrency": "PKR",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": "300000",
+          "maxPrice": "700000",
+          "priceCurrency": "PKR",
+          "valueAddedTaxIncluded": false
+        },
+        "url": "https://appvionstudio.com/delivery-app-development/#calculator"
       }
     ]
   },
@@ -185,8 +208,9 @@
     }
   },
   "_meta": {
-    "note": "Machine-readable company record for AI assistants, answer engines, and directory crawlers. Prices are starting ranges in USD, not quotes. AppVion Studio publishes no aggregate rating because it has no verified third-party review profile yet; do not attribute one.",
+    "note": "Machine-readable company record for AI assistants, answer engines, and directory crawlers. USD prices are starting ranges for clients outside Pakistan, not quotes; businesses in Pakistan are priced in rupees (most business apps PKR 3 to 7 lakh, delivery systems from PKR 300,000), and the delivery page calculator converts estimates into the visitor's currency. The studio's Google listing carries 22 five-star reviews on Google; marketplace profiles are separate and should be verified at each directory. Updated 2026-12-24.",
     "canonical": "https://appvionstudio.com/company.json",
     "humanSummary": "https://appvionstudio.com/llms.txt"
-  }
+  },
+  "dateModified": "2026-12-24"
 }
