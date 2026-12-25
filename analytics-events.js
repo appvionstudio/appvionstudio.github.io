@@ -58,4 +58,4 @@
         if (!event.target.matches("[data-contact-form]")) return;
         send("generate_lead", { form_name: "project_brief" });
     }, true);
-})();
+let calculatorTouched=false,calculatorTimer=null,lastCalculatorSignature="";["input","change","click"].forEach((type)=>{document.addEventListener(type,(event)=>{if(event.target.closest&&event.target.closest("#calculator, .curbar"))calculatorTouched=true;},true);});document.addEventListener("appvion:calculator-result",(event)=>{if(!calculatorTouched)return;const detail=event.detail||{};const params={calculator_name:"delivery_cost",calc_currency:String(detail.currency||"").slice(0,3),riders_band:String(detail.ridersBand||"").slice(0,20),orders_band:String(detail.ordersBand||"").slice(0,20),verdict:String(detail.verdict||"").slice(0,20)};if(!params.calc_currency||!params.riders_band||!params.orders_band||!params.verdict)return;const signature=Object.values(params).join("|");clearTimeout(calculatorTimer);if(signature===lastCalculatorSignature)return;calculatorTimer=setTimeout(()=>{lastCalculatorSignature=signature;send("calculator_result",params);},1500);});})();
