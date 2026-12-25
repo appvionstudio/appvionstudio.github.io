@@ -88,6 +88,6 @@
     });
 
     const choice = readChoice();
-    if (choice === "granted") loadClarity();
+    if (choice === "granted") grant();
     else if (choice !== "denied") showBanner();
 })();
