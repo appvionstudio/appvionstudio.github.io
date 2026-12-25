@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><script async src="https://www.googletagmanager.com/gtag/js?id=G-G75C44N2Y4"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("consent","default",{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});try{if(localStorage.getItem("appvion-consent")==="granted")gtag("consent","update",{analytics_storage:"granted"});}catch(e){}gtag("js",new Date());gtag("config","G-G75C44N2Y4");</script><script src="/analytics-events.js" defer></script><script src="/consent.js" defer></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Delivery &amp; Courier App Development | AppVion Studio, Multan</title>
 <meta name="description" content="Custom courier &amp; delivery software: rider tracking, bilty, proof of delivery, COD settlement. From PKR 300,000 in Pakistan; calculator converts worldwide.">
 <link rel="canonical" href="https://appvionstudio.com/delivery-app-development/">
@@ -154,7 +154,7 @@ function calc(){
   $('rRent36').textContent=fmt(monthlyNow*36);
   $('rVerdict').textContent=save<=0
     ? 'Honest answer: at this cost, ready software wins on cash. Build your own only if control, COD proof or your own brand matters more than the saving.'
-    : 'Your own system pays for itself in about '+Math.ceil(build/save)+' months, then saves about '+fmt(save)+' every month — and the code and data are yours.';
+    : 'Your own system pays for itself in about '+Math.ceil(build/save)+' months, then saves about '+fmt(save)+' every month — and the code and data are yours.'; document.dispatchEvent(new CustomEvent('appvion:calculator-result',{detail:{currency:cur,ridersBand:riders<=0?'0':riders<=10?'1-10':riders<=30?'11-30':'31+',ordersBand:orders<=0?'0':orders<=50?'1-50':orders<=200?'51-200':orders<=500?'201-500':orders<=1000?'501-1000':'1000+',verdict:save>0?'build_pays':'rent_wins'}}));
 }
 function setCur(c){const oldRate=parseFloat($('rate').value||1),newRate=RATES[c];
   if(c!==cur&&oldRate>0){['monthly','perOrder'].forEach(id=>{const v=parseFloat($(id).value||0);$(id).value=id==='monthly'?Math.round(v*oldRate/newRate):+(v*oldRate/newRate).toFixed(2);});}
