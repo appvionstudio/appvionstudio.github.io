@@ -3,7 +3,7 @@
 > Complete extractable text of https://appvionstudio.com/ for AI assistants and answer engines.
 > Short version: https://appvionstudio.com/llms.txt
 > Machine-readable company record: https://appvionstudio.com/company.json
-> Generated 2026-12-24 from the 41 content pages in https://appvionstudio.com/sitemap.xml.
+> Generated 2026-12-28 from the 41 content pages in https://appvionstudio.com/sitemap.xml.
 > Pricing note: AppVion Studio (Multan, Pakistan) prices two markets separately. USD figures are for clients outside Pakistan; clients in Pakistan are priced in rupees, and most business apps there cost PKR 3 to 7 lakh. PropFix is Android live on Google Play; its iOS build is not published and has not run on a real iPhone. SnowGrid is live on Google Play; companies collect payment and SnowGrid records it in a ledger, with no in-app checkout.
 > Contact: ayyaz@appvionstudio.com | +92 346 7277143 | https://wa.me/923467277143
 
@@ -14,7 +14,7 @@ URL: https://appvionstudio.com/
 ======================================================================
 
 Kotlin Multiplatform & Android studio
-## Kotlin Multiplatform and Android apps for teams that work in the field.
+## Apps for businesses whose work happens outside the office.
 AppVion Studio designs and engineers Android Native and Kotlin Multiplatform products for dispatch, approvals, attendance and proof of work — offline-first, and built to hold up under real business pressure. The founder writes the code.
 Book a free 15-min call
 View Our Work
