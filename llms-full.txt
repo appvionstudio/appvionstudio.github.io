@@ -1018,7 +1018,7 @@ Ask for links to apps on Google Play that the software house built. Install one 
 #### Case studies with named clients
 A case study should name the client, the problem and what was built. Ask if you can speak to that client.
 #### Reviews with detail
-Read their Google reviews and directory reviews. For reference, AppVion Studio's own Google listing carries 22 five-star reviews on Google; check them there directly, and treat marketplace profiles as a separate record. Detailed reviews that describe a project are worth more than a page of short five-star ones.
+Read their Google reviews and directory reviews. For reference, AppVion Studio's own Google listing carries 13 five-star reviews on Google; check them there directly, and treat marketplace profiles as a separate record. Detailed reviews that describe a project are worth more than a page of short five-star ones.
 #### An office you can visit
 In Multan you can usually meet the team in person. Ask who will actually work on your project, not only who sells it.
 Step 3
@@ -3115,7 +3115,7 @@ Punjab, Pakistan. It builds native Android applications in Kotlin and Jetpack Co
 and cross-platform products using Kotlin Multiplatform, with a focus on operational business
 systems: dispatch, approvals, attendance, field service, and internal tools. The studio works
 remotely with clients worldwide, in English, and responds to new enquiries within 24 hours.
-Engagements run from a $1,500 scoping sprint to a $35,000 full product build for clients outside Pakistan; for businesses in Pakistan most business apps land at PKR 3 to 7 lakh as one fixed price. The studio's Google listing carries 22 five-star reviews on Google.
+Engagements run from a $1,500 scoping sprint to a $35,000 full product build for clients outside Pakistan; for businesses in Pakistan most business apps land at PKR 3 to 7 lakh as one fixed price. The studio's Google listing carries 13 five-star reviews on Google.
 ### The facts, in one place.
 Studio name AppVion Studio
 Type Mobile app development studio
@@ -3383,7 +3383,7 @@ AppVion Studio is a software house on LMQ Road at Katchery Chowk, Multan. The wo
 Multiplatform, and the products are operational: delivery dispatch, field service management, cash
 reconciliation, proof of work, outreach automation. Software a team opens every day and depends on
 — not a brochure with a login screen.
-22 five-star reviews on Google · Based in Multan
+13 five-star reviews on Google · Based in Multan
 Most apps PKR 3–7 lakh
 Serving Pakistan & international clients
 Founder-led
